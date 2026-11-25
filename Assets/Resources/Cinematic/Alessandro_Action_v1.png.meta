@@ -1,0 +1,6398 @@
+fileFormatVersion: 2
+guid: b72dec8578316e4458c82413c2d9a274
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7353174319035471250
+    second: Alessandro_Action_v1_0
+  - first:
+      213: -4367661065199469773
+    second: Alessandro_Action_v1_1
+  - first:
+      213: -2388035385965480194
+    second: Alessandro_Action_v1_2
+  - first:
+      213: -7766290515261175776
+    second: Alessandro_Action_v1_3
+  - first:
+      213: 3624336284983615645
+    second: Alessandro_Action_v1_4
+  - first:
+      213: -6517707176278219925
+    second: Alessandro_Action_v1_5
+  - first:
+      213: -4289298303446833073
+    second: Alessandro_Action_v1_6
+  - first:
+      213: -2985231980322762804
+    second: Alessandro_Action_v1_7
+  - first:
+      213: 2277591710747846352
+    second: Alessandro_Action_v1_8
+  - first:
+      213: 7084495758160115138
+    second: Alessandro_Action_v1_9
+  - first:
+      213: -3150557949059348280
+    second: Alessandro_Action_v1_10
+  - first:
+      213: -3383866013327459028
+    second: Alessandro_Action_v1_11
+  - first:
+      213: -4847608849316736385
+    second: Alessandro_Action_v1_12
+  - first:
+      213: 6370734550545734925
+    second: Alessandro_Action_v1_13
+  - first:
+      213: 2078195200210352934
+    second: Alessandro_Action_v1_14
+  - first:
+      213: 5871814208668579913
+    second: Alessandro_Action_v1_15
+  - first:
+      213: 8712922341848237514
+    second: Alessandro_Action_v1_16
+  - first:
+      213: 7852780590260657552
+    second: Alessandro_Action_v1_17
+  - first:
+      213: 3861533054329555067
+    second: Alessandro_Action_v1_18
+  - first:
+      213: 8470926292422227426
+    second: Alessandro_Action_v1_19
+  - first:
+      213: -5647290463100903958
+    second: Alessandro_Action_v1_20
+  - first:
+      213: 4609798419977064288
+    second: Alessandro_Action_v1_21
+  - first:
+      213: 7606226583405356427
+    second: Alessandro_Action_v1_22
+  - first:
+      213: 8125155831935653461
+    second: Alessandro_Action_v1_23
+  - first:
+      213: 3065497341315061479
+    second: Alessandro_Action_v1_24
+  - first:
+      213: 4273198377082912165
+    second: Alessandro_Action_v1_25
+  - first:
+      213: 3860931979156157054
+    second: Alessandro_Action_v1_26
+  - first:
+      213: -8199547838991135751
+    second: Alessandro_Action_v1_27
+  - first:
+      213: -8434160073385863594
+    second: Alessandro_Action_v1_28
+  - first:
+      213: -7254369510734775092
+    second: Alessandro_Action_v1_29
+  - first:
+      213: -8512330737963851316
+    second: Alessandro_Action_v1_30
+  - first:
+      213: -2481515117486988934
+    second: Alessandro_Action_v1_31
+  - first:
+      213: -8586863713401575781
+    second: Alessandro_Action_v1_32
+  - first:
+      213: -8078335895988379149
+    second: Alessandro_Action_v1_33
+  - first:
+      213: -6591540886987239294
+    second: Alessandro_Action_v1_34
+  - first:
+      213: -587816380144523540
+    second: Alessandro_Action_v1_35
+  - first:
+      213: -8406917377228885599
+    second: Alessandro_Action_v1_36
+  - first:
+      213: 8538990347801700800
+    second: Alessandro_Action_v1_37
+  - first:
+      213: 425229902708330883
+    second: Alessandro_Action_v1_38
+  - first:
+      213: -1279503346346843991
+    second: Alessandro_Action_v1_39
+  - first:
+      213: -2054202293093348940
+    second: Alessandro_Action_v1_40
+  - first:
+      213: -5880635394048972766
+    second: Alessandro_Action_v1_41
+  - first:
+      213: 4204450949254204008
+    second: Alessandro_Action_v1_42
+  - first:
+      213: 8425855558878832089
+    second: Alessandro_Action_v1_43
+  - first:
+      213: 2329650460941952461
+    second: Alessandro_Action_v1_44
+  - first:
+      213: -2950159033510969766
+    second: Alessandro_Action_v1_45
+  - first:
+      213: -3225079577750660904
+    second: Alessandro_Action_v1_46
+  - first:
+      213: -7872386527652363873
+    second: Alessandro_Action_v1_47
+  - first:
+      213: -2679573780514184307
+    second: Alessandro_Action_v1_48
+  - first:
+      213: -2731330250635836335
+    second: Alessandro_Action_v1_49
+  - first:
+      213: -6729493248639479746
+    second: Alessandro_Action_v1_50
+  - first:
+      213: -3334093443036891447
+    second: Alessandro_Action_v1_51
+  - first:
+      213: 5657809880711497548
+    second: Alessandro_Action_v1_52
+  - first:
+      213: 7429692362241602622
+    second: Alessandro_Action_v1_53
+  - first:
+      213: 1646561333114953686
+    second: Alessandro_Action_v1_54
+  - first:
+      213: -4959313744791734676
+    second: Alessandro_Action_v1_55
+  - first:
+      213: -6495379580927325086
+    second: Alessandro_Action_v1_56
+  - first:
+      213: 1673040917823102251
+    second: Alessandro_Action_v1_57
+  - first:
+      213: 4023858499519523501
+    second: Alessandro_Action_v1_58
+  - first:
+      213: -1559479149605448163
+    second: Alessandro_Action_v1_59
+  - first:
+      213: 3710034706585734101
+    second: Alessandro_Action_v1_60
+  - first:
+      213: 918854637581613585
+    second: Alessandro_Action_v1_61
+  - first:
+      213: -2797605683991921306
+    second: Alessandro_Action_v1_62
+  - first:
+      213: 4952003407950274945
+    second: Alessandro_Action_v1_63
+  - first:
+      213: -2879536935771690586
+    second: Alessandro_Action_v1_64
+  - first:
+      213: 3149552391035271357
+    second: Alessandro_Action_v1_65
+  - first:
+      213: 4447590599276924252
+    second: Alessandro_Action_v1_66
+  - first:
+      213: 7467743876153969043
+    second: Alessandro_Action_v1_67
+  - first:
+      213: -586559044764841642
+    second: Alessandro_Action_v1_68
+  - first:
+      213: 5781668695805784197
+    second: Alessandro_Action_v1_69
+  - first:
+      213: -3740289887991667156
+    second: Alessandro_Action_v1_70
+  - first:
+      213: 4517626000754930393
+    second: Alessandro_Action_v1_71
+  - first:
+      213: 5616694923989762246
+    second: Alessandro_Action_v1_72
+  - first:
+      213: -7618193667383389470
+    second: Alessandro_Action_v1_73
+  - first:
+      213: -4123563644553286462
+    second: Alessandro_Action_v1_74
+  - first:
+      213: 2324288317891458645
+    second: Alessandro_Action_v1_75
+  - first:
+      213: 5346347978132724269
+    second: Alessandro_Action_v1_76
+  - first:
+      213: -1290416359431812867
+    second: Alessandro_Action_v1_77
+  - first:
+      213: 8378491100005374235
+    second: Alessandro_Action_v1_78
+  - first:
+      213: -2384110750696440506
+    second: Alessandro_Action_v1_79
+  - first:
+      213: 407540265966575635
+    second: Alessandro_Action_v1_80
+  - first:
+      213: -7897832377410028315
+    second: Alessandro_Action_v1_81
+  - first:
+      213: 3638409631987505028
+    second: Alessandro_Action_v1_82
+  - first:
+      213: 5105183509206184485
+    second: Alessandro_Action_v1_83
+  - first:
+      213: 3582683049987355246
+    second: Alessandro_Action_v1_84
+  - first:
+      213: -4746434447674851300
+    second: Alessandro_Action_v1_85
+  - first:
+      213: -4511440004258091541
+    second: Alessandro_Action_v1_86
+  - first:
+      213: -6114101920017466484
+    second: Alessandro_Action_v1_87
+  - first:
+      213: 3026697272540659451
+    second: Alessandro_Action_v1_88
+  - first:
+      213: -5617507705305271237
+    second: Alessandro_Action_v1_89
+  - first:
+      213: -6941103828556696810
+    second: Alessandro_Action_v1_90
+  - first:
+      213: 5740536054505077397
+    second: Alessandro_Action_v1_91
+  - first:
+      213: 3369942703980729851
+    second: Alessandro_Action_v1_92
+  - first:
+      213: 2710680192310555043
+    second: Alessandro_Action_v1_93
+  - first:
+      213: -3672536267703030865
+    second: Alessandro_Action_v1_94
+  - first:
+      213: -8648085466741160076
+    second: Alessandro_Action_v1_95
+  - first:
+      213: 4130918242015500990
+    second: Alessandro_Action_v1_96
+  - first:
+      213: 4195636973864945714
+    second: Alessandro_Action_v1_97
+  - first:
+      213: -6177844008758677032
+    second: Alessandro_Action_v1_98
+  - first:
+      213: 7612342053142552568
+    second: Alessandro_Action_v1_99
+  - first:
+      213: 5785127951624062667
+    second: Alessandro_Action_v1_100
+  - first:
+      213: 371308900797498295
+    second: Alessandro_Action_v1_101
+  - first:
+      213: -4559907911735813479
+    second: Alessandro_Action_v1_102
+  - first:
+      213: 3061488692757691414
+    second: Alessandro_Action_v1_103
+  - first:
+      213: -8252221209043954339
+    second: Alessandro_Action_v1_104
+  - first:
+      213: -3647010124454148761
+    second: Alessandro_Action_v1_105
+  - first:
+      213: 5514138801448171671
+    second: Alessandro_Action_v1_106
+  - first:
+      213: -3710902597065344075
+    second: Alessandro_Action_v1_107
+  - first:
+      213: 1337290880902707499
+    second: Alessandro_Action_v1_108
+  - first:
+      213: -3727752933834529466
+    second: Alessandro_Action_v1_109
+  - first:
+      213: -1126081882672935817
+    second: Alessandro_Action_v1_110
+  - first:
+      213: 6292159261985259392
+    second: Alessandro_Action_v1_111
+  - first:
+      213: 7179508110530523507
+    second: Alessandro_Action_v1_112
+  - first:
+      213: 6911656866753244753
+    second: Alessandro_Action_v1_113
+  - first:
+      213: 5809935598627575757
+    second: Alessandro_Action_v1_114
+  - first:
+      213: -9194677032046606980
+    second: Alessandro_Action_v1_115
+  - first:
+      213: 8392501781534072671
+    second: Alessandro_Action_v1_116
+  - first:
+      213: 5195725806144720787
+    second: Alessandro_Action_v1_117
+  - first:
+      213: 3321657774735363978
+    second: Alessandro_Action_v1_118
+  - first:
+      213: -8075744490028831327
+    second: Alessandro_Action_v1_119
+  - first:
+      213: 7827709610616612778
+    second: Alessandro_Action_v1_120
+  - first:
+      213: -4459382008096743050
+    second: Alessandro_Action_v1_121
+  - first:
+      213: -7218756543247137220
+    second: Alessandro_Action_v1_122
+  - first:
+      213: -407264337668589373
+    second: Alessandro_Action_v1_123
+  - first:
+      213: 6857906660899093480
+    second: Alessandro_Action_v1_124
+  - first:
+      213: -8139835861729276523
+    second: Alessandro_Action_v1_125
+  - first:
+      213: 13698301646159493
+    second: Alessandro_Action_v1_126
+  - first:
+      213: 5775673181212178271
+    second: Alessandro_Action_v1_127
+  - first:
+      213: 5197912708473640
+    second: Alessandro_Action_v1_128
+  - first:
+      213: -5672043037687922296
+    second: Alessandro_Action_v1_129
+  - first:
+      213: 8170053003665765210
+    second: Alessandro_Action_v1_130
+  - first:
+      213: -2521670433396260819
+    second: Alessandro_Action_v1_131
+  - first:
+      213: 2518044896711033625
+    second: Alessandro_Action_v1_132
+  - first:
+      213: -1375475552045274891
+    second: Alessandro_Action_v1_133
+  - first:
+      213: -6108260380794054676
+    second: Alessandro_Action_v1_134
+  - first:
+      213: -5743345376394649660
+    second: Alessandro_Action_v1_135
+  - first:
+      213: 9130396135449009566
+    second: Alessandro_Action_v1_136
+  - first:
+      213: -3003299161808162747
+    second: Alessandro_Action_v1_137
+  - first:
+      213: -2003613298101458440
+    second: Alessandro_Action_v1_138
+  - first:
+      213: -5155154347503532808
+    second: Alessandro_Action_v1_139
+  - first:
+      213: 5589799791809472665
+    second: Alessandro_Action_v1_140
+  - first:
+      213: 3058121066119301593
+    second: Alessandro_Action_v1_141
+  - first:
+      213: -7491441538174315938
+    second: Alessandro_Action_v1_142
+  - first:
+      213: -5144098682879736281
+    second: Alessandro_Action_v1_143
+  - first:
+      213: 5761124331990601357
+    second: Alessandro_Action_v1_144
+  - first:
+      213: 8369705146346747217
+    second: Alessandro_Action_v1_145
+  - first:
+      213: 3441843747061214419
+    second: Alessandro_Action_v1_146
+  - first:
+      213: 315635038051412447
+    second: Alessandro_Action_v1_147
+  - first:
+      213: -9201350880280616955
+    second: Alessandro_Action_v1_148
+  - first:
+      213: -5274340237434572825
+    second: Alessandro_Action_v1_149
+  - first:
+      213: 3375610351908889988
+    second: Alessandro_Action_v1_150
+  - first:
+      213: -6275775244838246896
+    second: Alessandro_Action_v1_151
+  - first:
+      213: 2306540328917026194
+    second: Alessandro_Action_v1_152
+  - first:
+      213: 8710573750259880397
+    second: Alessandro_Action_v1_153
+  - first:
+      213: 1239228159754798016
+    second: Alessandro_Action_v1_154
+  - first:
+      213: -8826158315126921765
+    second: Alessandro_Action_v1_155
+  - first:
+      213: 3502063475885211573
+    second: Alessandro_Action_v1_156
+  - first:
+      213: -3354823545062546780
+    second: Alessandro_Action_v1_157
+  - first:
+      213: -6647507715491802648
+    second: Alessandro_Action_v1_158
+  - first:
+      213: 6220346358251993449
+    second: Alessandro_Action_v1_159
+  - first:
+      213: 1652858649690479922
+    second: Alessandro_Action_v1_160
+  - first:
+      213: -6767090444500753220
+    second: Alessandro_Action_v1_161
+  - first:
+      213: -4619788649857809813
+    second: Alessandro_Action_v1_162
+  - first:
+      213: -7637080625522611207
+    second: Alessandro_Action_v1_163
+  - first:
+      213: 4811753968833536255
+    second: Alessandro_Action_v1_164
+  - first:
+      213: 6036905574454868154
+    second: Alessandro_Action_v1_165
+  - first:
+      213: 6662505568654655856
+    second: Alessandro_Action_v1_166
+  - first:
+      213: -3177606844650423105
+    second: Alessandro_Action_v1_167
+  - first:
+      213: 2579612750169877846
+    second: Alessandro_Action_v1_168
+  - first:
+      213: 3111710321915060921
+    second: Alessandro_Action_v1_169
+  - first:
+      213: -4193238879215532133
+    second: Alessandro_Action_v1_170
+  - first:
+      213: -4715506123037596584
+    second: Alessandro_Action_v1_171
+  - first:
+      213: -412660155334148812
+    second: Alessandro_Action_v1_172
+  - first:
+      213: -2555874391816721385
+    second: Alessandro_Action_v1_173
+  - first:
+      213: -1321670149354874171
+    second: Alessandro_Action_v1_174
+  - first:
+      213: 8660131238780559055
+    second: Alessandro_Action_v1_175
+  - first:
+      213: -1431241243400606447
+    second: Alessandro_Action_v1_176
+  - first:
+      213: 4039005946290989472
+    second: Alessandro_Action_v1_177
+  - first:
+      213: 1315445293032769200
+    second: Alessandro_Action_v1_178
+  - first:
+      213: 8382724185113456341
+    second: Alessandro_Action_v1_179
+  - first:
+      213: -6460302871209979177
+    second: Alessandro_Action_v1_180
+  - first:
+      213: -8009074724393523257
+    second: Alessandro_Action_v1_181
+  - first:
+      213: -4575687675175695663
+    second: Alessandro_Action_v1_182
+  - first:
+      213: 1630313419247550593
+    second: Alessandro_Action_v1_183
+  - first:
+      213: -1181760789917900942
+    second: Alessandro_Action_v1_184
+  - first:
+      213: -613810873705075477
+    second: Alessandro_Action_v1_185
+  - first:
+      213: -2661104625375280135
+    second: Alessandro_Action_v1_186
+  - first:
+      213: -14719661714387584
+    second: Alessandro_Action_v1_187
+  - first:
+      213: -375508882723933823
+    second: Alessandro_Action_v1_188
+  - first:
+      213: 9194793509049840758
+    second: Alessandro_Action_v1_189
+  - first:
+      213: -8784216408432117115
+    second: Alessandro_Action_v1_190
+  - first:
+      213: 1934046907768314994
+    second: Alessandro_Action_v1_191
+  - first:
+      213: -2533754792393049807
+    second: Alessandro_Action_v1_192
+  - first:
+      213: -5808764247862669576
+    second: Alessandro_Action_v1_193
+  - first:
+      213: -3549162755899221594
+    second: Alessandro_Action_v1_194
+  - first:
+      213: 313793269692942888
+    second: Alessandro_Action_v1_195
+  - first:
+      213: -1612729679382332615
+    second: Alessandro_Action_v1_196
+  - first:
+      213: -1538267256389085099
+    second: Alessandro_Action_v1_197
+  - first:
+      213: 3881068670107226995
+    second: Alessandro_Action_v1_198
+  - first:
+      213: 819793890138581579
+    second: Alessandro_Action_v1_199
+  - first:
+      213: 3199872846916411702
+    second: Alessandro_Action_v1_200
+  - first:
+      213: 2540758809316968512
+    second: Alessandro_Action_v1_201
+  - first:
+      213: -6445381664795678823
+    second: Alessandro_Action_v1_202
+  - first:
+      213: 2702957301614253616
+    second: Alessandro_Action_v1_203
+  - first:
+      213: 6788819651804080794
+    second: Alessandro_Action_v1_204
+  - first:
+      213: 9017971047523167469
+    second: Alessandro_Action_v1_205
+  - first:
+      213: 2899224282265863474
+    second: Alessandro_Action_v1_206
+  - first:
+      213: 1390034091959117111
+    second: Alessandro_Action_v1_207
+  - first:
+      213: -1639034239865717512
+    second: Alessandro_Action_v1_208
+  - first:
+      213: -915558049569024110
+    second: Alessandro_Action_v1_209
+  - first:
+      213: 2562659865709127215
+    second: Alessandro_Action_v1_210
+  - first:
+      213: -1072843450910103887
+    second: Alessandro_Action_v1_211
+  - first:
+      213: 3247184537825726931
+    second: Alessandro_Action_v1_212
+  - first:
+      213: 2670898706143578877
+    second: Alessandro_Action_v1_213
+  - first:
+      213: -2683449015434841003
+    second: Alessandro_Action_v1_214
+  - first:
+      213: 2375610118116101111
+    second: Alessandro_Action_v1_215
+  - first:
+      213: -4109087757495409805
+    second: Alessandro_Action_v1_216
+  - first:
+      213: 3903656929058156651
+    second: Alessandro_Action_v1_217
+  - first:
+      213: 6050644871985605892
+    second: Alessandro_Action_v1_218
+  - first:
+      213: 8830218307927254071
+    second: Alessandro_Action_v1_219
+  - first:
+      213: -1563901442807656957
+    second: Alessandro_Action_v1_220
+  - first:
+      213: 1521209246198283998
+    second: Alessandro_Action_v1_221
+  - first:
+      213: 4772428530727280357
+    second: Alessandro_Action_v1_222
+  - first:
+      213: 3510167279219456351
+    second: Alessandro_Action_v1_223
+  - first:
+      213: 2634961430492634860
+    second: Alessandro_Action_v1_224
+  - first:
+      213: -1672667306676833152
+    second: Alessandro_Action_v1_225
+  - first:
+      213: -7731750831989145761
+    second: Alessandro_Action_v1_226
+  - first:
+      213: -5252821889472897802
+    second: Alessandro_Action_v1_227
+  - first:
+      213: 7208919718347534100
+    second: Alessandro_Action_v1_228
+  - first:
+      213: -1109701483316009183
+    second: Alessandro_Action_v1_229
+  - first:
+      213: 1912421845839059915
+    second: Alessandro_Action_v1_230
+  - first:
+      213: 1578748204959217821
+    second: Alessandro_Action_v1_231
+  - first:
+      213: 7617671956774511160
+    second: Alessandro_Action_v1_232
+  - first:
+      213: -1292465280746043820
+    second: Alessandro_Action_v1_233
+  - first:
+      213: 2277595281784582086
+    second: Alessandro_Action_v1_234
+  - first:
+      213: -8111118526069293493
+    second: Alessandro_Action_v1_235
+  - first:
+      213: 7235882782301712618
+    second: Alessandro_Action_v1_236
+  - first:
+      213: -230197270052622125
+    second: Alessandro_Action_v1_237
+  - first:
+      213: -1473648225032095022
+    second: Alessandro_Action_v1_238
+  - first:
+      213: 3313721382974726809
+    second: Alessandro_Action_v1_239
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1276
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6aad566ae644f990800000000000000
+      internalID: -7353174319035471250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_1
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 639
+        width: 285
+        height: 650
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b3b7de663f263c0800000000000000
+      internalID: -4367661065199469773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_2
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 710
+        width: 343
+        height: 579
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6f674087efbded0800000000000000
+      internalID: -2388035385965480194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 958
+        width: 276
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0284f578ce7983490800000000000000
+      internalID: -7766290515261175776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 501
+        width: 335
+        height: 773
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90e10d06aa3c4230800000000000000
+      internalID: 3624336284983615645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_5
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1256
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b632ceffad37c85a0800000000000000
+      internalID: -6517707176278219925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_6
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1256
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48ad5f2be95974c0800000000000000
+      internalID: -4289298303446833073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_7
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 1205
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfc9b094535296d0800000000000000
+      internalID: -2985231980322762804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1135
+        width: 55
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6ef7ef791ab9f10800000000000000
+      internalID: 2277591710747846352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_9
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1149
+        width: 76
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c535e55b5f215260800000000000000
+      internalID: 7084495758160115138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_10
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1219
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8c80adc38f644d0800000000000000
+      internalID: -3150557949059348280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_11
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1214
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d79141ac71a01d0800000000000000
+      internalID: -3383866013327459028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_12
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1225
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f729f6e6f65d9bcb0800000000000000
+      internalID: -4847608849316736385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_13
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1230
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d1693f155696850800000000000000
+      internalID: 6370734550545734925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_14
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1198
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62bb57a168b37dc10800000000000000
+      internalID: 2078195200210352934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_15
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1201
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94838ce99efdc7150800000000000000
+      internalID: 5871814208668579913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_16
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1205
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5cd65f4b48ae870800000000000000
+      internalID: 8712922341848237514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_17
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1207
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d919d475eaafc60800000000000000
+      internalID: 7852780590260657552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_18
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1197
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b780eb78adbe69530800000000000000
+      internalID: 3861533054329555067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_19
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1187
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5f7520596ce8570800000000000000
+      internalID: 8470926292422227426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_20
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1099
+        width: 75
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed5b639e3bc0a1b0800000000000000
+      internalID: -5647290463100903958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_21
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1197
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06fc3ec3d3b49ff30800000000000000
+      internalID: 4609798419977064288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_22
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1182
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85620137cebe8960800000000000000
+      internalID: 7606226583405356427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_23
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1179
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556d7332e2a52c070800000000000000
+      internalID: 8125155831935653461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_24
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1180
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e61df81795da8a20800000000000000
+      internalID: 3065497341315061479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_25
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1125
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad7dc898437d4b30800000000000000
+      internalID: 4273198377082912165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_26
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1156
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e727c8fcd29c49530800000000000000
+      internalID: 3860931979156157054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_27
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1159
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fb8c1afeaa553e80800000000000000
+      internalID: -8199547838991135751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_28
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1161
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6569d0f6918d3fa80800000000000000
+      internalID: -8434160073385863594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_29
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1167
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccba338d5d435b90800000000000000
+      internalID: -7254369510734775092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_30
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1149
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1a6094b402ed980800000000000000
+      internalID: -8512330737963851316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_31
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1165
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a712d65f523ef8dd0800000000000000
+      internalID: -2481515117486988934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_32
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1151
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96e104a2f455d880800000000000000
+      internalID: -8586863713401575781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_33
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1143
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1635fad4cf3ef80800000000000000
+      internalID: -8078335895988379149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_34
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1143
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28099ac9c742684a0800000000000000
+      internalID: -6591540886987239294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_35
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 1143
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6645cdd18a7d7f0800000000000000
+      internalID: -587816380144523540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_36
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 1142
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1b63aef21a45b80800000000000000
+      internalID: -8406917377228885599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_37
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1133
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9a535da76908670800000000000000
+      internalID: 8538990347801700800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_38
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1110
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381ddc2f758b6e500800000000000000
+      internalID: 425229902708330883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_39
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1111
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0a2105c7a4e3ee0800000000000000
+      internalID: -1279503346346843991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_40
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1111
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9c067e5e10e73e0800000000000000
+      internalID: -2054202293093348940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_41
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1111
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2282f1c1449c36ea0800000000000000
+      internalID: -5880635394048972766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_42
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1097
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ac9d9bcd5395a30800000000000000
+      internalID: 4204450949254204008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_43
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 996
+        width: 39
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d529bb1df6aee470800000000000000
+      internalID: 8425855558878832089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_44
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1045
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc5254f40c4945020800000000000000
+      internalID: 2329650460941952461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_45
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1018
+        width: 26
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e3ba85dfdee07d0800000000000000
+      internalID: -2950159033510969766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_46
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1060
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d81ec316373e33d0800000000000000
+      internalID: -3225079577750660904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_47
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1065
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91c5bca92aafb290800000000000000
+      internalID: -7872386527652363873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_48
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 1085
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d836007f7dd30dad0800000000000000
+      internalID: -2679573780514184307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_49
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1070
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1548296bb9d581ad0800000000000000
+      internalID: -2731330250635836335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_50
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1070
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3054747b890c92a0800000000000000
+      internalID: -6729493248639479746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_51
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1086
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6b3d7adabeab1d0800000000000000
+      internalID: -3334093443036891447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_52
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1028
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4701823c14948e40800000000000000
+      internalID: 5657809880711497548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_53
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1068
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34f7d9d6d19b1760800000000000000
+      internalID: 7429692362241602622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_54
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1042
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfd5310fc2c9d610800000000000000
+      internalID: 1646561333114953686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_55
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1048
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66f9f7bc6afc2bb0800000000000000
+      internalID: -4959313744791734676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_56
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 1017
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c40856fa6cbd5a0800000000000000
+      internalID: -6495379580927325086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_57
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d1a81c9d5d73710800000000000000
+      internalID: 1673040917823102251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_58
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1026
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa2c4a6cfd97d730800000000000000
+      internalID: 4023858499519523501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_59
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1022
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d169325d9fd9b5ae0800000000000000
+      internalID: -1559479149605448163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_60
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1008
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbc966b8e0bc7330800000000000000
+      internalID: 3710034706585734101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_61
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1016
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ab541bc6d60cc00800000000000000
+      internalID: 918854637581613585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_62
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1000
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d3c08e378ec29d0800000000000000
+      internalID: -2797605683991921306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_63
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 974
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1816669dcdc09b440800000000000000
+      internalID: 4952003407950274945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_64
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 976
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a926b1d964d908d0800000000000000
+      internalID: -2879536935771690586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_65
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 212
+        width: 322
+        height: 763
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8b32d663575bb20800000000000000
+      internalID: 3149552391035271357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_66
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 935
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d8440f51409bd30800000000000000
+      internalID: 4447590599276924252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_67
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 958
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39981c35d71c2a760800000000000000
+      internalID: 7467743876153969043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_68
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 929
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659cff018af1cd7f0800000000000000
+      internalID: -586559044764841642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_69
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 601
+        width: 218
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580ff76db0d9c3050800000000000000
+      internalID: 5781668695805784197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_70
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 934
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26654de922d71cc0800000000000000
+      internalID: -3740289887991667156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_71
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 891
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2f01b89e4d1be30800000000000000
+      internalID: 4517626000754930393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_72
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 895
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0462c564282fd40800000000000000
+      internalID: 5616694923989762246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_73
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 903
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e29b71f83db64690800000000000000
+      internalID: -7618193667383389470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_74
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 893
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccafad76b826c6c0800000000000000
+      internalID: -4123563644553286462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_75
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 875
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556b28719e7814020800000000000000
+      internalID: 2324288317891458645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_76
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 882
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a9a32f82b023a40800000000000000
+      internalID: 5346347978132724269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_77
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 885
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8c6b37825871ee0800000000000000
+      internalID: -1290416359431812867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_78
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 875
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b199799a341664470800000000000000
+      internalID: 8378491100005374235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_79
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 867
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d7c8f57efe9eed0800000000000000
+      internalID: -2384110750696440506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_80
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 823
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3102b9076bfd7a500800000000000000
+      internalID: 407540265966575635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_81
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 879
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec75e81c43456290800000000000000
+      internalID: -7897832377410028315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_82
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 875
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48799fd784a3e7230800000000000000
+      internalID: 3638409631987505028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_83
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 869
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522ba6b6a5149d640800000000000000
+      internalID: 5105183509206184485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_84
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 837
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e623f49804f38b130800000000000000
+      internalID: 3582683049987355246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_85
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 861
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10c9ac7407412eb0800000000000000
+      internalID: -4746434447674851300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_86
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 815
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beda5b008352461c0800000000000000
+      internalID: -4511440004258091541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_87
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 827
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b33d892b8562ba0800000000000000
+      internalID: -6114101920017466484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_88
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 839
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfefd6c122df00a20800000000000000
+      internalID: 3026697272540659451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_89
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 829
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34724e318a9a02b0800000000000000
+      internalID: -5617507705305271237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_90
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 794
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61336cde7de3caf90800000000000000
+      internalID: -6941103828556696810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_91
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 796
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59af81d702b7aaf40800000000000000
+      internalID: 5740536054505077397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_92
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 803
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5d038d80174ce20800000000000000
+      internalID: 3369942703980729851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_93
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 823
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1bb5ae5454e9520800000000000000
+      internalID: 2710680192310555043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_94
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 809
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab62d2f8b7880dc0800000000000000
+      internalID: -3672536267703030865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_95
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 823
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477cca76614dbf780800000000000000
+      internalID: -8648085466741160076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_96
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 818
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebad38b2148f35930800000000000000
+      internalID: 4130918242015500990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_97
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 827
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23807b92995e93a30800000000000000
+      internalID: 4195636973864945714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_98
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 811
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1f92c0b93e34aa0800000000000000
+      internalID: -6177844008758677032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_99
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 803
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff5452f3c874a960800000000000000
+      internalID: 7612342053142552568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_100
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 787
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc64cb89837e84050800000000000000
+      internalID: 5785127951624062667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_101
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 778
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3c9fd5a77272500800000000000000
+      internalID: 371308900797498295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_102
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 786
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a5e78e9e3f7b0c0800000000000000
+      internalID: -4559907911735813479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_103
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 758
+        width: 25
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c72bfdeb79c7a20800000000000000
+      internalID: 3061488692757691414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_104
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 778
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d559df258883a7d80800000000000000
+      internalID: -8252221209043954339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_105
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 774
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76548af4d97336dc0800000000000000
+      internalID: -3647010124454148761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_106
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 790
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79834865608268c40800000000000000
+      internalID: 5514138801448171671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_107
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 664
+        width: 71
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb78d9cfb9308cc0800000000000000
+      internalID: -3710902597065344075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_108
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 760
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29339d88f20f8210800000000000000
+      internalID: 1337290880902707499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_109
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 762
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6456f58057c544cc0800000000000000
+      internalID: -3727752933834529466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_110
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 744
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77cc6437e7a5f50f0800000000000000
+      internalID: -1126081882672935817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_111
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 754
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fb0d0f28d325750800000000000000
+      internalID: 6292159261985259392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_112
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 742
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371353e769cb2a360800000000000000
+      internalID: 7179508110530523507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_113
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 742
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e67300d432bef50800000000000000
+      internalID: 6911656866753244753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_114
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 746
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7d71405a901a050800000000000000
+      internalID: 5809935598627575757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_115
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 740
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c754b6074f1f56080800000000000000
+      internalID: -9194677032046606980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_116
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 740
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fdb29a7e7287470800000000000000
+      internalID: 8392501781534072671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_117
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 724
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f0691b71dea1840800000000000000
+      internalID: 5195725806144720787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_118
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 718
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f0480b526e81e20800000000000000
+      internalID: 3321657774735363978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_119
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 716
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad63076c213def80800000000000000
+      internalID: -8075744490028831327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_120
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 712
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7e6b9fa6c91ac60800000000000000
+      internalID: 7827709610616612778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_121
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 716
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67120a1c0b71d12c0800000000000000
+      internalID: -4459382008096743050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_122
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 708
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c364ab7ab23d1db90800000000000000
+      internalID: -7218756543247137220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_123
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 708
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8349f1e3b195af0800000000000000
+      internalID: -407264337668589373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_124
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 714
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebfca9f5cd2c2f50800000000000000
+      internalID: 6857906660899093480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_125
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 714
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d04a3196e790f80800000000000000
+      internalID: -8139835861729276523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 651
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e35a3688aa03000800000000000000
+      internalID: 13698301646159493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_127
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 618
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57f6e05820572050800000000000000
+      internalID: 5775673181212178271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_128
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 603
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823ef8c5977721000800000000000000
+      internalID: 5197912708473640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_129
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 306
+        width: 233
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88142e3b8ead841b0800000000000000
+      internalID: -5672043037687922296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_130
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 696
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a537c978bebd16170800000000000000
+      internalID: 8170053003665765210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_131
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 313
+        width: 285
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d208fc8e91a310dd0800000000000000
+      internalID: -2521670433396260819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_132
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 619
+        width: 52
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91342fc0e74e1f220800000000000000
+      internalID: 2518044896711033625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_133
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 311
+        width: 276
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f86b13e54459ece0800000000000000
+      internalID: -1375475552045274891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_134
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 564
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce79d2feb891b3ba0800000000000000
+      internalID: -6108260380794054676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_135
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 565
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf5d994fc98b40b0800000000000000
+      internalID: -5743345376394649660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_136
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 571
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d990809eea5be70800000000000000
+      internalID: 9130396135449009566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_137
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 567
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540323213532256d0800000000000000
+      internalID: -3003299161808162747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_138
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 571
+        width: 52
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9e96b225cb134e0800000000000000
+      internalID: -2003613298101458440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_139
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 501
+        width: 72
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4cdb22f663578b0800000000000000
+      internalID: -5155154347503532808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_140
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 577
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9982b5c6b45f29d40800000000000000
+      internalID: 5589799791809472665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_141
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 575
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d90e2238e0a07a20800000000000000
+      internalID: 3058121066119301593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_142
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 573
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e529385cc9d090890800000000000000
+      internalID: -7491441538174315938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_143
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 472
+        width: 69
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7260665a08d7c98b0800000000000000
+      internalID: -5144098682879736281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_144
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 541
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ec8236e00a3ff40800000000000000
+      internalID: 5761124331990601357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_145
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 539
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155b1ca6c7a272470800000000000000
+      internalID: 8369705146346747217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_146
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 510
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcabfbf6a2e3cf20800000000000000
+      internalID: 3441843747061214419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_147
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 515
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9a8b1156c516400800000000000000
+      internalID: 315635038051412447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_148
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 515
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500652f002c3e4080800000000000000
+      internalID: -9201350880280616955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_149
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 486
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efa92baf77cdc6b0800000000000000
+      internalID: -5274340237434572825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_150
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 515
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48529a5fab398de20800000000000000
+      internalID: 3375610351908889988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_151
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 521
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016e9315aa7f7e8a0800000000000000
+      internalID: -6275775244838246896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_152
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 424
+        width: 43
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2954635653a720020800000000000000
+      internalID: 2306540328917026194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_153
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 497
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1151edcac22e870800000000000000
+      internalID: 8710573750259880397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_154
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 478
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c388d1127f923110800000000000000
+      internalID: 1239228159754798016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_155
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 491
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5ef7f76cf238580800000000000000
+      internalID: -8826158315126921765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_156
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 488
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bff1053d24d99030800000000000000
+      internalID: 3502063475885211573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_157
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 460
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a22e68a2c54171d0800000000000000
+      internalID: -3354823545062546780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_158
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 482
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e15178e3fe4fb3a0800000000000000
+      internalID: -6647507715491802648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_159
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 498
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96931875e0c135650800000000000000
+      internalID: 6220346358251993449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_160
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 465
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d9bb64f2220f610800000000000000
+      internalID: 1652858649690479922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_161
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 484
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4a79428177612a0800000000000000
+      internalID: -6767090444500753220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_162
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 454
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6208db13b633efb0800000000000000
+      internalID: -4619788649857809813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_163
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbe4b252a3a30690800000000000000
+      internalID: -7637080625522611207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_164
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 434
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff026eaadb8c6c240800000000000000
+      internalID: 4811753968833536255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_165
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 424
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab835f392a567c350800000000000000
+      internalID: 6036905574454868154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_166
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 409
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07109b5e389f57c50800000000000000
+      internalID: 6662505568654655856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_167
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 386
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcf2c4196fd6e3d0800000000000000
+      internalID: -3177606844650423105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_168
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 410
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65da1fff020acc320800000000000000
+      internalID: 2579612750169877846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_169
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 410
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2e9ad1d040f2b20800000000000000
+      internalID: 3111710321915060921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_170
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 382
+        width: 20
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b974002c47f9ec5c0800000000000000
+      internalID: -4193238879215532133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_171
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 408
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8542a283a282f8eb0800000000000000
+      internalID: -4715506123037596584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_172
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 422
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43db95c66cfe54af0800000000000000
+      internalID: -412660155334148812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_173
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 406
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c2f3148c5b78cd0800000000000000
+      internalID: -2555874391816721385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_174
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 392
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca177d600c78ade0800000000000000
+      internalID: -1321670149354874171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_175
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 384
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce57c37a77fe2870800000000000000
+      internalID: 8660131238780559055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_176
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 396
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11de7331ca5332ce0800000000000000
+      internalID: -1431241243400606447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_177
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 373
+        width: 26
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a96d52328e6d0830800000000000000
+      internalID: 4039005946290989472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_178
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 375
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b68da44686614210800000000000000
+      internalID: 1315445293032769200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_179
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 367
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de63c79b3b655470800000000000000
+      internalID: 8382724185113456341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_180
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 406
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2d71c44c46856a0800000000000000
+      internalID: -6460302871209979177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_181
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 388
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7e6f8d8fc0ad090800000000000000
+      internalID: -8009074724393523257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_182
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 370
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da050e6d44ef70c0800000000000000
+      internalID: -4575687675175695663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_183
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 393
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1808dc2ca6900a610800000000000000
+      internalID: 1630313419247550593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_184
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 359
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f5573a2da899fe0800000000000000
+      internalID: -1181760789917900942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_185
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 365
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec6981334e4b77f0800000000000000
+      internalID: -613810873705075477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_186
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 363
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f38b5e317bd11bd0800000000000000
+      internalID: -2661104625375280135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_187
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 309
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dcc40bb84bbcff0800000000000000
+      internalID: -14719661714387584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_188
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 343
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1817c3329ace9caf0800000000000000
+      internalID: -375508882723933823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_189
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 353
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674bbf9faf77a9f70800000000000000
+      internalID: 9194793509049840758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_190
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 348
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58afe31a7b1381680800000000000000
+      internalID: -8784216408432117115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_191
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 345
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c19746a6d17da10800000000000000
+      internalID: 1934046907768314994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_192
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 323
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139f773d07b46dcd0800000000000000
+      internalID: -2533754792393049807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_193
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 311
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe082651bf136fa0800000000000000
+      internalID: -5808764247862669576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_194
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 305
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9949c1747debec0800000000000000
+      internalID: -3549162755899221594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_195
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 276
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ac4f4f051da5400800000000000000
+      internalID: 313793269692942888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_196
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 0
+        width: 298
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bbfa5b6ee6e99e0800000000000000
+      internalID: -1612729679382332615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_197
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 273
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5585055941af6aae0800000000000000
+      internalID: -1538267256389085099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_198
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 269
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37393a684635cd530800000000000000
+      internalID: 3881068670107226995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_199
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 0
+        width: 305
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aeeba133e706b00800000000000000
+      internalID: 819793890138581579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_200
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 293
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631eede866b386c20800000000000000
+      internalID: 3199872846916411702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_201
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 291
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0484841fca6924320800000000000000
+      internalID: 2540758809316968512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_202
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 249
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997a90466876d86a0800000000000000
+      internalID: -6445381664795678823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_203
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 265
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03614cd4855d28520800000000000000
+      internalID: 2702957301614253616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_204
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 257
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a29fd218bb63e50800000000000000
+      internalID: 6788819651804080794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_205
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 0
+        width: 310
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec206273e4462d70800000000000000
+      internalID: 9017971047523167469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_206
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 235
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235c4acbf1d1c3820800000000000000
+      internalID: 2899224282265863474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_207
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 166
+        width: 88
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735e7e454a46a4310800000000000000
+      internalID: 1390034091959117111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_208
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 241
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fcf916fa0bf049e0800000000000000
+      internalID: -1639034239865717512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_209
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 192
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29750340ec84b43f0800000000000000
+      internalID: -915558049569024110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_210
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 186
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f262ebff195609320800000000000000
+      internalID: 2562659865709127215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_211
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 188
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b626e8c09e7c11f0800000000000000
+      internalID: -1072843450910103887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_212
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 198
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d15e310221501d20800000000000000
+      internalID: 3247184537825726931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_213
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 162
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa0db2e830f01520800000000000000
+      internalID: 2670898706143578877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_214
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 194
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5547226865972cad0800000000000000
+      internalID: -2683449015434841003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_215
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 160
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb422fd0dcd7f020800000000000000
+      internalID: 2375610118116101111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_216
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 136
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3736497947699f6c0800000000000000
+      internalID: -4109087757495409805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_217
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 142
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60f0856b439c2630800000000000000
+      internalID: 3903656929058156651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_218
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 138
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40dadb0147538f350800000000000000
+      internalID: 6050644871985605892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_219
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 144
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734a72d34cc3b8a70800000000000000
+      internalID: 8830218307927254071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_220
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 150
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e8ab57ce7eb4ae0800000000000000
+      internalID: -1563901442807656957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_221
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 103
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede30bcefbb6c1510800000000000000
+      internalID: 1521209246198283998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_222
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 126
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee50f996721b3240800000000000000
+      internalID: 4772428530727280357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_223
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 118
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f593314fa8e96b030800000000000000
+      internalID: 3510167279219456351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_224
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 110
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee5e5dd573419420800000000000000
+      internalID: 2634961430492634860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_225
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 98
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0843e1e52fd79c8e0800000000000000
+      internalID: -1672667306676833152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_226
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 106
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fb477359d43b490800000000000000
+      internalID: -7731750831989145761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_227
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 92
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc5299725a3a17b0800000000000000
+      internalID: -5252821889472897802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_228
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 90
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fe9621a4a3b0460800000000000000
+      internalID: 7208919718347534100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_229
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 94
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 127a930616c8990f0800000000000000
+      internalID: -1109701483316009183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_230
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 68
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb1fed49894a8a10800000000000000
+      internalID: 1912421845839059915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_231
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98316ab027d8e510800000000000000
+      internalID: 1578748204959217821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_232
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 72
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832eff6d84867b960800000000000000
+      internalID: 7617671956774511160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_233
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 53
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4564b98ccad301ee0800000000000000
+      internalID: -1292465280746043820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_234
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 75
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf20e077d4ab9f10800000000000000
+      internalID: 2277595281784582086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_235
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 61
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ebc82dca48f6f80800000000000000
+      internalID: -8111118526069293493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_236
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 70
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0757b9d050b6460800000000000000
+      internalID: 7235882782301712618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_237
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 47
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0bf327dcc2eccf0800000000000000
+      internalID: -230197270052622125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_238
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 57
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dab31f3fbc8c8be0800000000000000
+      internalID: -1473648225032095022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Alessandro_Action_v1_239
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 33
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99223dc7a04bcfd20800000000000000
+      internalID: 3313721382974726809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Alessandro_Action_v1_0: -7353174319035471250
+      Alessandro_Action_v1_1: -4367661065199469773
+      Alessandro_Action_v1_10: -3150557949059348280
+      Alessandro_Action_v1_100: 5785127951624062667
+      Alessandro_Action_v1_101: 371308900797498295
+      Alessandro_Action_v1_102: -4559907911735813479
+      Alessandro_Action_v1_103: 3061488692757691414
+      Alessandro_Action_v1_104: -8252221209043954339
+      Alessandro_Action_v1_105: -3647010124454148761
+      Alessandro_Action_v1_106: 5514138801448171671
+      Alessandro_Action_v1_107: -3710902597065344075
+      Alessandro_Action_v1_108: 1337290880902707499
+      Alessandro_Action_v1_109: -3727752933834529466
+      Alessandro_Action_v1_11: -3383866013327459028
+      Alessandro_Action_v1_110: -1126081882672935817
+      Alessandro_Action_v1_111: 6292159261985259392
+      Alessandro_Action_v1_112: 7179508110530523507
+      Alessandro_Action_v1_113: 6911656866753244753
+      Alessandro_Action_v1_114: 5809935598627575757
+      Alessandro_Action_v1_115: -9194677032046606980
+      Alessandro_Action_v1_116: 8392501781534072671
+      Alessandro_Action_v1_117: 5195725806144720787
+      Alessandro_Action_v1_118: 3321657774735363978
+      Alessandro_Action_v1_119: -8075744490028831327
+      Alessandro_Action_v1_12: -4847608849316736385
+      Alessandro_Action_v1_120: 7827709610616612778
+      Alessandro_Action_v1_121: -4459382008096743050
+      Alessandro_Action_v1_122: -7218756543247137220
+      Alessandro_Action_v1_123: -407264337668589373
+      Alessandro_Action_v1_124: 6857906660899093480
+      Alessandro_Action_v1_125: -8139835861729276523
+      Alessandro_Action_v1_126: 13698301646159493
+      Alessandro_Action_v1_127: 5775673181212178271
+      Alessandro_Action_v1_128: 5197912708473640
+      Alessandro_Action_v1_129: -5672043037687922296
+      Alessandro_Action_v1_13: 6370734550545734925
+      Alessandro_Action_v1_130: 8170053003665765210
+      Alessandro_Action_v1_131: -2521670433396260819
+      Alessandro_Action_v1_132: 2518044896711033625
+      Alessandro_Action_v1_133: -1375475552045274891
+      Alessandro_Action_v1_134: -6108260380794054676
+      Alessandro_Action_v1_135: -5743345376394649660
+      Alessandro_Action_v1_136: 9130396135449009566
+      Alessandro_Action_v1_137: -3003299161808162747
+      Alessandro_Action_v1_138: -2003613298101458440
+      Alessandro_Action_v1_139: -5155154347503532808
+      Alessandro_Action_v1_14: 2078195200210352934
+      Alessandro_Action_v1_140: 5589799791809472665
+      Alessandro_Action_v1_141: 3058121066119301593
+      Alessandro_Action_v1_142: -7491441538174315938
+      Alessandro_Action_v1_143: -5144098682879736281
+      Alessandro_Action_v1_144: 5761124331990601357
+      Alessandro_Action_v1_145: 8369705146346747217
+      Alessandro_Action_v1_146: 3441843747061214419
+      Alessandro_Action_v1_147: 315635038051412447
+      Alessandro_Action_v1_148: -9201350880280616955
+      Alessandro_Action_v1_149: -5274340237434572825
+      Alessandro_Action_v1_15: 5871814208668579913
+      Alessandro_Action_v1_150: 3375610351908889988
+      Alessandro_Action_v1_151: -6275775244838246896
+      Alessandro_Action_v1_152: 2306540328917026194
+      Alessandro_Action_v1_153: 8710573750259880397
+      Alessandro_Action_v1_154: 1239228159754798016
+      Alessandro_Action_v1_155: -8826158315126921765
+      Alessandro_Action_v1_156: 3502063475885211573
+      Alessandro_Action_v1_157: -3354823545062546780
+      Alessandro_Action_v1_158: -6647507715491802648
+      Alessandro_Action_v1_159: 6220346358251993449
+      Alessandro_Action_v1_16: 8712922341848237514
+      Alessandro_Action_v1_160: 1652858649690479922
+      Alessandro_Action_v1_161: -6767090444500753220
+      Alessandro_Action_v1_162: -4619788649857809813
+      Alessandro_Action_v1_163: -7637080625522611207
+      Alessandro_Action_v1_164: 4811753968833536255
+      Alessandro_Action_v1_165: 6036905574454868154
+      Alessandro_Action_v1_166: 6662505568654655856
+      Alessandro_Action_v1_167: -3177606844650423105
+      Alessandro_Action_v1_168: 2579612750169877846
+      Alessandro_Action_v1_169: 3111710321915060921
+      Alessandro_Action_v1_17: 7852780590260657552
+      Alessandro_Action_v1_170: -4193238879215532133
+      Alessandro_Action_v1_171: -4715506123037596584
+      Alessandro_Action_v1_172: -412660155334148812
+      Alessandro_Action_v1_173: -2555874391816721385
+      Alessandro_Action_v1_174: -1321670149354874171
+      Alessandro_Action_v1_175: 8660131238780559055
+      Alessandro_Action_v1_176: -1431241243400606447
+      Alessandro_Action_v1_177: 4039005946290989472
+      Alessandro_Action_v1_178: 1315445293032769200
+      Alessandro_Action_v1_179: 8382724185113456341
+      Alessandro_Action_v1_18: 3861533054329555067
+      Alessandro_Action_v1_180: -6460302871209979177
+      Alessandro_Action_v1_181: -8009074724393523257
+      Alessandro_Action_v1_182: -4575687675175695663
+      Alessandro_Action_v1_183: 1630313419247550593
+      Alessandro_Action_v1_184: -1181760789917900942
+      Alessandro_Action_v1_185: -613810873705075477
+      Alessandro_Action_v1_186: -2661104625375280135
+      Alessandro_Action_v1_187: -14719661714387584
+      Alessandro_Action_v1_188: -375508882723933823
+      Alessandro_Action_v1_189: 9194793509049840758
+      Alessandro_Action_v1_19: 8470926292422227426
+      Alessandro_Action_v1_190: -8784216408432117115
+      Alessandro_Action_v1_191: 1934046907768314994
+      Alessandro_Action_v1_192: -2533754792393049807
+      Alessandro_Action_v1_193: -5808764247862669576
+      Alessandro_Action_v1_194: -3549162755899221594
+      Alessandro_Action_v1_195: 313793269692942888
+      Alessandro_Action_v1_196: -1612729679382332615
+      Alessandro_Action_v1_197: -1538267256389085099
+      Alessandro_Action_v1_198: 3881068670107226995
+      Alessandro_Action_v1_199: 819793890138581579
+      Alessandro_Action_v1_2: -2388035385965480194
+      Alessandro_Action_v1_20: -5647290463100903958
+      Alessandro_Action_v1_200: 3199872846916411702
+      Alessandro_Action_v1_201: 2540758809316968512
+      Alessandro_Action_v1_202: -6445381664795678823
+      Alessandro_Action_v1_203: 2702957301614253616
+      Alessandro_Action_v1_204: 6788819651804080794
+      Alessandro_Action_v1_205: 9017971047523167469
+      Alessandro_Action_v1_206: 2899224282265863474
+      Alessandro_Action_v1_207: 1390034091959117111
+      Alessandro_Action_v1_208: -1639034239865717512
+      Alessandro_Action_v1_209: -915558049569024110
+      Alessandro_Action_v1_21: 4609798419977064288
+      Alessandro_Action_v1_210: 2562659865709127215
+      Alessandro_Action_v1_211: -1072843450910103887
+      Alessandro_Action_v1_212: 3247184537825726931
+      Alessandro_Action_v1_213: 2670898706143578877
+      Alessandro_Action_v1_214: -2683449015434841003
+      Alessandro_Action_v1_215: 2375610118116101111
+      Alessandro_Action_v1_216: -4109087757495409805
+      Alessandro_Action_v1_217: 3903656929058156651
+      Alessandro_Action_v1_218: 6050644871985605892
+      Alessandro_Action_v1_219: 8830218307927254071
+      Alessandro_Action_v1_22: 7606226583405356427
+      Alessandro_Action_v1_220: -1563901442807656957
+      Alessandro_Action_v1_221: 1521209246198283998
+      Alessandro_Action_v1_222: 4772428530727280357
+      Alessandro_Action_v1_223: 3510167279219456351
+      Alessandro_Action_v1_224: 2634961430492634860
+      Alessandro_Action_v1_225: -1672667306676833152
+      Alessandro_Action_v1_226: -7731750831989145761
+      Alessandro_Action_v1_227: -5252821889472897802
+      Alessandro_Action_v1_228: 7208919718347534100
+      Alessandro_Action_v1_229: -1109701483316009183
+      Alessandro_Action_v1_23: 8125155831935653461
+      Alessandro_Action_v1_230: 1912421845839059915
+      Alessandro_Action_v1_231: 1578748204959217821
+      Alessandro_Action_v1_232: 7617671956774511160
+      Alessandro_Action_v1_233: -1292465280746043820
+      Alessandro_Action_v1_234: 2277595281784582086
+      Alessandro_Action_v1_235: -8111118526069293493
+      Alessandro_Action_v1_236: 7235882782301712618
+      Alessandro_Action_v1_237: -230197270052622125
+      Alessandro_Action_v1_238: -1473648225032095022
+      Alessandro_Action_v1_239: 3313721382974726809
+      Alessandro_Action_v1_24: 3065497341315061479
+      Alessandro_Action_v1_25: 4273198377082912165
+      Alessandro_Action_v1_26: 3860931979156157054
+      Alessandro_Action_v1_27: -8199547838991135751
+      Alessandro_Action_v1_28: -8434160073385863594
+      Alessandro_Action_v1_29: -7254369510734775092
+      Alessandro_Action_v1_3: -7766290515261175776
+      Alessandro_Action_v1_30: -8512330737963851316
+      Alessandro_Action_v1_31: -2481515117486988934
+      Alessandro_Action_v1_32: -8586863713401575781
+      Alessandro_Action_v1_33: -8078335895988379149
+      Alessandro_Action_v1_34: -6591540886987239294
+      Alessandro_Action_v1_35: -587816380144523540
+      Alessandro_Action_v1_36: -8406917377228885599
+      Alessandro_Action_v1_37: 8538990347801700800
+      Alessandro_Action_v1_38: 425229902708330883
+      Alessandro_Action_v1_39: -1279503346346843991
+      Alessandro_Action_v1_4: 3624336284983615645
+      Alessandro_Action_v1_40: -2054202293093348940
+      Alessandro_Action_v1_41: -5880635394048972766
+      Alessandro_Action_v1_42: 4204450949254204008
+      Alessandro_Action_v1_43: 8425855558878832089
+      Alessandro_Action_v1_44: 2329650460941952461
+      Alessandro_Action_v1_45: -2950159033510969766
+      Alessandro_Action_v1_46: -3225079577750660904
+      Alessandro_Action_v1_47: -7872386527652363873
+      Alessandro_Action_v1_48: -2679573780514184307
+      Alessandro_Action_v1_49: -2731330250635836335
+      Alessandro_Action_v1_5: -6517707176278219925
+      Alessandro_Action_v1_50: -6729493248639479746
+      Alessandro_Action_v1_51: -3334093443036891447
+      Alessandro_Action_v1_52: 5657809880711497548
+      Alessandro_Action_v1_53: 7429692362241602622
+      Alessandro_Action_v1_54: 1646561333114953686
+      Alessandro_Action_v1_55: -4959313744791734676
+      Alessandro_Action_v1_56: -6495379580927325086
+      Alessandro_Action_v1_57: 1673040917823102251
+      Alessandro_Action_v1_58: 4023858499519523501
+      Alessandro_Action_v1_59: -1559479149605448163
+      Alessandro_Action_v1_6: -4289298303446833073
+      Alessandro_Action_v1_60: 3710034706585734101
+      Alessandro_Action_v1_61: 918854637581613585
+      Alessandro_Action_v1_62: -2797605683991921306
+      Alessandro_Action_v1_63: 4952003407950274945
+      Alessandro_Action_v1_64: -2879536935771690586
+      Alessandro_Action_v1_65: 3149552391035271357
+      Alessandro_Action_v1_66: 4447590599276924252
+      Alessandro_Action_v1_67: 7467743876153969043
+      Alessandro_Action_v1_68: -586559044764841642
+      Alessandro_Action_v1_69: 5781668695805784197
+      Alessandro_Action_v1_7: -2985231980322762804
+      Alessandro_Action_v1_70: -3740289887991667156
+      Alessandro_Action_v1_71: 4517626000754930393
+      Alessandro_Action_v1_72: 5616694923989762246
+      Alessandro_Action_v1_73: -7618193667383389470
+      Alessandro_Action_v1_74: -4123563644553286462
+      Alessandro_Action_v1_75: 2324288317891458645
+      Alessandro_Action_v1_76: 5346347978132724269
+      Alessandro_Action_v1_77: -1290416359431812867
+      Alessandro_Action_v1_78: 8378491100005374235
+      Alessandro_Action_v1_79: -2384110750696440506
+      Alessandro_Action_v1_8: 2277591710747846352
+      Alessandro_Action_v1_80: 407540265966575635
+      Alessandro_Action_v1_81: -7897832377410028315
+      Alessandro_Action_v1_82: 3638409631987505028
+      Alessandro_Action_v1_83: 5105183509206184485
+      Alessandro_Action_v1_84: 3582683049987355246
+      Alessandro_Action_v1_85: -4746434447674851300
+      Alessandro_Action_v1_86: -4511440004258091541
+      Alessandro_Action_v1_87: -6114101920017466484
+      Alessandro_Action_v1_88: 3026697272540659451
+      Alessandro_Action_v1_89: -5617507705305271237
+      Alessandro_Action_v1_9: 7084495758160115138
+      Alessandro_Action_v1_90: -6941103828556696810
+      Alessandro_Action_v1_91: 5740536054505077397
+      Alessandro_Action_v1_92: 3369942703980729851
+      Alessandro_Action_v1_93: 2710680192310555043
+      Alessandro_Action_v1_94: -3672536267703030865
+      Alessandro_Action_v1_95: -8648085466741160076
+      Alessandro_Action_v1_96: 4130918242015500990
+      Alessandro_Action_v1_97: 4195636973864945714
+      Alessandro_Action_v1_98: -6177844008758677032
+      Alessandro_Action_v1_99: 7612342053142552568
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

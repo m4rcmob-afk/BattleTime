@@ -1,0 +1,7594 @@
+fileFormatVersion: 2
+guid: 9e2bb338de4018e4da2c0de087ddc2e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3024884692281633277
+    second: Steven_Projectiles_v1_0
+  - first:
+      213: 7721950451788448149
+    second: Steven_Projectiles_v1_1
+  - first:
+      213: 4329868883273641222
+    second: Steven_Projectiles_v1_2
+  - first:
+      213: 6295217515971484103
+    second: Steven_Projectiles_v1_3
+  - first:
+      213: -3881701667470803032
+    second: Steven_Projectiles_v1_4
+  - first:
+      213: 8654062185230680402
+    second: Steven_Projectiles_v1_5
+  - first:
+      213: 7120668020866117480
+    second: Steven_Projectiles_v1_6
+  - first:
+      213: 6081116705987560766
+    second: Steven_Projectiles_v1_7
+  - first:
+      213: 2368635352220309981
+    second: Steven_Projectiles_v1_8
+  - first:
+      213: -4151768760647865363
+    second: Steven_Projectiles_v1_9
+  - first:
+      213: -8872534100350292321
+    second: Steven_Projectiles_v1_10
+  - first:
+      213: -1818905494685793985
+    second: Steven_Projectiles_v1_11
+  - first:
+      213: -3749390304102099771
+    second: Steven_Projectiles_v1_12
+  - first:
+      213: -5164621318494815944
+    second: Steven_Projectiles_v1_13
+  - first:
+      213: 5619449893265665639
+    second: Steven_Projectiles_v1_14
+  - first:
+      213: -1505875963153501984
+    second: Steven_Projectiles_v1_15
+  - first:
+      213: -7867832486277064204
+    second: Steven_Projectiles_v1_16
+  - first:
+      213: 6602519963015222323
+    second: Steven_Projectiles_v1_17
+  - first:
+      213: -6019925197107996614
+    second: Steven_Projectiles_v1_18
+  - first:
+      213: 1637607395640541650
+    second: Steven_Projectiles_v1_19
+  - first:
+      213: -588341660586157705
+    second: Steven_Projectiles_v1_20
+  - first:
+      213: -7135905351252692229
+    second: Steven_Projectiles_v1_21
+  - first:
+      213: -3345959855699205211
+    second: Steven_Projectiles_v1_22
+  - first:
+      213: 3949760517049814102
+    second: Steven_Projectiles_v1_23
+  - first:
+      213: 382385667587382374
+    second: Steven_Projectiles_v1_24
+  - first:
+      213: -963416474452434341
+    second: Steven_Projectiles_v1_25
+  - first:
+      213: 703453347358904995
+    second: Steven_Projectiles_v1_26
+  - first:
+      213: -6554768084185708991
+    second: Steven_Projectiles_v1_27
+  - first:
+      213: 1349175265054888196
+    second: Steven_Projectiles_v1_28
+  - first:
+      213: -4757331165753563911
+    second: Steven_Projectiles_v1_29
+  - first:
+      213: -2365925928231402122
+    second: Steven_Projectiles_v1_30
+  - first:
+      213: -2669820755868525904
+    second: Steven_Projectiles_v1_31
+  - first:
+      213: -2219211338579705490
+    second: Steven_Projectiles_v1_32
+  - first:
+      213: -618181744511120473
+    second: Steven_Projectiles_v1_33
+  - first:
+      213: -7816826286763129020
+    second: Steven_Projectiles_v1_34
+  - first:
+      213: -3847291857455275524
+    second: Steven_Projectiles_v1_35
+  - first:
+      213: -7951944070813527123
+    second: Steven_Projectiles_v1_36
+  - first:
+      213: 1352771083980990342
+    second: Steven_Projectiles_v1_37
+  - first:
+      213: 2231110380816602738
+    second: Steven_Projectiles_v1_38
+  - first:
+      213: -7886197709464397546
+    second: Steven_Projectiles_v1_39
+  - first:
+      213: 5071706699143132601
+    second: Steven_Projectiles_v1_40
+  - first:
+      213: 544553316931224006
+    second: Steven_Projectiles_v1_41
+  - first:
+      213: -6056789598613182044
+    second: Steven_Projectiles_v1_42
+  - first:
+      213: -1711919367958466120
+    second: Steven_Projectiles_v1_43
+  - first:
+      213: 1494489241794189932
+    second: Steven_Projectiles_v1_44
+  - first:
+      213: 4199441663009328086
+    second: Steven_Projectiles_v1_45
+  - first:
+      213: -5491882052419387202
+    second: Steven_Projectiles_v1_46
+  - first:
+      213: 553146949256863566
+    second: Steven_Projectiles_v1_47
+  - first:
+      213: 6391419575692275797
+    second: Steven_Projectiles_v1_48
+  - first:
+      213: -5911237347275540807
+    second: Steven_Projectiles_v1_49
+  - first:
+      213: 1639804399621767462
+    second: Steven_Projectiles_v1_50
+  - first:
+      213: 5413456173483838104
+    second: Steven_Projectiles_v1_51
+  - first:
+      213: 5474074419450744616
+    second: Steven_Projectiles_v1_52
+  - first:
+      213: -8853713728605342222
+    second: Steven_Projectiles_v1_53
+  - first:
+      213: 914136801857987013
+    second: Steven_Projectiles_v1_54
+  - first:
+      213: 5015859798226430790
+    second: Steven_Projectiles_v1_55
+  - first:
+      213: 1039080553400629829
+    second: Steven_Projectiles_v1_56
+  - first:
+      213: -8156731638939809339
+    second: Steven_Projectiles_v1_57
+  - first:
+      213: 6901349362610042119
+    second: Steven_Projectiles_v1_58
+  - first:
+      213: -1585060445885537030
+    second: Steven_Projectiles_v1_59
+  - first:
+      213: 4899825723746844895
+    second: Steven_Projectiles_v1_60
+  - first:
+      213: 5341216416950505254
+    second: Steven_Projectiles_v1_61
+  - first:
+      213: 7040129671028130306
+    second: Steven_Projectiles_v1_62
+  - first:
+      213: -250174671174012236
+    second: Steven_Projectiles_v1_63
+  - first:
+      213: 6322349004204342158
+    second: Steven_Projectiles_v1_64
+  - first:
+      213: 3874816751140233943
+    second: Steven_Projectiles_v1_65
+  - first:
+      213: 4930935981236189833
+    second: Steven_Projectiles_v1_66
+  - first:
+      213: 3992149668759043537
+    second: Steven_Projectiles_v1_67
+  - first:
+      213: 9153236617570932427
+    second: Steven_Projectiles_v1_68
+  - first:
+      213: -184745117148859237
+    second: Steven_Projectiles_v1_69
+  - first:
+      213: 1421931338154486897
+    second: Steven_Projectiles_v1_70
+  - first:
+      213: -5278851188457608277
+    second: Steven_Projectiles_v1_71
+  - first:
+      213: 1458879686007862855
+    second: Steven_Projectiles_v1_72
+  - first:
+      213: 1193105967765379259
+    second: Steven_Projectiles_v1_73
+  - first:
+      213: 4470121962817065259
+    second: Steven_Projectiles_v1_74
+  - first:
+      213: -3673733694192240962
+    second: Steven_Projectiles_v1_75
+  - first:
+      213: 1244099140491598940
+    second: Steven_Projectiles_v1_76
+  - first:
+      213: 3259393424873444165
+    second: Steven_Projectiles_v1_77
+  - first:
+      213: -1546835046477300985
+    second: Steven_Projectiles_v1_78
+  - first:
+      213: -2662123685912467478
+    second: Steven_Projectiles_v1_79
+  - first:
+      213: 1537553582728400872
+    second: Steven_Projectiles_v1_80
+  - first:
+      213: 3794935861990202001
+    second: Steven_Projectiles_v1_81
+  - first:
+      213: -1041056963903311700
+    second: Steven_Projectiles_v1_82
+  - first:
+      213: -4274569723295349473
+    second: Steven_Projectiles_v1_83
+  - first:
+      213: 6799631954961586225
+    second: Steven_Projectiles_v1_84
+  - first:
+      213: 2485512716638040973
+    second: Steven_Projectiles_v1_85
+  - first:
+      213: -5136428683158265492
+    second: Steven_Projectiles_v1_86
+  - first:
+      213: -2974351775138536843
+    second: Steven_Projectiles_v1_87
+  - first:
+      213: 3038267771399687422
+    second: Steven_Projectiles_v1_88
+  - first:
+      213: -4470655765756102943
+    second: Steven_Projectiles_v1_89
+  - first:
+      213: -2320885692757578420
+    second: Steven_Projectiles_v1_90
+  - first:
+      213: 4872234044218149312
+    second: Steven_Projectiles_v1_91
+  - first:
+      213: -9132764675138502488
+    second: Steven_Projectiles_v1_92
+  - first:
+      213: 4807856709786593685
+    second: Steven_Projectiles_v1_93
+  - first:
+      213: -4194539543241789322
+    second: Steven_Projectiles_v1_94
+  - first:
+      213: 7058919884695264982
+    second: Steven_Projectiles_v1_95
+  - first:
+      213: 3457426499332226536
+    second: Steven_Projectiles_v1_96
+  - first:
+      213: -7806060239509372509
+    second: Steven_Projectiles_v1_97
+  - first:
+      213: 3228952463744871881
+    second: Steven_Projectiles_v1_98
+  - first:
+      213: -3133796701036711011
+    second: Steven_Projectiles_v1_99
+  - first:
+      213: -8385162648105570229
+    second: Steven_Projectiles_v1_100
+  - first:
+      213: -162023594383519502
+    second: Steven_Projectiles_v1_101
+  - first:
+      213: 316854166398550302
+    second: Steven_Projectiles_v1_102
+  - first:
+      213: 1166927179188622401
+    second: Steven_Projectiles_v1_103
+  - first:
+      213: 466135438477485191
+    second: Steven_Projectiles_v1_104
+  - first:
+      213: 7389511617830169280
+    second: Steven_Projectiles_v1_105
+  - first:
+      213: 2261327036598348004
+    second: Steven_Projectiles_v1_106
+  - first:
+      213: -1713662416026420235
+    second: Steven_Projectiles_v1_107
+  - first:
+      213: -1069905777061473945
+    second: Steven_Projectiles_v1_108
+  - first:
+      213: -3533366381670945951
+    second: Steven_Projectiles_v1_109
+  - first:
+      213: 771790992798010852
+    second: Steven_Projectiles_v1_110
+  - first:
+      213: 4124351805156737966
+    second: Steven_Projectiles_v1_111
+  - first:
+      213: 3949347119646446900
+    second: Steven_Projectiles_v1_112
+  - first:
+      213: 917798807771003702
+    second: Steven_Projectiles_v1_113
+  - first:
+      213: 509034383208211318
+    second: Steven_Projectiles_v1_114
+  - first:
+      213: -2921893984256291925
+    second: Steven_Projectiles_v1_115
+  - first:
+      213: 4672087281348119349
+    second: Steven_Projectiles_v1_116
+  - first:
+      213: 3086097488215285555
+    second: Steven_Projectiles_v1_117
+  - first:
+      213: 9049475178189581605
+    second: Steven_Projectiles_v1_118
+  - first:
+      213: -3774859338504711345
+    second: Steven_Projectiles_v1_119
+  - first:
+      213: 5008843956472041734
+    second: Steven_Projectiles_v1_120
+  - first:
+      213: 9213375343541774173
+    second: Steven_Projectiles_v1_121
+  - first:
+      213: 6893263151631009375
+    second: Steven_Projectiles_v1_122
+  - first:
+      213: 8661003705682385137
+    second: Steven_Projectiles_v1_123
+  - first:
+      213: 6218670378561846601
+    second: Steven_Projectiles_v1_124
+  - first:
+      213: -3413937798533662549
+    second: Steven_Projectiles_v1_125
+  - first:
+      213: 6725349351742130952
+    second: Steven_Projectiles_v1_126
+  - first:
+      213: -828211648440113430
+    second: Steven_Projectiles_v1_127
+  - first:
+      213: -6719550947933714920
+    second: Steven_Projectiles_v1_128
+  - first:
+      213: 6769641158181201593
+    second: Steven_Projectiles_v1_129
+  - first:
+      213: 1991235571349287962
+    second: Steven_Projectiles_v1_130
+  - first:
+      213: -639910103728146290
+    second: Steven_Projectiles_v1_131
+  - first:
+      213: -7490971145598866242
+    second: Steven_Projectiles_v1_132
+  - first:
+      213: 1441116119800986069
+    second: Steven_Projectiles_v1_133
+  - first:
+      213: -4720261762817401123
+    second: Steven_Projectiles_v1_134
+  - first:
+      213: 1801308796022186018
+    second: Steven_Projectiles_v1_135
+  - first:
+      213: 1310418244265494848
+    second: Steven_Projectiles_v1_136
+  - first:
+      213: 8210867797416761477
+    second: Steven_Projectiles_v1_137
+  - first:
+      213: -5915013745242424190
+    second: Steven_Projectiles_v1_138
+  - first:
+      213: 4230753426922249988
+    second: Steven_Projectiles_v1_139
+  - first:
+      213: -1310303798346915857
+    second: Steven_Projectiles_v1_140
+  - first:
+      213: -6081578589800834219
+    second: Steven_Projectiles_v1_141
+  - first:
+      213: -1321965464070473021
+    second: Steven_Projectiles_v1_142
+  - first:
+      213: 694143711747395414
+    second: Steven_Projectiles_v1_143
+  - first:
+      213: -3954830209941840908
+    second: Steven_Projectiles_v1_144
+  - first:
+      213: -2126869394219150916
+    second: Steven_Projectiles_v1_145
+  - first:
+      213: -8001497722204386938
+    second: Steven_Projectiles_v1_146
+  - first:
+      213: -6623385252855933673
+    second: Steven_Projectiles_v1_147
+  - first:
+      213: -1336990038191898626
+    second: Steven_Projectiles_v1_148
+  - first:
+      213: -7781115556280627695
+    second: Steven_Projectiles_v1_149
+  - first:
+      213: 5853291340026377698
+    second: Steven_Projectiles_v1_150
+  - first:
+      213: 4397108057926558665
+    second: Steven_Projectiles_v1_151
+  - first:
+      213: -2432042245615081409
+    second: Steven_Projectiles_v1_152
+  - first:
+      213: -8527610301491929624
+    second: Steven_Projectiles_v1_153
+  - first:
+      213: -8545689746305063346
+    second: Steven_Projectiles_v1_154
+  - first:
+      213: -3562220965021683676
+    second: Steven_Projectiles_v1_155
+  - first:
+      213: -5954256110771178212
+    second: Steven_Projectiles_v1_156
+  - first:
+      213: -5114373663688828168
+    second: Steven_Projectiles_v1_157
+  - first:
+      213: -32309227698785486
+    second: Steven_Projectiles_v1_158
+  - first:
+      213: 3723564233249196619
+    second: Steven_Projectiles_v1_159
+  - first:
+      213: -8745493249474470722
+    second: Steven_Projectiles_v1_160
+  - first:
+      213: -8896272340106206218
+    second: Steven_Projectiles_v1_161
+  - first:
+      213: -836601870264453617
+    second: Steven_Projectiles_v1_162
+  - first:
+      213: -3171680459178964112
+    second: Steven_Projectiles_v1_163
+  - first:
+      213: -571014676881075873
+    second: Steven_Projectiles_v1_164
+  - first:
+      213: -1710258221045237467
+    second: Steven_Projectiles_v1_165
+  - first:
+      213: 3784174372604567700
+    second: Steven_Projectiles_v1_166
+  - first:
+      213: 9132946062462795263
+    second: Steven_Projectiles_v1_167
+  - first:
+      213: 1354354412017116393
+    second: Steven_Projectiles_v1_168
+  - first:
+      213: 5697735598357630496
+    second: Steven_Projectiles_v1_169
+  - first:
+      213: 5029806612141443662
+    second: Steven_Projectiles_v1_170
+  - first:
+      213: 5425646631286700681
+    second: Steven_Projectiles_v1_171
+  - first:
+      213: 5703623835653680429
+    second: Steven_Projectiles_v1_172
+  - first:
+      213: -8450456263274946038
+    second: Steven_Projectiles_v1_173
+  - first:
+      213: -7644971191398469389
+    second: Steven_Projectiles_v1_174
+  - first:
+      213: 8882207749869421664
+    second: Steven_Projectiles_v1_175
+  - first:
+      213: -8383492147648330193
+    second: Steven_Projectiles_v1_176
+  - first:
+      213: 5460294450444811148
+    second: Steven_Projectiles_v1_177
+  - first:
+      213: 5501922526401917071
+    second: Steven_Projectiles_v1_178
+  - first:
+      213: 535166296236450181
+    second: Steven_Projectiles_v1_179
+  - first:
+      213: 7334819286330562386
+    second: Steven_Projectiles_v1_180
+  - first:
+      213: -2882734524617802560
+    second: Steven_Projectiles_v1_181
+  - first:
+      213: 133483751322031403
+    second: Steven_Projectiles_v1_182
+  - first:
+      213: -3123118256557284494
+    second: Steven_Projectiles_v1_183
+  - first:
+      213: 9114058539128014328
+    second: Steven_Projectiles_v1_184
+  - first:
+      213: -3222861107892678271
+    second: Steven_Projectiles_v1_185
+  - first:
+      213: -561381465763878748
+    second: Steven_Projectiles_v1_186
+  - first:
+      213: -2772085706021396509
+    second: Steven_Projectiles_v1_187
+  - first:
+      213: -4008931936183033776
+    second: Steven_Projectiles_v1_188
+  - first:
+      213: 1998905834749624167
+    second: Steven_Projectiles_v1_189
+  - first:
+      213: 4692373104709760907
+    second: Steven_Projectiles_v1_190
+  - first:
+      213: -1859977791181214975
+    second: Steven_Projectiles_v1_191
+  - first:
+      213: 6153280719355768192
+    second: Steven_Projectiles_v1_192
+  - first:
+      213: 273789316475094595
+    second: Steven_Projectiles_v1_193
+  - first:
+      213: -5983818737501481220
+    second: Steven_Projectiles_v1_194
+  - first:
+      213: 7909214340906950091
+    second: Steven_Projectiles_v1_195
+  - first:
+      213: 7802184280787447110
+    second: Steven_Projectiles_v1_196
+  - first:
+      213: -1115739550586901958
+    second: Steven_Projectiles_v1_197
+  - first:
+      213: 1273569157782247927
+    second: Steven_Projectiles_v1_198
+  - first:
+      213: -4892564034069926056
+    second: Steven_Projectiles_v1_199
+  - first:
+      213: 1620221310870416899
+    second: Steven_Projectiles_v1_200
+  - first:
+      213: -618760079503650190
+    second: Steven_Projectiles_v1_201
+  - first:
+      213: 7688194211315044702
+    second: Steven_Projectiles_v1_202
+  - first:
+      213: -1080591569927872549
+    second: Steven_Projectiles_v1_203
+  - first:
+      213: 5735468062952268617
+    second: Steven_Projectiles_v1_204
+  - first:
+      213: -4100631375655433576
+    second: Steven_Projectiles_v1_205
+  - first:
+      213: -3378135155028196701
+    second: Steven_Projectiles_v1_206
+  - first:
+      213: -7977708119187268705
+    second: Steven_Projectiles_v1_207
+  - first:
+      213: -326529272388067528
+    second: Steven_Projectiles_v1_208
+  - first:
+      213: -7072042158561951081
+    second: Steven_Projectiles_v1_209
+  - first:
+      213: 3803027615638793405
+    second: Steven_Projectiles_v1_210
+  - first:
+      213: -7482042987495542538
+    second: Steven_Projectiles_v1_211
+  - first:
+      213: -6935967271259653266
+    second: Steven_Projectiles_v1_212
+  - first:
+      213: -4961894002379517081
+    second: Steven_Projectiles_v1_213
+  - first:
+      213: 6765967709964545094
+    second: Steven_Projectiles_v1_214
+  - first:
+      213: -8644546098847178344
+    second: Steven_Projectiles_v1_215
+  - first:
+      213: -6340143008778587668
+    second: Steven_Projectiles_v1_216
+  - first:
+      213: -6132678865985306691
+    second: Steven_Projectiles_v1_217
+  - first:
+      213: 3033528555658432733
+    second: Steven_Projectiles_v1_218
+  - first:
+      213: -3435637990532947575
+    second: Steven_Projectiles_v1_219
+  - first:
+      213: 2344254496437429924
+    second: Steven_Projectiles_v1_220
+  - first:
+      213: 1509704771416904435
+    second: Steven_Projectiles_v1_221
+  - first:
+      213: 7263684316340324996
+    second: Steven_Projectiles_v1_222
+  - first:
+      213: -1126800126508645864
+    second: Steven_Projectiles_v1_223
+  - first:
+      213: -4455413949160761950
+    second: Steven_Projectiles_v1_224
+  - first:
+      213: -4533023035952944997
+    second: Steven_Projectiles_v1_225
+  - first:
+      213: -1615875644236673657
+    second: Steven_Projectiles_v1_226
+  - first:
+      213: -2242741749678875821
+    second: Steven_Projectiles_v1_227
+  - first:
+      213: -1276499316907857042
+    second: Steven_Projectiles_v1_228
+  - first:
+      213: 7786037467181540340
+    second: Steven_Projectiles_v1_229
+  - first:
+      213: -2442857319143925306
+    second: Steven_Projectiles_v1_230
+  - first:
+      213: 7484559674900817767
+    second: Steven_Projectiles_v1_231
+  - first:
+      213: -9194351108501939446
+    second: Steven_Projectiles_v1_232
+  - first:
+      213: 4461932984187317031
+    second: Steven_Projectiles_v1_233
+  - first:
+      213: -6596921820681010627
+    second: Steven_Projectiles_v1_234
+  - first:
+      213: 5933336343801569194
+    second: Steven_Projectiles_v1_235
+  - first:
+      213: 2848661263413974252
+    second: Steven_Projectiles_v1_236
+  - first:
+      213: 4786418472261583305
+    second: Steven_Projectiles_v1_237
+  - first:
+      213: -3504390185427603286
+    second: Steven_Projectiles_v1_238
+  - first:
+      213: -5855513068190317059
+    second: Steven_Projectiles_v1_239
+  - first:
+      213: -9027067078977091871
+    second: Steven_Projectiles_v1_240
+  - first:
+      213: -379619975399642174
+    second: Steven_Projectiles_v1_241
+  - first:
+      213: 3639804282379135632
+    second: Steven_Projectiles_v1_242
+  - first:
+      213: 5048063863125193184
+    second: Steven_Projectiles_v1_243
+  - first:
+      213: 6356174468740432008
+    second: Steven_Projectiles_v1_244
+  - first:
+      213: 9130994201105285294
+    second: Steven_Projectiles_v1_245
+  - first:
+      213: -2079605207214838395
+    second: Steven_Projectiles_v1_246
+  - first:
+      213: -3468984375347140189
+    second: Steven_Projectiles_v1_247
+  - first:
+      213: 6581785009517456255
+    second: Steven_Projectiles_v1_248
+  - first:
+      213: 1866142754033380673
+    second: Steven_Projectiles_v1_249
+  - first:
+      213: 4015117797423462844
+    second: Steven_Projectiles_v1_250
+  - first:
+      213: -703496747550591760
+    second: Steven_Projectiles_v1_251
+  - first:
+      213: 2267349621724141667
+    second: Steven_Projectiles_v1_252
+  - first:
+      213: 7309977694212660709
+    second: Steven_Projectiles_v1_253
+  - first:
+      213: 8585014708705586971
+    second: Steven_Projectiles_v1_254
+  - first:
+      213: 4629119755187077630
+    second: Steven_Projectiles_v1_255
+  - first:
+      213: 6817301734676875897
+    second: Steven_Projectiles_v1_256
+  - first:
+      213: 815345967863766791
+    second: Steven_Projectiles_v1_257
+  - first:
+      213: 61033879194252429
+    second: Steven_Projectiles_v1_258
+  - first:
+      213: 7999377904190894827
+    second: Steven_Projectiles_v1_259
+  - first:
+      213: 815750322604681144
+    second: Steven_Projectiles_v1_260
+  - first:
+      213: 6661767221555775407
+    second: Steven_Projectiles_v1_261
+  - first:
+      213: 6177510461402811736
+    second: Steven_Projectiles_v1_262
+  - first:
+      213: -7684611475797694013
+    second: Steven_Projectiles_v1_263
+  - first:
+      213: -6361032133159945696
+    second: Steven_Projectiles_v1_264
+  - first:
+      213: -1588028218367128223
+    second: Steven_Projectiles_v1_265
+  - first:
+      213: -2109138752292992765
+    second: Steven_Projectiles_v1_266
+  - first:
+      213: -8938057631422490433
+    second: Steven_Projectiles_v1_267
+  - first:
+      213: 2079740911143055034
+    second: Steven_Projectiles_v1_268
+  - first:
+      213: -6753006650238239103
+    second: Steven_Projectiles_v1_269
+  - first:
+      213: -1872278970771042060
+    second: Steven_Projectiles_v1_270
+  - first:
+      213: -1627919254103400841
+    second: Steven_Projectiles_v1_271
+  - first:
+      213: 4181245913540429340
+    second: Steven_Projectiles_v1_272
+  - first:
+      213: 4471681750760985795
+    second: Steven_Projectiles_v1_273
+  - first:
+      213: -4039309279186239442
+    second: Steven_Projectiles_v1_274
+  - first:
+      213: -1547468063379566847
+    second: Steven_Projectiles_v1_275
+  - first:
+      213: -3913050876871099672
+    second: Steven_Projectiles_v1_276
+  - first:
+      213: 1289874724174836162
+    second: Steven_Projectiles_v1_277
+  - first:
+      213: 1383453296229749193
+    second: Steven_Projectiles_v1_278
+  - first:
+      213: -5531590613915173922
+    second: Steven_Projectiles_v1_279
+  - first:
+      213: -853941754974014256
+    second: Steven_Projectiles_v1_280
+  - first:
+      213: -593627048445530052
+    second: Steven_Projectiles_v1_281
+  - first:
+      213: -7269025451952159247
+    second: Steven_Projectiles_v1_282
+  - first:
+      213: -5037562343086546001
+    second: Steven_Projectiles_v1_283
+  - first:
+      213: 3371657851076105381
+    second: Steven_Projectiles_v1_284
+  - first:
+      213: -6972491872921165479
+    second: Steven_Projectiles_v1_285
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 6
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306590e16637506d0800000000000000
+      internalID: -3024884692281633277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_1
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1098
+        width: 45
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5918404f501e92b60800000000000000
+      internalID: 7721950451788448149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_2
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1123
+        width: 75
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dea870fc8c61c30800000000000000
+      internalID: 4329868883273641222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_3
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1129
+        width: 145
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c91c4f2afa1d5750800000000000000
+      internalID: 6295217515971484103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_4
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1132
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af7c5a46ec612ac0800000000000000
+      internalID: -3881701667470803032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_5
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1158
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251c0dec4b7691870800000000000000
+      internalID: 8654062185230680402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_6
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1138
+        width: 85
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f653b86d1b1d260800000000000000
+      internalID: 7120668020866117480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_7
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1120
+        width: 157
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35051acc67746450800000000000000
+      internalID: 6081116705987560766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_8
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1138
+        width: 55
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd91683ad451fd020800000000000000
+      internalID: 2368635352220309981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_9
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1156
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb25082f44f166c0800000000000000
+      internalID: -4151768760647865363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_10
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1114
+        width: 299
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ea4139e3d6ed480800000000000000
+      internalID: -8872534100350292321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_11
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1130
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f314f3de613f1c6e0800000000000000
+      internalID: -1818905494685793985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_12
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 819
+        width: 297
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c453bf226d77fbc0800000000000000
+      internalID: -3749390304102099771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_13
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1140
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839f4bf26449358b0800000000000000
+      internalID: -5164621318494815944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_14
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1132
+        width: 73
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ee431a7eb4cfd40800000000000000
+      internalID: 5619449893265665639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_15
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1146
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0bf6c3acd0a1be0800000000000000
+      internalID: -1505875963153501984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_16
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 1142
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f95d2f0a08dfc290800000000000000
+      internalID: -7867832486277064204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_17
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1122
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33492f9bcecd0ab50800000000000000
+      internalID: 6602519963015222323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_18
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 807
+        width: 307
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3854fb9dede47ca0800000000000000
+      internalID: -6019925197107996614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_19
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 1139
+        width: 67
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d105baff33f9b610800000000000000
+      internalID: 1637607395640541650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_20
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1134
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779d23a706ac5d7f0800000000000000
+      internalID: -588341660586157705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_21
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 1134
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf236c304eb28fc90800000000000000
+      internalID: -7135905351252692229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_22
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1166
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3e4582d33c091d0800000000000000
+      internalID: -3345959855699205211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_23
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1132
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c0e96734e50d630800000000000000
+      internalID: 3949760517049814102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_24
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1140
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c1fbb1db18e4500800000000000000
+      internalID: 382385667587382374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_25
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 1140
+        width: 91
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52e08522d141a2f0800000000000000
+      internalID: -963416474452434341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_26
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1116
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a21365a71b23c900800000000000000
+      internalID: 703453347358904995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_27
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1136
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1460b05f729c805a0800000000000000
+      internalID: -6554768084185708991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1035
+        width: 11
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401175d51cb39b210800000000000000
+      internalID: 1349175265054888196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_29
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1023
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f42d5a92809afdb0800000000000000
+      internalID: -4757331165753563911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_30
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 827
+        width: 285
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67581ea47ea8a2fd0800000000000000
+      internalID: -2365925928231402122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_31
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 823
+        width: 321
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0badd78fa24e2fad0800000000000000
+      internalID: -2669820755868525904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_32
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 975
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e610072ab07c331e0800000000000000
+      internalID: -2219211338579705490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_33
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1001
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab88c78af6cb67f0800000000000000
+      internalID: -618181744511120473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_34
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1001
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4474c8258ed058390800000000000000
+      internalID: -7816826286763129020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_35
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 999
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf12021807cab9ac0800000000000000
+      internalID: -3847291857455275524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_36
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 976
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3d261bff405a190800000000000000
+      internalID: -7951944070813527123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_37
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1005
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6876b13322206c210800000000000000
+      internalID: 1352771083980990342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_38
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1005
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2769247021f76fe10800000000000000
+      internalID: 2231110380816602738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_39
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 976
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61910e257f89e8290800000000000000
+      internalID: -7886197709464397546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_40
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 984
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5356f2f52526640800000000000000
+      internalID: 5071706699143132601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_41
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 982
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c142f84b54ae8700800000000000000
+      internalID: 544553316931224006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_42
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 956
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9616743f5f1fba0800000000000000
+      internalID: -6056789598613182044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_43
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 968
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b179bca76a0e38e0800000000000000
+      internalID: -1711919367958466120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_44
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 962
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a19c91c0e7db410800000000000000
+      internalID: 1494489241794189932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_45
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 984
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db85a261f9674a30800000000000000
+      internalID: 4199441663009328086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_46
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 984
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0033dde5ae8c3b0800000000000000
+      internalID: -5491882052419387202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_47
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 954
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fdb0b383c2da700800000000000000
+      internalID: 553146949256863566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_48
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 982
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550bd9bad32e2b850800000000000000
+      internalID: 6391419575692275797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_49
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 985
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b67e94a3f017fda0800000000000000
+      internalID: -5911237347275540807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_50
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 958
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6210494d961c1c610800000000000000
+      internalID: 1639804399621767462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_51
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 956
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a46a345b5702b40800000000000000
+      internalID: 5413456173483838104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_52
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 960
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f0a6d7ea1d7fb40800000000000000
+      internalID: 5474074419450744616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_53
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 970
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5ba77d54a412580800000000000000
+      internalID: -8853713728605342222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_54
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 962
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c16bd6f39aafac00800000000000000
+      internalID: 914136801857987013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_55
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 968
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64be27c49e9eb9540800000000000000
+      internalID: 5015859798226430790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_56
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 940
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54af57e024e8b6e00800000000000000
+      internalID: 1039080553400629829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_57
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 934
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c98dc46ac77dce80800000000000000
+      internalID: -8156731638939809339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_58
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 920
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7057d3d2ea486cf50800000000000000
+      internalID: 6901349362610042119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_59
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 922
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af468772cebb00ae0800000000000000
+      internalID: -1585060445885537030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_60
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 938
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0804d098daff340800000000000000
+      internalID: 4899825723746844895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_61
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 922
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fc1d04800df1a40800000000000000
+      internalID: 5341216416950505254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_62
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 928
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202c156b2a093b160800000000000000
+      internalID: 7040129671028130306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_63
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 906
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b27fd84673378cf0800000000000000
+      internalID: -250174671174012236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 770
+        width: 111
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bf4ad0cee7db750800000000000000
+      internalID: 6322349004204342158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_65
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 861
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d262753e4d16c530800000000000000
+      internalID: 3874816751140233943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_66
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 869
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a76c356243e6440800000000000000
+      internalID: 4930935981236189833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_67
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 803
+        width: 71
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd7390f8f6f66730800000000000000
+      internalID: 3992149668759043537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_68
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 803
+        width: 81
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6d96f2534d60f70800000000000000
+      internalID: 9153236617570932427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_69
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 857
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94ba567b47af6df0800000000000000
+      internalID: -184745117148859237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_70
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 853
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ca1b1b407bbb310800000000000000
+      internalID: 1421931338154486897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_71
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 836
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: babe5d900d0cdb6b0800000000000000
+      internalID: -5278851188457608277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_72
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 821
+        width: 69
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746388e485bfe3410800000000000000
+      internalID: 1458879686007862855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_73
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 841
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8dd0c6e83ce8010800000000000000
+      internalID: 1193105967765379259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_74
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 837
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b211260dd30190e30800000000000000
+      internalID: 4470121962817065259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_75
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 837
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6b94e5ba6440dc0800000000000000
+      internalID: -3673733694192240962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_76
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 841
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cde56a39de34110800000000000000
+      internalID: 1244099140491598940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_77
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 857
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54353d80d01bb3d20800000000000000
+      internalID: 3259393424873444165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_78
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 853
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b789088b9888ae0800000000000000
+      internalID: -1546835046477300985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_79
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 824
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7a809bc9c3e0bd0800000000000000
+      internalID: -2662123685912467478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_80
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 807
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efc7a156dc765510800000000000000
+      internalID: 1537553582728400872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_81
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 830
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a115f5f025aa430800000000000000
+      internalID: 3794935861990202001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_82
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 830
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0b893053c6d81f0800000000000000
+      internalID: -1041056963903311700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_83
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 839
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15475bfb7dada4c0800000000000000
+      internalID: -4274569723295349473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_84
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 815
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13851eeac352d5e50800000000000000
+      internalID: 6799631954961586225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_85
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 833
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d833def95a05e7220800000000000000
+      internalID: 2485512716638040973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_86
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 601
+        width: 285
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61693e935db7b8b0800000000000000
+      internalID: -5136428683158265492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_87
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 615
+        width: 305
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572a0ddb1daf8b6d0800000000000000
+      internalID: -2974351775138536843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_88
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 815
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efccbcec0781a2a20800000000000000
+      internalID: 3038267771399687422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_89
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 823
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e63e01844a05f1c0800000000000000
+      internalID: -4470655765756102943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_90
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 810
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4de5ee42ce8acfd0800000000000000
+      internalID: -2320885692757578420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 666
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9003c8c07ad9340800000000000000
+      internalID: 4872234044218149312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 411
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a042295ae6e14180800000000000000
+      internalID: -9132764675138502488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_93
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 672
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599eec55430f8b240800000000000000
+      internalID: 4807856709786593685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_94
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 665
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6707eb052800ac5c0800000000000000
+      internalID: -4194539543241789322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_95
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 663
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ded3314c3256f160800000000000000
+      internalID: 7058919884695264982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_96
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 677
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed38b9351f3bff20800000000000000
+      internalID: 3457426499332226536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_97
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 675
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a14eb8029d4ba390800000000000000
+      internalID: -7806060239509372509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_98
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 663
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cda226782b8fcc20800000000000000
+      internalID: 3228952463744871881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_99
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 676
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d937a6401848284d0800000000000000
+      internalID: -3133796701036711011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_100
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 682
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b403bcf7ffae1ab80800000000000000
+      internalID: -8385162648105570229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_101
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 666
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0d98b366060cdf0800000000000000
+      internalID: -162023594383519502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_102
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 661
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11c9c18f21b56400800000000000000
+      internalID: 316854166398550302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_103
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 663
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144594a3612c13010800000000000000
+      internalID: 1166927179188622401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_104
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 652
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784ebab26bb087600800000000000000
+      internalID: 466135438477485191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_105
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 678
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caa3644aa1dc8660800000000000000
+      internalID: 7389511617830169280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_106
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 672
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e86e6175f8d16f10800000000000000
+      internalID: 2261327036598348004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_107
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 664
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbbecbac19d738e0800000000000000
+      internalID: -1713662416026420235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_108
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 673
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761dc174d5ee621f0800000000000000
+      internalID: -1069905777061473945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_109
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 675
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16b22371ff5f6fec0800000000000000
+      internalID: -3533366381670945951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_110
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 223
+        width: 295
+        height: 369
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed429e91d3f5ba00800000000000000
+      internalID: 771790992798010852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_111
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 663
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3cb137d14ac3930800000000000000
+      internalID: 4124351805156737966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_112
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 653
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4351d31e746eec630800000000000000
+      internalID: 3949347119646446900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_113
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 648
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bb778272dacbc00800000000000000
+      internalID: 917798807771003702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_114
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 631
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673e5951314701700800000000000000
+      internalID: 509034383208211318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_115
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 655
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab8d05f6e85377d0800000000000000
+      internalID: -2921893984256291925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_116
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 672
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b006ce0a696d040800000000000000
+      internalID: 4672087281348119349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_117
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 665
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f1c4f805504da20800000000000000
+      internalID: 3086097488215285555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_118
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 645
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d64b77ab1369d70800000000000000
+      internalID: 9049475178189581605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_119
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 673
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f435c538e610d9bc0800000000000000
+      internalID: -3774859338504711345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_120
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 698
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601d0e85a0df28540800000000000000
+      internalID: 5008843956472041734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_121
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 134
+        width: 309
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5766267f0c7cdf70800000000000000
+      internalID: 9213375343541774173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_122
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 569
+        width: 327
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f568148705ac9af50800000000000000
+      internalID: 6893263151631009375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_123
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 708
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f85a8b7bf0123870800000000000000
+      internalID: 8661003705682385137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_124
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 698
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d3c69e2c72d4650800000000000000
+      internalID: 6218670378561846601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_125
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 688
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba83f19f8a14f90d0800000000000000
+      internalID: -3413937798533662549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_126
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 655
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b4efc5a9d355d50800000000000000
+      internalID: 6725349351742130952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_127
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 653
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6e2efc4e99184f0800000000000000
+      internalID: -828211648440113430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_128
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 637
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816854ab30c5fb2a0800000000000000
+      internalID: -6719550947933714920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_129
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 686
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6214a24c892fd50800000000000000
+      internalID: 6769641158181201593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_130
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 655
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14756eb33a42ab10800000000000000
+      internalID: 1991235571349287962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_131
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 672
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88b91ba6259e17f0800000000000000
+      internalID: -639910103728146290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_132
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 572
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebce0e39e69ba0890800000000000000
+      internalID: -7490971145598866242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_133
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 675
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9b3d0c97fdff310800000000000000
+      internalID: 1441116119800986069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_134
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 657
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dded86c8fe24e7eb0800000000000000
+      internalID: -4720261762817401123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_135
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 686
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22060b56ec88ff810800000000000000
+      internalID: 1801308796022186018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_136
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 681
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049c2a4437a8f2210800000000000000
+      internalID: 1310418244265494848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_137
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 694
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58858ba32ccd2f170800000000000000
+      internalID: 8210867797416761477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_138
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 564
+        width: 305
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cb5497656a9eda0800000000000000
+      internalID: -5915013745242424190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_139
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 628
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f97f783d7a6ba30800000000000000
+      internalID: 4230753426922249988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_140
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 666
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefdfaf33add0dde0800000000000000
+      internalID: -1310303798346915857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_141
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 560
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bdc418e74e99ba0800000000000000
+      internalID: -6081578589800834219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_142
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 663
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cabebc1a6f67ade0800000000000000
+      internalID: -1321965464070473021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_143
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 682
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f46c1370812a900800000000000000
+      internalID: 694143711747395414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_144
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 564
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbde6da0ee9d19c0800000000000000
+      internalID: -3954830209941840908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_145
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 555
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1dae9fd87db72e0800000000000000
+      internalID: -2126869394219150916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_146
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 560
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68909e42738f4f090800000000000000
+      internalID: -8001497722204386938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_147
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 694
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71516f864320514a0800000000000000
+      internalID: -6623385252855933673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_148
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 635
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efff559d4ae027de0800000000000000
+      internalID: -1336990038191898626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_149
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 564
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e80afa0ace30490800000000000000
+      internalID: -7781115556280627695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_150
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 637
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5742136711b3150800000000000000
+      internalID: 5853291340026377698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_151
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 548
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c368b75b7aa50d30800000000000000
+      internalID: 4397108057926558665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_152
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 303
+        height: 568
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38ae5f8676af3ed0800000000000000
+      internalID: -2432042245615081409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_153
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 536
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed9c9cac97d7a980800000000000000
+      internalID: -8527610301491929624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_154
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 558
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46e9c6e37c976980800000000000000
+      internalID: -8545689746305063346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_155
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 482
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420fe60e7e2709ec0800000000000000
+      internalID: -3562220965021683676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_156
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 512
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15f8cf3d9b3e5da0800000000000000
+      internalID: -5954256110771178212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_157
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 393
+        width: 35
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fad63fff381609b0800000000000000
+      internalID: -5114373663688828168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_158
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 459
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233fb08bde63d8ff0800000000000000
+      internalID: -32309227698785486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_159
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 457
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a0b2d11f1cca330800000000000000
+      internalID: 3723564233249196619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_160
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 383
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc5f77a934c1a680800000000000000
+      internalID: -8745493249474470722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_161
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 421
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f326dee0771a8480800000000000000
+      internalID: -8896272340106206218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_162
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 318
+        width: 99
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06b570180bc364f0800000000000000
+      internalID: -836601870264453617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_163
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 411
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b07993d6debf3d0800000000000000
+      internalID: -3171680459178964112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_164
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 424
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5118fe3d295318f0800000000000000
+      internalID: -571014676881075873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_165
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 410
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52938649531f348e0800000000000000
+      internalID: -1710258221045237467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_166
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 306
+        width: 51
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4906b3fda86148430800000000000000
+      internalID: 3784174372604567700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_167
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 300
+        width: 95
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffdb5ed2e0ebebe70800000000000000
+      internalID: 9132946062462795263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_168
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 373
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4634c7922abc210800000000000000
+      internalID: 1354354412017116393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_169
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 314
+        width: 91
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e443cb65c621f40800000000000000
+      internalID: 5697735598357630496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_170
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 397
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a0a95f6767dc540800000000000000
+      internalID: 5029806612141443662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_171
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 377
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a73a66dd4cb4b40800000000000000
+      internalID: 5425646631286700681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_172
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 353
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2da690d8a7572f40800000000000000
+      internalID: 5703623835653680429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_173
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 379
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02a58d0dc2f9ba80800000000000000
+      internalID: -8450456263274946038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_174
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 360
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0799ac43b97e590800000000000000
+      internalID: -7644971191398469389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_175
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 342
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064403873e0f34b70800000000000000
+      internalID: 8882207749869421664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_176
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 358
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2605223f4ad7ab80800000000000000
+      internalID: -8383492147648330193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_177
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 355
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bbccf6fdcd6cb40800000000000000
+      internalID: 5460294450444811148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_178
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 350
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80f7e72361ca5c40800000000000000
+      internalID: 5501922526401917071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_179
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 332
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5816fe639ea4d6700800000000000000
+      internalID: 535166296236450181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_180
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 346
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257da6587438ac560800000000000000
+      internalID: 7334819286330562386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_181
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 362
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccb66629387ef7d0800000000000000
+      internalID: -2882734524617802560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_182
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 360
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2516dcb3ca3ad100800000000000000
+      internalID: 133483751322031403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_183
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 356
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273ad5e1e7478a4d0800000000000000
+      internalID: -3123118256557284494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_184
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 350
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f547d6f3f3ab7e70800000000000000
+      internalID: 9114058539128014328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_185
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 332
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18192a7d5e81643d0800000000000000
+      internalID: -3222861107892678271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_186
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 322
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8e7adf7829538f0800000000000000
+      internalID: -561381465763878748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_187
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 350
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef18adccb29789d0800000000000000
+      internalID: -2772085706021396509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_188
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 352
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050671fe4a96d58c0800000000000000
+      internalID: -4008931936183033776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_189
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 344
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ff4bb144a8dbb10800000000000000
+      internalID: 1998905834749624167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_190
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 320
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8772db3a78ae1140800000000000000
+      internalID: 4692373104709760907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_191
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 340
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b2782bd080036e0800000000000000
+      internalID: -1859977791181214975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_192
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 336
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08de5787638d46550800000000000000
+      internalID: 6153280719355768192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_193
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 324
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3468bc7cee1bcc300800000000000000
+      internalID: 273789316475094595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_194
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 312
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6d5e6df8435fca0800000000000000
+      internalID: -5983818737501481220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_195
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 314
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd1f2ac98c23cd60800000000000000
+      internalID: 7909214340906950091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_196
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 329
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64de870044de64c60800000000000000
+      internalID: 7802184280787447110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_197
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 320
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ae9694ac81480f0800000000000000
+      internalID: -1115739550586901958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_198
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 302
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9118eb660aca110800000000000000
+      internalID: 1273569157782247927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_199
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 318
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fe864deee1a1cb0800000000000000
+      internalID: -4892564034069926056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_200
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 285
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ee2fba2be2c7610800000000000000
+      internalID: 1620221310870416899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_201
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 261
+        width: 15
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2721efb6cf8b967f0800000000000000
+      internalID: -618760079503650190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_202
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 266
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e51d5a1c6e3f1ba60800000000000000
+      internalID: 7688194211315044702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_203
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 290
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfda2f31b7f001f0800000000000000
+      internalID: -1080591569927872549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_204
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 293
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9432ed0c0d9789f40800000000000000
+      internalID: 5735468062952268617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_205
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 183
+        width: 71
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a8c3b6d71a717c0800000000000000
+      internalID: -4100631375655433576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_206
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 237
+        width: 39
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2094189f37e11d0800000000000000
+      internalID: -3378135155028196701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_207
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 290
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bd71abbbc794190800000000000000
+      internalID: -7977708119187268705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_208
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 292
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fda865b5fe77bf0800000000000000
+      internalID: -326529272388067528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_209
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 241
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7920456402f0bdd90800000000000000
+      internalID: -7072042158561951081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_210
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 260
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbca625977117c430800000000000000
+      internalID: 3803027615638793405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_211
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 235
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f030206b817a2890800000000000000
+      internalID: -7482042987495542538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_212
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 256
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b35ded38e7ebf90800000000000000
+      internalID: -6935967271259653266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_213
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 268
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763170fa1bfc32bb0800000000000000
+      internalID: -4961894002379517081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_214
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 237
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c233ad8cb85ed50800000000000000
+      internalID: 6765967709964545094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_215
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 249
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891a9b5bf17680880800000000000000
+      internalID: -8644546098847178344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_216
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 247
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1739866894308a0800000000000000
+      internalID: -6340143008778587668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_217
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 223
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf766f401954eaa0800000000000000
+      internalID: -6132678865985306691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_218
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 93
+        width: 181
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd056082622491a20800000000000000
+      internalID: 3033528555658432733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_219
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 13
+        width: 231
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981627d43792250d0800000000000000
+      internalID: -3435637990532947575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_220
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 227
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6e34b4b07788020800000000000000
+      internalID: 2344254496437429924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_221
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 232
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f25408ad7c83f410800000000000000
+      internalID: 1509704771416904435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_222
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 160
+        width: 25
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a8a0ca66acdc460800000000000000
+      internalID: 7263684316340324996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_223
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 163
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8124696414dcc50f0800000000000000
+      internalID: -1126800126508645864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_224
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 205
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5d3f87e903b22c0800000000000000
+      internalID: -4455413949160761950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_225
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 211
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98ac57d0977711c0800000000000000
+      internalID: -4533023035952944997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_226
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 163
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d4110b9a14399e0800000000000000
+      internalID: -1615875644236673657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_227
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 187
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bd37fd24e20e0e0800000000000000
+      internalID: -2242741749678875821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_228
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 191
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6badab62a6f84ee0800000000000000
+      internalID: -1276499316907857042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_229
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 102
+        width: 87
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f3ec3ff2df8d0c60800000000000000
+      internalID: 7786037467181540340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_230
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 100
+        width: 75
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c99677063a391ed0800000000000000
+      internalID: -2442857319143925306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_231
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 128
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7672da29e5f7ed760800000000000000
+      internalID: 7484559674900817767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_232
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 128
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bd58d616a176080800000000000000
+      internalID: -9194351108501939446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_233
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 160
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b6516a868fbed30800000000000000
+      internalID: 4461932984187317031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_234
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 100
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32094b5e860374a0800000000000000
+      internalID: -6596921820681010627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_235
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 78
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf1531f7f1775250800000000000000
+      internalID: 5933336343801569194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_236
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 99
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce49433835a788720800000000000000
+      internalID: 2848661263413974252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_237
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 76
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c10581bd36cc6240800000000000000
+      internalID: 4786418472261583305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_238
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 92
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa0f83381b7ed5fc0800000000000000
+      internalID: -3504390185427603286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_239
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 102
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5cbd863e90dbea0800000000000000
+      internalID: -5855513068190317059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_240
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 104
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e682f1b15a69b280800000000000000
+      internalID: -9027067078977091871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_241
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 80
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb69a8c4a15bbaf0800000000000000
+      internalID: -379619975399642174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_242
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 96
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a6727d5be238230800000000000000
+      internalID: 3639804282379135632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_243
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 64
+        width: 61
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1301576535e0640800000000000000
+      internalID: 5048063863125193184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_244
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 66
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8804eabb00ba53850800000000000000
+      internalID: 6356174468740432008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_245
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 98
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0480b09dec7be70800000000000000
+      internalID: 9130994201105285294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_246
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 76
+        width: 25
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d28ee0512c323e0800000000000000
+      internalID: -2079605207214838395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_247
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 99
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9ad001711bbdfc0800000000000000
+      internalID: -3468984375347140189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_248
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 39
+        width: 45
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b67482892375b50800000000000000
+      internalID: 6581785009517456255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_249
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 80
+        width: 23
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d245292fed5e910800000000000000
+      internalID: 1866142754033380673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_250
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 118
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb936ce1d5098b730800000000000000
+      internalID: 4015117797423462844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_251
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 96
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4ba957f6dac36f0800000000000000
+      internalID: -703496747550591760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_252
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 110
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368db70d77e377f10800000000000000
+      internalID: 2267349621724141667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_253
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 110
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed1393abf1427560800000000000000
+      internalID: 7309977694212660709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_254
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 112
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f66e76469142770800000000000000
+      internalID: 8585014708705586971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_255
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 82
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef14ba624efed3040800000000000000
+      internalID: 4629119755187077630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_256
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 80
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ac11edecbeb9e50800000000000000
+      internalID: 6817301734676875897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_257
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 100
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f119f76d0b05b00800000000000000
+      internalID: 815345967863766791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_258
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 76
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8433a06df5d8d000800000000000000
+      internalID: 61033879194252429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_259
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 72
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2386342df730f60800000000000000
+      internalID: 7999377904190894827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_260
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7234ca890225b00800000000000000
+      internalID: 815750322604681144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_261
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 110
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa74c211ef9537c50800000000000000
+      internalID: 6661767221555775407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_262
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 92
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d8c28e80deab550800000000000000
+      internalID: 6177510461402811736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_263
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 84
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9203cd396ca5590800000000000000
+      internalID: -7684611475797694013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_264
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 78
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02af7222af219b7a0800000000000000
+      internalID: -6361032133159945696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_265
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 76
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d4ee6cfb036f9e0800000000000000
+      internalID: -1588028218367128223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_266
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 33
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309c09fba75dab2e0800000000000000
+      internalID: -2109138752292992765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_267
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 68
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8d719a0f3a5f380800000000000000
+      internalID: -8938057631422490433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_268
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 72
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe6789f659bcdc10800000000000000
+      internalID: 2079740911143055034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_269
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 72
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ef2b60b308842a0800000000000000
+      internalID: -6753006650238239103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_270
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 64
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f012c222345406e0800000000000000
+      internalID: -1872278970771042060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_271
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 58
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ed52040187869e0800000000000000
+      internalID: -1627919254103400841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_272
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 64
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1681235105c60a30800000000000000
+      internalID: 4181245913540429340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_273
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 47
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c494be3cda9e0e30800000000000000
+      internalID: 4471681750760985795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_274
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 50
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e204a2c9c9d71f7c0800000000000000
+      internalID: -4039309279186239442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_275
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 33
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fcff4cef9468ae0800000000000000
+      internalID: -1547468063379566847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_276
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 0
+        width: 81
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea3110b5fc02b9c0800000000000000
+      internalID: -3913050876871099672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_277
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 56
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c132334a3e86e110800000000000000
+      internalID: 1289874724174836162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_278
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 43
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c11e1d6173033310800000000000000
+      internalID: 1383453296229749193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_279
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 0
+        width: 59
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb73bee4a7db33b0800000000000000
+      internalID: -5531590613915173922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_280
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 0
+        width: 62
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d476eb8f703624f0800000000000000
+      internalID: -853941754974014256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_281
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 47
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c303758385303c7f0800000000000000
+      internalID: -593627048445530052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_282
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 49
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f54e194ddb3f1b90800000000000000
+      internalID: -7269025451952159247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_283
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 31
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa321763dbbf61ab0800000000000000
+      internalID: -5037562343086546001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_284
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 29
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a45c85a3f88ace20800000000000000
+      internalID: 3371657851076105381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Projectiles_v1_285
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 15
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9516c3b559bbc3f90800000000000000
+      internalID: -6972491872921165479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Steven_Projectiles_v1_0: -3024884692281633277
+      Steven_Projectiles_v1_1: 7721950451788448149
+      Steven_Projectiles_v1_10: -8872534100350292321
+      Steven_Projectiles_v1_100: -8385162648105570229
+      Steven_Projectiles_v1_101: -162023594383519502
+      Steven_Projectiles_v1_102: 316854166398550302
+      Steven_Projectiles_v1_103: 1166927179188622401
+      Steven_Projectiles_v1_104: 466135438477485191
+      Steven_Projectiles_v1_105: 7389511617830169280
+      Steven_Projectiles_v1_106: 2261327036598348004
+      Steven_Projectiles_v1_107: -1713662416026420235
+      Steven_Projectiles_v1_108: -1069905777061473945
+      Steven_Projectiles_v1_109: -3533366381670945951
+      Steven_Projectiles_v1_11: -1818905494685793985
+      Steven_Projectiles_v1_110: 771790992798010852
+      Steven_Projectiles_v1_111: 4124351805156737966
+      Steven_Projectiles_v1_112: 3949347119646446900
+      Steven_Projectiles_v1_113: 917798807771003702
+      Steven_Projectiles_v1_114: 509034383208211318
+      Steven_Projectiles_v1_115: -2921893984256291925
+      Steven_Projectiles_v1_116: 4672087281348119349
+      Steven_Projectiles_v1_117: 3086097488215285555
+      Steven_Projectiles_v1_118: 9049475178189581605
+      Steven_Projectiles_v1_119: -3774859338504711345
+      Steven_Projectiles_v1_12: -3749390304102099771
+      Steven_Projectiles_v1_120: 5008843956472041734
+      Steven_Projectiles_v1_121: 9213375343541774173
+      Steven_Projectiles_v1_122: 6893263151631009375
+      Steven_Projectiles_v1_123: 8661003705682385137
+      Steven_Projectiles_v1_124: 6218670378561846601
+      Steven_Projectiles_v1_125: -3413937798533662549
+      Steven_Projectiles_v1_126: 6725349351742130952
+      Steven_Projectiles_v1_127: -828211648440113430
+      Steven_Projectiles_v1_128: -6719550947933714920
+      Steven_Projectiles_v1_129: 6769641158181201593
+      Steven_Projectiles_v1_13: -5164621318494815944
+      Steven_Projectiles_v1_130: 1991235571349287962
+      Steven_Projectiles_v1_131: -639910103728146290
+      Steven_Projectiles_v1_132: -7490971145598866242
+      Steven_Projectiles_v1_133: 1441116119800986069
+      Steven_Projectiles_v1_134: -4720261762817401123
+      Steven_Projectiles_v1_135: 1801308796022186018
+      Steven_Projectiles_v1_136: 1310418244265494848
+      Steven_Projectiles_v1_137: 8210867797416761477
+      Steven_Projectiles_v1_138: -5915013745242424190
+      Steven_Projectiles_v1_139: 4230753426922249988
+      Steven_Projectiles_v1_14: 5619449893265665639
+      Steven_Projectiles_v1_140: -1310303798346915857
+      Steven_Projectiles_v1_141: -6081578589800834219
+      Steven_Projectiles_v1_142: -1321965464070473021
+      Steven_Projectiles_v1_143: 694143711747395414
+      Steven_Projectiles_v1_144: -3954830209941840908
+      Steven_Projectiles_v1_145: -2126869394219150916
+      Steven_Projectiles_v1_146: -8001497722204386938
+      Steven_Projectiles_v1_147: -6623385252855933673
+      Steven_Projectiles_v1_148: -1336990038191898626
+      Steven_Projectiles_v1_149: -7781115556280627695
+      Steven_Projectiles_v1_15: -1505875963153501984
+      Steven_Projectiles_v1_150: 5853291340026377698
+      Steven_Projectiles_v1_151: 4397108057926558665
+      Steven_Projectiles_v1_152: -2432042245615081409
+      Steven_Projectiles_v1_153: -8527610301491929624
+      Steven_Projectiles_v1_154: -8545689746305063346
+      Steven_Projectiles_v1_155: -3562220965021683676
+      Steven_Projectiles_v1_156: -5954256110771178212
+      Steven_Projectiles_v1_157: -5114373663688828168
+      Steven_Projectiles_v1_158: -32309227698785486
+      Steven_Projectiles_v1_159: 3723564233249196619
+      Steven_Projectiles_v1_16: -7867832486277064204
+      Steven_Projectiles_v1_160: -8745493249474470722
+      Steven_Projectiles_v1_161: -8896272340106206218
+      Steven_Projectiles_v1_162: -836601870264453617
+      Steven_Projectiles_v1_163: -3171680459178964112
+      Steven_Projectiles_v1_164: -571014676881075873
+      Steven_Projectiles_v1_165: -1710258221045237467
+      Steven_Projectiles_v1_166: 3784174372604567700
+      Steven_Projectiles_v1_167: 9132946062462795263
+      Steven_Projectiles_v1_168: 1354354412017116393
+      Steven_Projectiles_v1_169: 5697735598357630496
+      Steven_Projectiles_v1_17: 6602519963015222323
+      Steven_Projectiles_v1_170: 5029806612141443662
+      Steven_Projectiles_v1_171: 5425646631286700681
+      Steven_Projectiles_v1_172: 5703623835653680429
+      Steven_Projectiles_v1_173: -8450456263274946038
+      Steven_Projectiles_v1_174: -7644971191398469389
+      Steven_Projectiles_v1_175: 8882207749869421664
+      Steven_Projectiles_v1_176: -8383492147648330193
+      Steven_Projectiles_v1_177: 5460294450444811148
+      Steven_Projectiles_v1_178: 5501922526401917071
+      Steven_Projectiles_v1_179: 535166296236450181
+      Steven_Projectiles_v1_18: -6019925197107996614
+      Steven_Projectiles_v1_180: 7334819286330562386
+      Steven_Projectiles_v1_181: -2882734524617802560
+      Steven_Projectiles_v1_182: 133483751322031403
+      Steven_Projectiles_v1_183: -3123118256557284494
+      Steven_Projectiles_v1_184: 9114058539128014328
+      Steven_Projectiles_v1_185: -3222861107892678271
+      Steven_Projectiles_v1_186: -561381465763878748
+      Steven_Projectiles_v1_187: -2772085706021396509
+      Steven_Projectiles_v1_188: -4008931936183033776
+      Steven_Projectiles_v1_189: 1998905834749624167
+      Steven_Projectiles_v1_19: 1637607395640541650
+      Steven_Projectiles_v1_190: 4692373104709760907
+      Steven_Projectiles_v1_191: -1859977791181214975
+      Steven_Projectiles_v1_192: 6153280719355768192
+      Steven_Projectiles_v1_193: 273789316475094595
+      Steven_Projectiles_v1_194: -5983818737501481220
+      Steven_Projectiles_v1_195: 7909214340906950091
+      Steven_Projectiles_v1_196: 7802184280787447110
+      Steven_Projectiles_v1_197: -1115739550586901958
+      Steven_Projectiles_v1_198: 1273569157782247927
+      Steven_Projectiles_v1_199: -4892564034069926056
+      Steven_Projectiles_v1_2: 4329868883273641222
+      Steven_Projectiles_v1_20: -588341660586157705
+      Steven_Projectiles_v1_200: 1620221310870416899
+      Steven_Projectiles_v1_201: -618760079503650190
+      Steven_Projectiles_v1_202: 7688194211315044702
+      Steven_Projectiles_v1_203: -1080591569927872549
+      Steven_Projectiles_v1_204: 5735468062952268617
+      Steven_Projectiles_v1_205: -4100631375655433576
+      Steven_Projectiles_v1_206: -3378135155028196701
+      Steven_Projectiles_v1_207: -7977708119187268705
+      Steven_Projectiles_v1_208: -326529272388067528
+      Steven_Projectiles_v1_209: -7072042158561951081
+      Steven_Projectiles_v1_21: -7135905351252692229
+      Steven_Projectiles_v1_210: 3803027615638793405
+      Steven_Projectiles_v1_211: -7482042987495542538
+      Steven_Projectiles_v1_212: -6935967271259653266
+      Steven_Projectiles_v1_213: -4961894002379517081
+      Steven_Projectiles_v1_214: 6765967709964545094
+      Steven_Projectiles_v1_215: -8644546098847178344
+      Steven_Projectiles_v1_216: -6340143008778587668
+      Steven_Projectiles_v1_217: -6132678865985306691
+      Steven_Projectiles_v1_218: 3033528555658432733
+      Steven_Projectiles_v1_219: -3435637990532947575
+      Steven_Projectiles_v1_22: -3345959855699205211
+      Steven_Projectiles_v1_220: 2344254496437429924
+      Steven_Projectiles_v1_221: 1509704771416904435
+      Steven_Projectiles_v1_222: 7263684316340324996
+      Steven_Projectiles_v1_223: -1126800126508645864
+      Steven_Projectiles_v1_224: -4455413949160761950
+      Steven_Projectiles_v1_225: -4533023035952944997
+      Steven_Projectiles_v1_226: -1615875644236673657
+      Steven_Projectiles_v1_227: -2242741749678875821
+      Steven_Projectiles_v1_228: -1276499316907857042
+      Steven_Projectiles_v1_229: 7786037467181540340
+      Steven_Projectiles_v1_23: 3949760517049814102
+      Steven_Projectiles_v1_230: -2442857319143925306
+      Steven_Projectiles_v1_231: 7484559674900817767
+      Steven_Projectiles_v1_232: -9194351108501939446
+      Steven_Projectiles_v1_233: 4461932984187317031
+      Steven_Projectiles_v1_234: -6596921820681010627
+      Steven_Projectiles_v1_235: 5933336343801569194
+      Steven_Projectiles_v1_236: 2848661263413974252
+      Steven_Projectiles_v1_237: 4786418472261583305
+      Steven_Projectiles_v1_238: -3504390185427603286
+      Steven_Projectiles_v1_239: -5855513068190317059
+      Steven_Projectiles_v1_24: 382385667587382374
+      Steven_Projectiles_v1_240: -9027067078977091871
+      Steven_Projectiles_v1_241: -379619975399642174
+      Steven_Projectiles_v1_242: 3639804282379135632
+      Steven_Projectiles_v1_243: 5048063863125193184
+      Steven_Projectiles_v1_244: 6356174468740432008
+      Steven_Projectiles_v1_245: 9130994201105285294
+      Steven_Projectiles_v1_246: -2079605207214838395
+      Steven_Projectiles_v1_247: -3468984375347140189
+      Steven_Projectiles_v1_248: 6581785009517456255
+      Steven_Projectiles_v1_249: 1866142754033380673
+      Steven_Projectiles_v1_25: -963416474452434341
+      Steven_Projectiles_v1_250: 4015117797423462844
+      Steven_Projectiles_v1_251: -703496747550591760
+      Steven_Projectiles_v1_252: 2267349621724141667
+      Steven_Projectiles_v1_253: 7309977694212660709
+      Steven_Projectiles_v1_254: 8585014708705586971
+      Steven_Projectiles_v1_255: 4629119755187077630
+      Steven_Projectiles_v1_256: 6817301734676875897
+      Steven_Projectiles_v1_257: 815345967863766791
+      Steven_Projectiles_v1_258: 61033879194252429
+      Steven_Projectiles_v1_259: 7999377904190894827
+      Steven_Projectiles_v1_26: 703453347358904995
+      Steven_Projectiles_v1_260: 815750322604681144
+      Steven_Projectiles_v1_261: 6661767221555775407
+      Steven_Projectiles_v1_262: 6177510461402811736
+      Steven_Projectiles_v1_263: -7684611475797694013
+      Steven_Projectiles_v1_264: -6361032133159945696
+      Steven_Projectiles_v1_265: -1588028218367128223
+      Steven_Projectiles_v1_266: -2109138752292992765
+      Steven_Projectiles_v1_267: -8938057631422490433
+      Steven_Projectiles_v1_268: 2079740911143055034
+      Steven_Projectiles_v1_269: -6753006650238239103
+      Steven_Projectiles_v1_27: -6554768084185708991
+      Steven_Projectiles_v1_270: -1872278970771042060
+      Steven_Projectiles_v1_271: -1627919254103400841
+      Steven_Projectiles_v1_272: 4181245913540429340
+      Steven_Projectiles_v1_273: 4471681750760985795
+      Steven_Projectiles_v1_274: -4039309279186239442
+      Steven_Projectiles_v1_275: -1547468063379566847
+      Steven_Projectiles_v1_276: -3913050876871099672
+      Steven_Projectiles_v1_277: 1289874724174836162
+      Steven_Projectiles_v1_278: 1383453296229749193
+      Steven_Projectiles_v1_279: -5531590613915173922
+      Steven_Projectiles_v1_28: 1349175265054888196
+      Steven_Projectiles_v1_280: -853941754974014256
+      Steven_Projectiles_v1_281: -593627048445530052
+      Steven_Projectiles_v1_282: -7269025451952159247
+      Steven_Projectiles_v1_283: -5037562343086546001
+      Steven_Projectiles_v1_284: 3371657851076105381
+      Steven_Projectiles_v1_285: -6972491872921165479
+      Steven_Projectiles_v1_29: -4757331165753563911
+      Steven_Projectiles_v1_3: 6295217515971484103
+      Steven_Projectiles_v1_30: -2365925928231402122
+      Steven_Projectiles_v1_31: -2669820755868525904
+      Steven_Projectiles_v1_32: -2219211338579705490
+      Steven_Projectiles_v1_33: -618181744511120473
+      Steven_Projectiles_v1_34: -7816826286763129020
+      Steven_Projectiles_v1_35: -3847291857455275524
+      Steven_Projectiles_v1_36: -7951944070813527123
+      Steven_Projectiles_v1_37: 1352771083980990342
+      Steven_Projectiles_v1_38: 2231110380816602738
+      Steven_Projectiles_v1_39: -7886197709464397546
+      Steven_Projectiles_v1_4: -3881701667470803032
+      Steven_Projectiles_v1_40: 5071706699143132601
+      Steven_Projectiles_v1_41: 544553316931224006
+      Steven_Projectiles_v1_42: -6056789598613182044
+      Steven_Projectiles_v1_43: -1711919367958466120
+      Steven_Projectiles_v1_44: 1494489241794189932
+      Steven_Projectiles_v1_45: 4199441663009328086
+      Steven_Projectiles_v1_46: -5491882052419387202
+      Steven_Projectiles_v1_47: 553146949256863566
+      Steven_Projectiles_v1_48: 6391419575692275797
+      Steven_Projectiles_v1_49: -5911237347275540807
+      Steven_Projectiles_v1_5: 8654062185230680402
+      Steven_Projectiles_v1_50: 1639804399621767462
+      Steven_Projectiles_v1_51: 5413456173483838104
+      Steven_Projectiles_v1_52: 5474074419450744616
+      Steven_Projectiles_v1_53: -8853713728605342222
+      Steven_Projectiles_v1_54: 914136801857987013
+      Steven_Projectiles_v1_55: 5015859798226430790
+      Steven_Projectiles_v1_56: 1039080553400629829
+      Steven_Projectiles_v1_57: -8156731638939809339
+      Steven_Projectiles_v1_58: 6901349362610042119
+      Steven_Projectiles_v1_59: -1585060445885537030
+      Steven_Projectiles_v1_6: 7120668020866117480
+      Steven_Projectiles_v1_60: 4899825723746844895
+      Steven_Projectiles_v1_61: 5341216416950505254
+      Steven_Projectiles_v1_62: 7040129671028130306
+      Steven_Projectiles_v1_63: -250174671174012236
+      Steven_Projectiles_v1_64: 6322349004204342158
+      Steven_Projectiles_v1_65: 3874816751140233943
+      Steven_Projectiles_v1_66: 4930935981236189833
+      Steven_Projectiles_v1_67: 3992149668759043537
+      Steven_Projectiles_v1_68: 9153236617570932427
+      Steven_Projectiles_v1_69: -184745117148859237
+      Steven_Projectiles_v1_7: 6081116705987560766
+      Steven_Projectiles_v1_70: 1421931338154486897
+      Steven_Projectiles_v1_71: -5278851188457608277
+      Steven_Projectiles_v1_72: 1458879686007862855
+      Steven_Projectiles_v1_73: 1193105967765379259
+      Steven_Projectiles_v1_74: 4470121962817065259
+      Steven_Projectiles_v1_75: -3673733694192240962
+      Steven_Projectiles_v1_76: 1244099140491598940
+      Steven_Projectiles_v1_77: 3259393424873444165
+      Steven_Projectiles_v1_78: -1546835046477300985
+      Steven_Projectiles_v1_79: -2662123685912467478
+      Steven_Projectiles_v1_8: 2368635352220309981
+      Steven_Projectiles_v1_80: 1537553582728400872
+      Steven_Projectiles_v1_81: 3794935861990202001
+      Steven_Projectiles_v1_82: -1041056963903311700
+      Steven_Projectiles_v1_83: -4274569723295349473
+      Steven_Projectiles_v1_84: 6799631954961586225
+      Steven_Projectiles_v1_85: 2485512716638040973
+      Steven_Projectiles_v1_86: -5136428683158265492
+      Steven_Projectiles_v1_87: -2974351775138536843
+      Steven_Projectiles_v1_88: 3038267771399687422
+      Steven_Projectiles_v1_89: -4470655765756102943
+      Steven_Projectiles_v1_9: -4151768760647865363
+      Steven_Projectiles_v1_90: -2320885692757578420
+      Steven_Projectiles_v1_91: 4872234044218149312
+      Steven_Projectiles_v1_92: -9132764675138502488
+      Steven_Projectiles_v1_93: 4807856709786593685
+      Steven_Projectiles_v1_94: -4194539543241789322
+      Steven_Projectiles_v1_95: 7058919884695264982
+      Steven_Projectiles_v1_96: 3457426499332226536
+      Steven_Projectiles_v1_97: -7806060239509372509
+      Steven_Projectiles_v1_98: 3228952463744871881
+      Steven_Projectiles_v1_99: -3133796701036711011
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

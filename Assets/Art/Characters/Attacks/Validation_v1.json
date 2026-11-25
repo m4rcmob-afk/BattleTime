@@ -1,0 +1,62 @@
+[
+  {
+    "file": "Jheremy_Attack_v1.png",
+    "width": 1536,
+    "height": 1024,
+    "frames": 24,
+    "cellSize": [
+      256,
+      256
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentCorners": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "file": "Marco_Attack_v1.png",
+    "width": 1536,
+    "height": 1024,
+    "frames": 24,
+    "cellSize": [
+      256,
+      256
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentCorners": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "Steven_Attack_v1.png",
+    "width": 1536,
+    "height": 1024,
+    "frames": 24,
+    "cellSize": [
+      256,
+      256
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "transparentCorners": [
+      0,
+      0,
+      1,
+      0
+    ]
+  }
+]

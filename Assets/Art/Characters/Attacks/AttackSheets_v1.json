@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "assetType": "boss attack animation artwork",
+  "columns": 6,
+  "rows": 4,
+  "frameCount": 24,
+  "order": "left-to-right, top-to-bottom",
+  "playback": "one-shot, then return to idle",
+  "background": "transparent alpha",
+  "timingStatus": "suggested design timing; gameplay damage and animation events are not connected",
+  "attacks": [
+    {
+      "boss": "Jheremy",
+      "file": "Jheremy_Attack_v1.png",
+      "name": "Corte cruzado",
+      "suggestedDurationSeconds": 1.2,
+      "weapons": "Exactly two daggers, red/orange and cyan/blue",
+      "phases": {
+        "anticipation": [
+          0,
+          3
+        ],
+        "redSlash": [
+          4,
+          8
+        ],
+        "cyanSlash": [
+          9,
+          13
+        ],
+        "crossedCut": [
+          14,
+          17
+        ],
+        "recovery": [
+          18,
+          23
+        ]
+      },
+      "suggestedGameplayMarkers": [
+        {
+          "frame": 8,
+          "event": "red_slash"
+        },
+        {
+          "frame": 13,
+          "event": "cyan_slash"
+        },
+        {
+          "frame": 17,
+          "event": "crossed_cut"
+        }
+      ]
+    },
+    {
+      "boss": "Marco",
+      "file": "Marco_Attack_v1.png",
+      "name": "Barrido de energÃ­a",
+      "suggestedDurationSeconds": 1.5,
+      "weapons": "One red/cyan polearm",
+      "phases": {
+        "anticipation": [
+          0,
+          3
+        ],
+        "windup": [
+          4,
+          8
+        ],
+        "sweep": [
+          9,
+          14
+        ],
+        "followThrough": [
+          15,
+          18
+        ],
+        "recovery": [
+          19,
+          23
+        ]
+      },
+      "suggestedGameplayMarkers": [
+        {
+          "frame": 12,
+          "event": "energy_sweep"
+        }
+      ]
+    },
+    {
+      "boss": "Steven",
+      "file": "Steven_Attack_v1.png",
+      "name": "Disparo cargado",
+      "suggestedDurationSeconds": 1.2,
+      "weapons": "One crossbow, one loaded bolt before firing; projectile should be spawned separately",
+      "phases": {
+        "brace": [
+          0,
+          3
+        ],
+        "aim": [
+          4,
+          8
+        ],
+        "charge": [
+          9,
+          12
+        ],
+        "fire": [
+          13,
+          13
+        ],
+        "recoil": [
+          14,
+          17
+        ],
+        "reload": [
+          18,
+          21
+        ],
+        "recovery": [
+          22,
+          23
+        ]
+      },
+      "suggestedGameplayMarkers": [
+        {
+          "frame": 13,
+          "event": "spawn_energy_bolt"
+        },
+        {
+          "frame": 21,
+          "event": "reload_complete"
+        }
+      ]
+    }
+  ],
+  "imageSize": [
+    1536,
+    1024
+  ],
+  "cellSize": [
+    256,
+    256
+  ],
+  "pivot": [
+    0.5,
+    0.0
+  ]
+}

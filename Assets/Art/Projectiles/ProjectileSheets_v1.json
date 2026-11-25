@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "assetType": "projectile animation artwork",
+  "columns": 4,
+  "rows": 4,
+  "frameCount": 16,
+  "order": "left-to-right, top-to-bottom",
+  "defaultFacing": "right (+X); rotate transform to aim",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "background": "transparent alpha",
+  "integrationStatus": "Artwork and event mapping only; movement, collision, damage and attack patterns not implemented",
+  "projectiles": [
+    {
+      "boss": "Jheremy",
+      "file": "Jheremy_Projectiles_v1.png",
+      "variants": [
+        {
+          "name": "Daga roja de energÃ­a",
+          "frames": [
+            0,
+            7
+          ],
+          "loop": true
+        },
+        {
+          "name": "Daga azul de energÃ­a",
+          "frames": [
+            8,
+            15
+          ],
+          "loop": true
+        }
+      ],
+      "suggestedVisualSize": [
+        40,
+        18
+      ],
+      "collisionDesign": "Fit small capsule to solid blade/handle; exclude flame trail and sparks",
+      "attackEvents": [
+        {
+          "event": "red_slash",
+          "attackFrame": 8,
+          "variant": 0
+        },
+        {
+          "event": "cyan_slash",
+          "attackFrame": 13,
+          "variant": 1
+        },
+        {
+          "event": "crossed_cut",
+          "attackFrame": 17,
+          "variants": [
+            0,
+            1
+          ]
+        }
+      ],
+      "patternConcept": "Alternating diagonal volleys with a visible safe gap; colored variants are visual only.",
+      "imageSize": [
+        1265,
+        1243
+      ],
+      "cellSize": [
+        316.25,
+        310.75
+      ]
+    },
+    {
+      "boss": "Marco",
+      "file": "Marco_Projectiles_v1.png",
+      "variants": [
+        {
+          "name": "Onda cortante",
+          "frames": [
+            0,
+            7
+          ],
+          "loop": true
+        },
+        {
+          "name": "DisipaciÃ³n",
+          "frames": [
+            8,
+            15
+          ],
+          "loop": false
+        }
+      ],
+      "suggestedVisualSize": [
+        52,
+        60
+      ],
+      "collisionDesign": "Custom polygon along the bright crescent core; exclude decorative sparks and empty inner arc",
+      "attackEvents": [
+        {
+          "event": "energy_sweep",
+          "attackFrame": 12,
+          "variant": 0
+        }
+      ],
+      "patternConcept": "Slow sweeping crescents with space to dodge; do not spawn a solid unavoidable wall.",
+      "imageSize": [
+        1261,
+        1247
+      ],
+      "cellSize": [
+        315.25,
+        311.75
+      ]
+    },
+    {
+      "boss": "Steven",
+      "file": "Steven_Projectiles_v1.png",
+      "variants": [
+        {
+          "name": "Virote cargado",
+          "frames": [
+            0,
+            7
+          ],
+          "loop": true
+        },
+        {
+          "name": "Impacto",
+          "frames": [
+            8,
+            15
+          ],
+          "loop": false
+        }
+      ],
+      "suggestedVisualSize": [
+        44,
+        14
+      ],
+      "collisionDesign": "Narrow capsule along solid shaft and arrowhead, shorter than visual trail",
+      "attackEvents": [
+        {
+          "event": "spawn_energy_bolt",
+          "attackFrame": 13,
+          "variant": 0
+        }
+      ],
+      "patternConcept": "Telegraph aim, lock direction at release, then straight flight.",
+      "imageSize": [
+        1264,
+        1244
+      ],
+      "cellSize": [
+        316.0,
+        311.0
+      ]
+    }
+  ]
+}

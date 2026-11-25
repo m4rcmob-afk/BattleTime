@@ -1,0 +1,50 @@
+[
+  {
+    "file": "Jheremy_Projectiles_v1.png",
+    "size": [
+      1265,
+      1243
+    ],
+    "cellSize": [
+      316.25,
+      310.75
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "frames": 16
+  },
+  {
+    "file": "Marco_Projectiles_v1.png",
+    "size": [
+      1261,
+      1247
+    ],
+    "cellSize": [
+      315.25,
+      311.75
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "frames": 16
+  },
+  {
+    "file": "Steven_Projectiles_v1.png",
+    "size": [
+      1264,
+      1244
+    ],
+    "cellSize": [
+      316.0,
+      311.0
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "frames": 16
+  }
+]

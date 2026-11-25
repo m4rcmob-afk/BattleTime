@@ -1,0 +1,3304 @@
+fileFormatVersion: 2
+guid: d0fc1faead0c6fb4a91ac06fc5d25f93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2843425020180777459
+    second: Jheremy_Projectiles_v1_0
+  - first:
+      213: 2904041927423190786
+    second: Jheremy_Projectiles_v1_1
+  - first:
+      213: 2627557943428607065
+    second: Jheremy_Projectiles_v1_2
+  - first:
+      213: 5878610269479724686
+    second: Jheremy_Projectiles_v1_3
+  - first:
+      213: -8880856989370609396
+    second: Jheremy_Projectiles_v1_4
+  - first:
+      213: 4480436382202229072
+    second: Jheremy_Projectiles_v1_5
+  - first:
+      213: -7373995686722214036
+    second: Jheremy_Projectiles_v1_6
+  - first:
+      213: -6268149174228675182
+    second: Jheremy_Projectiles_v1_7
+  - first:
+      213: -2355065927053240113
+    second: Jheremy_Projectiles_v1_8
+  - first:
+      213: 4367711394480354782
+    second: Jheremy_Projectiles_v1_9
+  - first:
+      213: -7282869752450489810
+    second: Jheremy_Projectiles_v1_10
+  - first:
+      213: -1106562530469533051
+    second: Jheremy_Projectiles_v1_11
+  - first:
+      213: 5148090459782609919
+    second: Jheremy_Projectiles_v1_12
+  - first:
+      213: 2350828391060637055
+    second: Jheremy_Projectiles_v1_13
+  - first:
+      213: -5476433371977815152
+    second: Jheremy_Projectiles_v1_14
+  - first:
+      213: 5204549258330369433
+    second: Jheremy_Projectiles_v1_15
+  - first:
+      213: 2776833215734985229
+    second: Jheremy_Projectiles_v1_16
+  - first:
+      213: 5143724782702572019
+    second: Jheremy_Projectiles_v1_17
+  - first:
+      213: -6907857892963384057
+    second: Jheremy_Projectiles_v1_18
+  - first:
+      213: 5568030460483750782
+    second: Jheremy_Projectiles_v1_19
+  - first:
+      213: 1901255944890593651
+    second: Jheremy_Projectiles_v1_20
+  - first:
+      213: 3493998228402160479
+    second: Jheremy_Projectiles_v1_21
+  - first:
+      213: -7222544570362867529
+    second: Jheremy_Projectiles_v1_22
+  - first:
+      213: -8081863435921861096
+    second: Jheremy_Projectiles_v1_23
+  - first:
+      213: -2832615817427183075
+    second: Jheremy_Projectiles_v1_24
+  - first:
+      213: -6797243367096447323
+    second: Jheremy_Projectiles_v1_25
+  - first:
+      213: 7996707591881945629
+    second: Jheremy_Projectiles_v1_26
+  - first:
+      213: 885594285143373274
+    second: Jheremy_Projectiles_v1_27
+  - first:
+      213: -3717918654666326369
+    second: Jheremy_Projectiles_v1_28
+  - first:
+      213: -7605538614478793388
+    second: Jheremy_Projectiles_v1_29
+  - first:
+      213: -7268461339616273304
+    second: Jheremy_Projectiles_v1_30
+  - first:
+      213: 6936287290674394683
+    second: Jheremy_Projectiles_v1_31
+  - first:
+      213: -4834794348832541456
+    second: Jheremy_Projectiles_v1_32
+  - first:
+      213: -800348468806364932
+    second: Jheremy_Projectiles_v1_33
+  - first:
+      213: 1321751513842285443
+    second: Jheremy_Projectiles_v1_34
+  - first:
+      213: -299634482264857089
+    second: Jheremy_Projectiles_v1_35
+  - first:
+      213: 708000273914726236
+    second: Jheremy_Projectiles_v1_36
+  - first:
+      213: 7678043043612838976
+    second: Jheremy_Projectiles_v1_37
+  - first:
+      213: 4187793646448482769
+    second: Jheremy_Projectiles_v1_38
+  - first:
+      213: 2321849646912498690
+    second: Jheremy_Projectiles_v1_39
+  - first:
+      213: -8911046573718235122
+    second: Jheremy_Projectiles_v1_40
+  - first:
+      213: -2013819849760419790
+    second: Jheremy_Projectiles_v1_41
+  - first:
+      213: 8225741315666285705
+    second: Jheremy_Projectiles_v1_42
+  - first:
+      213: -6864929874144121587
+    second: Jheremy_Projectiles_v1_43
+  - first:
+      213: 4075846965799554081
+    second: Jheremy_Projectiles_v1_44
+  - first:
+      213: -882141154089052223
+    second: Jheremy_Projectiles_v1_45
+  - first:
+      213: 7233636670818372390
+    second: Jheremy_Projectiles_v1_46
+  - first:
+      213: 3315138064636253039
+    second: Jheremy_Projectiles_v1_47
+  - first:
+      213: -2414491701972785146
+    second: Jheremy_Projectiles_v1_48
+  - first:
+      213: 1125525843641634397
+    second: Jheremy_Projectiles_v1_49
+  - first:
+      213: 4870771869337783159
+    second: Jheremy_Projectiles_v1_50
+  - first:
+      213: -7102422997045245285
+    second: Jheremy_Projectiles_v1_51
+  - first:
+      213: -4840963165176121164
+    second: Jheremy_Projectiles_v1_52
+  - first:
+      213: -5545447408711756553
+    second: Jheremy_Projectiles_v1_53
+  - first:
+      213: 623967738561991094
+    second: Jheremy_Projectiles_v1_54
+  - first:
+      213: 5536815575873931294
+    second: Jheremy_Projectiles_v1_55
+  - first:
+      213: -6680306805757382352
+    second: Jheremy_Projectiles_v1_56
+  - first:
+      213: 5373231013901476542
+    second: Jheremy_Projectiles_v1_57
+  - first:
+      213: 5839466357713145439
+    second: Jheremy_Projectiles_v1_58
+  - first:
+      213: -3253047317841504383
+    second: Jheremy_Projectiles_v1_59
+  - first:
+      213: -2713046230911934703
+    second: Jheremy_Projectiles_v1_60
+  - first:
+      213: 5960587428538387096
+    second: Jheremy_Projectiles_v1_61
+  - first:
+      213: 6207181081908692667
+    second: Jheremy_Projectiles_v1_62
+  - first:
+      213: 38970301231535143
+    second: Jheremy_Projectiles_v1_63
+  - first:
+      213: -4776328873252765162
+    second: Jheremy_Projectiles_v1_64
+  - first:
+      213: 8746224352732660386
+    second: Jheremy_Projectiles_v1_65
+  - first:
+      213: -1911628734266691750
+    second: Jheremy_Projectiles_v1_66
+  - first:
+      213: 7332574104358927978
+    second: Jheremy_Projectiles_v1_67
+  - first:
+      213: 844029425240477750
+    second: Jheremy_Projectiles_v1_68
+  - first:
+      213: 1343133134067478526
+    second: Jheremy_Projectiles_v1_69
+  - first:
+      213: 514796106276740514
+    second: Jheremy_Projectiles_v1_70
+  - first:
+      213: 997909367691163566
+    second: Jheremy_Projectiles_v1_71
+  - first:
+      213: -4825299167070749585
+    second: Jheremy_Projectiles_v1_72
+  - first:
+      213: 1494104633342790851
+    second: Jheremy_Projectiles_v1_73
+  - first:
+      213: -1117654042816376006
+    second: Jheremy_Projectiles_v1_74
+  - first:
+      213: -7794258548611558354
+    second: Jheremy_Projectiles_v1_75
+  - first:
+      213: 6473647683381882562
+    second: Jheremy_Projectiles_v1_76
+  - first:
+      213: 8013213212781860647
+    second: Jheremy_Projectiles_v1_77
+  - first:
+      213: 289656481014741217
+    second: Jheremy_Projectiles_v1_78
+  - first:
+      213: 6411983828084800517
+    second: Jheremy_Projectiles_v1_79
+  - first:
+      213: -6857851008172516326
+    second: Jheremy_Projectiles_v1_80
+  - first:
+      213: -2946930042996372066
+    second: Jheremy_Projectiles_v1_81
+  - first:
+      213: -1263833080700302156
+    second: Jheremy_Projectiles_v1_82
+  - first:
+      213: -7471400006588506324
+    second: Jheremy_Projectiles_v1_83
+  - first:
+      213: -2433026935660496518
+    second: Jheremy_Projectiles_v1_84
+  - first:
+      213: 3994995956625080124
+    second: Jheremy_Projectiles_v1_85
+  - first:
+      213: -9194732371753710873
+    second: Jheremy_Projectiles_v1_86
+  - first:
+      213: -3835312804046171074
+    second: Jheremy_Projectiles_v1_87
+  - first:
+      213: 5619977405213963810
+    second: Jheremy_Projectiles_v1_88
+  - first:
+      213: -7311310649804090686
+    second: Jheremy_Projectiles_v1_89
+  - first:
+      213: -9004194751740767717
+    second: Jheremy_Projectiles_v1_90
+  - first:
+      213: 6047250592720490591
+    second: Jheremy_Projectiles_v1_91
+  - first:
+      213: 1980727623780707906
+    second: Jheremy_Projectiles_v1_92
+  - first:
+      213: 4084549649241199526
+    second: Jheremy_Projectiles_v1_93
+  - first:
+      213: 7880761722755219094
+    second: Jheremy_Projectiles_v1_94
+  - first:
+      213: -11171071637100626
+    second: Jheremy_Projectiles_v1_95
+  - first:
+      213: 3481434490943890540
+    second: Jheremy_Projectiles_v1_96
+  - first:
+      213: -7594551973730695091
+    second: Jheremy_Projectiles_v1_97
+  - first:
+      213: -6917318207348503637
+    second: Jheremy_Projectiles_v1_98
+  - first:
+      213: -2306519199111689815
+    second: Jheremy_Projectiles_v1_99
+  - first:
+      213: -3390003861595557334
+    second: Jheremy_Projectiles_v1_100
+  - first:
+      213: 5519148779775630884
+    second: Jheremy_Projectiles_v1_101
+  - first:
+      213: -4108401594880974932
+    second: Jheremy_Projectiles_v1_102
+  - first:
+      213: -1822352849196669826
+    second: Jheremy_Projectiles_v1_103
+  - first:
+      213: 4283738179902820774
+    second: Jheremy_Projectiles_v1_104
+  - first:
+      213: -7694965782091247029
+    second: Jheremy_Projectiles_v1_105
+  - first:
+      213: 6802376233222255865
+    second: Jheremy_Projectiles_v1_106
+  - first:
+      213: 4175293567959613567
+    second: Jheremy_Projectiles_v1_107
+  - first:
+      213: 738419619516161090
+    second: Jheremy_Projectiles_v1_108
+  - first:
+      213: 1530681593078254613
+    second: Jheremy_Projectiles_v1_109
+  - first:
+      213: 7446347325124838030
+    second: Jheremy_Projectiles_v1_110
+  - first:
+      213: -2842883429552682823
+    second: Jheremy_Projectiles_v1_111
+  - first:
+      213: 8090114820680720247
+    second: Jheremy_Projectiles_v1_112
+  - first:
+      213: 2529315542994961247
+    second: Jheremy_Projectiles_v1_113
+  - first:
+      213: 630364028471275828
+    second: Jheremy_Projectiles_v1_114
+  - first:
+      213: 5629915056684967668
+    second: Jheremy_Projectiles_v1_115
+  - first:
+      213: 253228860370838287
+    second: Jheremy_Projectiles_v1_116
+  - first:
+      213: 7301092106320268802
+    second: Jheremy_Projectiles_v1_117
+  - first:
+      213: 5353179861815678012
+    second: Jheremy_Projectiles_v1_118
+  - first:
+      213: -8259973390180369478
+    second: Jheremy_Projectiles_v1_119
+  - first:
+      213: -6580345957176437668
+    second: Jheremy_Projectiles_v1_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 782
+        width: 325
+        height: 332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06baae52002a88d0800000000000000
+      internalID: -2843425020180777459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_1
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1113
+        width: 245
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20766e82fba3d4820800000000000000
+      internalID: 2904041927423190786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_2
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1125
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c61d43706f67420800000000000000
+      internalID: 2627557943428607065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_3
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 1131
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e866d45d4e4059150800000000000000
+      internalID: 5878610269479724686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_4
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 798
+        width: 318
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c011587fe9bd0c480800000000000000
+      internalID: -8880856989370609396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_5
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1131
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05176e7b625bd2e30800000000000000
+      internalID: 4480436382202229072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_6
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1127
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67e8a5fdfd4aa990800000000000000
+      internalID: -7373995686722214036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_7
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 943
+        width: 260
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29511fe398f0309a0800000000000000
+      internalID: -6268149174228675182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_8
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 1139
+        width: 68
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc89d5b5400215fd0800000000000000
+      internalID: -2355065927053240113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_9
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1145
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed57d654f5a3d9c30800000000000000
+      internalID: 4367711394480354782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_10
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 806
+        width: 476
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2260c3eb8c0eea90800000000000000
+      internalID: -7282869752450489810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_11
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1135
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a2b99cd33b4a0f0800000000000000
+      internalID: -1106562530469533051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_12
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1105
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb7be65ff0b17740800000000000000
+      internalID: 5148090459782609919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_13
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1040
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75821967f1df9020800000000000000
+      internalID: 2350828391060637055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_14
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1044
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bea231ddccff3b0800000000000000
+      internalID: -5476433371977815152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_15
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1033
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99dedceb9f54a3840800000000000000
+      internalID: 5204549258330369433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_16
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1008
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02b360f81b498620800000000000000
+      internalID: 2776833215734985229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_17
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1006
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f13c5fef6e226740800000000000000
+      internalID: 5143724782702572019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_18
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1016
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7050a0388db5220a0800000000000000
+      internalID: -6907857892963384057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_19
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1016
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b40bff33e954d40800000000000000
+      internalID: 5568030460483750782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_20
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 992
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371bd46653e926a10800000000000000
+      internalID: 1901255944890593651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_21
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 986
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5341c170ec2d7030800000000000000
+      internalID: 3493998228402160479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_22
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 967
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0581ddafd54cb90800000000000000
+      internalID: -7222544570362867529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_23
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 963
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816d8aa460477df80800000000000000
+      internalID: -8081863435921861096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_24
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 957
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a99110ce680b8d0800000000000000
+      internalID: -2832615817427183075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_25
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 935
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae0654cb275ba1a0800000000000000
+      internalID: -6797243367096447323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_26
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 927
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12facabf230afe60800000000000000
+      internalID: 7996707591881945629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_27
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 926
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5361d6f434a4c00800000000000000
+      internalID: 885594285143373274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_28
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 917
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eb0d49eac476cc0800000000000000
+      internalID: -3717918654666326369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_29
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 913
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455997e0de2b37690800000000000000
+      internalID: -7605538614478793388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_30
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 922
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c138cebec312b90800000000000000
+      internalID: -7268461339616273304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_31
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 911
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3634b47a84a24060800000000000000
+      internalID: 6936287290674394683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_32
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 905
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f435c3d72c57ecb0800000000000000
+      internalID: -4834794348832541456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_33
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 886
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0d44cde4794e4f0800000000000000
+      internalID: -800348468806364932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_34
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 881
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b77e7bffdc75210800000000000000
+      internalID: 1321751513842285443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_35
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 887
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff52522a60c77dbf0800000000000000
+      internalID: -299634482264857089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_36
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 844
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57019b7f7253d900800000000000000
+      internalID: 708000273914726236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_37
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 873
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cc3b8d773ed8a60800000000000000
+      internalID: 7678043043612838976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_38
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 859
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9133132280e1a30800000000000000
+      internalID: 4187793646448482769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_39
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 855
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ce512c3fdd83020800000000000000
+      internalID: 2321849646912498690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_40
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 857
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08109c9a5a955480800000000000000
+      internalID: -8911046573718235122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_41
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 863
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230566d24897d04e0800000000000000
+      internalID: -2013819849760419790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_42
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 861
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9841b8e0524b72270800000000000000
+      internalID: 8225741315666285705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_43
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 845
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d2ca3c6aedab0a0800000000000000
+      internalID: -6864929874144121587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_44
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 841
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c065b7831509830800000000000000
+      internalID: 4075846965799554081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_45
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 834
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7d4cc4b4102c3f0800000000000000
+      internalID: -882141154089052223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_46
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 842
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b4e560a3a036460800000000000000
+      internalID: 7233636670818372390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_47
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 840
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f631504618cb10e20800000000000000
+      internalID: 3315138064636253039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_48
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 832
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608a8cee6900e7ed0800000000000000
+      internalID: -2414491701972785146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_49
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 824
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e08cf9acbae9f00800000000000000
+      internalID: 1125525843641634397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_50
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 836
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b08dd6535789340800000000000000
+      internalID: 4870771869337783159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_51
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 822
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a8d881aef1f6d90800000000000000
+      internalID: -7102422997045245285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_52
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 830
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b83de856a171dcb0800000000000000
+      internalID: -4840963165176121164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_53
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 828
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4102b76fc9a03b0800000000000000
+      internalID: -5545447408711756553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_54
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 822
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b19a403a57c8a800800000000000000
+      internalID: 623967738561991094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_55
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 524
+        width: 306
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18c0d25e68b6dc40800000000000000
+      internalID: 5536815575873931294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_56
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 598
+        width: 295
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031f43c9a58ca43a0800000000000000
+      internalID: -6680306805757382352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_57
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 216
+        width: 259
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2a5b7732d819a40800000000000000
+      internalID: 5373231013901476542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_58
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 292
+        width: 335
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e0659a6b3f90150800000000000000
+      internalID: 5839466357713145439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_59
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 645
+        width: 250
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187158623badad2d0800000000000000
+      internalID: -3253047317841504383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_60
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 532
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f184bc3d2595ad0800000000000000
+      internalID: -2713046230911934703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_61
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 526
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a80ba8fa248b250800000000000000
+      internalID: 5960587428538387096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_62
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 653
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb641b39e46542650800000000000000
+      internalID: 6207181081908692667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_63
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 503
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72412b158437a8000800000000000000
+      internalID: 38970301231535143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_64
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 645
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612c353223217bdb0800000000000000
+      internalID: -4776328873252765162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_65
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 221
+        width: 320
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2408695b4d06970800000000000000
+      internalID: 8746224352732660386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_66
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 611
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5faa9f5bc78875e0800000000000000
+      internalID: -1911628734266691750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_67
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 556
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6eba8b5c4982c560800000000000000
+      internalID: 7332574104358927978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_68
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 653
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6309f675a4896bb00800000000000000
+      internalID: 844029425240477750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_69
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 648
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff262e1874c3a210800000000000000
+      internalID: 1343133134067478526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_70
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 532
+        width: 34
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad1166c45ce42700800000000000000
+      internalID: 514796106276740514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_71
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 675
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea73443684949dd00800000000000000
+      internalID: 997909367691163566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_72
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 209
+        width: 317
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c72cb19f7190db0800000000000000
+      internalID: -4825299167070749585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_73
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 485
+        width: 295
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc89a77f302cb410800000000000000
+      internalID: 1494104633342790851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_74
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 419
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a339624d19b4d70f0800000000000000
+      internalID: -1117654042816376006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_75
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 421
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24d472552b35d390800000000000000
+      internalID: -7794258548611558354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_76
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 405
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cee109e44407d950800000000000000
+      internalID: 6473647683381882562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_77
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 384
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727545116f6a43f60800000000000000
+      internalID: 8013213212781860647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_78
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 400
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8f5c9e801150400800000000000000
+      internalID: 289656481014741217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_79
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 384
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c3b8ac151fbf850800000000000000
+      internalID: 6411983828084800517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_80
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 378
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c925fa7d404d0a0800000000000000
+      internalID: -6857851008172516326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_81
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 372
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d46494db66a17d0800000000000000
+      internalID: -2946930042996372066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_82
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 370
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc88795286f57ee0800000000000000
+      internalID: -1263833080700302156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_83
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 370
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fd0787741405890800000000000000
+      internalID: -7471400006588506324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_84
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 366
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79bffa84e62c3ed0800000000000000
+      internalID: -2433026935660496518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_85
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 369
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f72c9f7a3117730800000000000000
+      internalID: 3994995956625080124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_86
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 338
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eac5d8af9fb56080800000000000000
+      internalID: -9194732371753710873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_87
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 336
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e341258335b36cac0800000000000000
+      internalID: -3835312804046171074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_88
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 346
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226ff739cab2efd40800000000000000
+      internalID: 5619977405213963810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_89
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 324
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c295e373b1098a90800000000000000
+      internalID: -7311310649804090686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_90
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 324
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b121e0e549caa0380800000000000000
+      internalID: -9004194751740767717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_91
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 290
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5010e6df562ce350800000000000000
+      internalID: 6047250592720490591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_92
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 273
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ea04c8745fc7b10800000000000000
+      internalID: 1980727623780707906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_93
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 255
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3d77ed34c3fa830800000000000000
+      internalID: 4084549649241199526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_94
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 197
+        width: 101
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ef15468071e5d60800000000000000
+      internalID: 7880761722755219094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_95
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 255
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea76f4338ff48dff0800000000000000
+      internalID: -11171071637100626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_96
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 262
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64e08d593a805030800000000000000
+      internalID: 3481434490943890540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_97
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 243
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d484a81b73bba9690800000000000000
+      internalID: -7594551973730695091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_98
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 229
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab86ac6dbfb000a0800000000000000
+      internalID: -6917318207348503637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_99
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 243
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9445542099dffd0800000000000000
+      internalID: -2306519199111689815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_100
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 241
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22f46ae27944f0d0800000000000000
+      internalID: -3390003861595557334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_101
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 231
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e9e01d294f79c40800000000000000
+      internalID: 5519148779775630884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_102
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 208
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf987644860cf6c0800000000000000
+      internalID: -4108401594880974932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_103
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 227
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7426382db3b5b6e0800000000000000
+      internalID: -1822352849196669826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_104
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 217
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1d2ebad25e27b30800000000000000
+      internalID: 4283738179902820774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 291
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b425aaf046df53590800000000000000
+      internalID: -7694965782091247029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_106
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 15
+        width: 273
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4b5c1c425e66e50800000000000000
+      internalID: 6802376233222255865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_107
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 15
+        width: 308
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70c43fd06f91f930800000000000000
+      internalID: 4175293567959613567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_108
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 46
+        width: 279
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c907c4bb46f3a00800000000000000
+      internalID: 738419619516161090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_109
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 193
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c88ab8cc21e3510800000000000000
+      internalID: 1530681593078254613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_110
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 114
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e820f34907db65760800000000000000
+      internalID: 7446347325124838030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_111
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 112
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b80ba3459c0c88d0800000000000000
+      internalID: -2842883429552682823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_112
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 80
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f1ccee09cd54070800000000000000
+      internalID: 8090114820680720247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_113
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 55
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53c611e51fe91320800000000000000
+      internalID: 2529315542994961247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_114
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 55
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431f63c7eb08fb800800000000000000
+      internalID: 630364028471275828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_115
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 65
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6a45d5ae9712e40800000000000000
+      internalID: 5629915056684967668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_116
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 45
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03e74d8e46a38300800000000000000
+      internalID: 253228860370838287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_117
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 47
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ec0ad7690b25560800000000000000
+      internalID: 7301092106320268802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_118
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 21
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c345c42d8b05a4a40800000000000000
+      internalID: 5353179861815678012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_119
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 21
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbbe1007fdae5d80800000000000000
+      internalID: -8259973390180369478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Projectiles_v1_120
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 22
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c541253573aeda4a0800000000000000
+      internalID: -6580345957176437668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jheremy_Projectiles_v1_0: -2843425020180777459
+      Jheremy_Projectiles_v1_1: 2904041927423190786
+      Jheremy_Projectiles_v1_10: -7282869752450489810
+      Jheremy_Projectiles_v1_100: -3390003861595557334
+      Jheremy_Projectiles_v1_101: 5519148779775630884
+      Jheremy_Projectiles_v1_102: -4108401594880974932
+      Jheremy_Projectiles_v1_103: -1822352849196669826
+      Jheremy_Projectiles_v1_104: 4283738179902820774
+      Jheremy_Projectiles_v1_105: -7694965782091247029
+      Jheremy_Projectiles_v1_106: 6802376233222255865
+      Jheremy_Projectiles_v1_107: 4175293567959613567
+      Jheremy_Projectiles_v1_108: 738419619516161090
+      Jheremy_Projectiles_v1_109: 1530681593078254613
+      Jheremy_Projectiles_v1_11: -1106562530469533051
+      Jheremy_Projectiles_v1_110: 7446347325124838030
+      Jheremy_Projectiles_v1_111: -2842883429552682823
+      Jheremy_Projectiles_v1_112: 8090114820680720247
+      Jheremy_Projectiles_v1_113: 2529315542994961247
+      Jheremy_Projectiles_v1_114: 630364028471275828
+      Jheremy_Projectiles_v1_115: 5629915056684967668
+      Jheremy_Projectiles_v1_116: 253228860370838287
+      Jheremy_Projectiles_v1_117: 7301092106320268802
+      Jheremy_Projectiles_v1_118: 5353179861815678012
+      Jheremy_Projectiles_v1_119: -8259973390180369478
+      Jheremy_Projectiles_v1_12: 5148090459782609919
+      Jheremy_Projectiles_v1_120: -6580345957176437668
+      Jheremy_Projectiles_v1_13: 2350828391060637055
+      Jheremy_Projectiles_v1_14: -5476433371977815152
+      Jheremy_Projectiles_v1_15: 5204549258330369433
+      Jheremy_Projectiles_v1_16: 2776833215734985229
+      Jheremy_Projectiles_v1_17: 5143724782702572019
+      Jheremy_Projectiles_v1_18: -6907857892963384057
+      Jheremy_Projectiles_v1_19: 5568030460483750782
+      Jheremy_Projectiles_v1_2: 2627557943428607065
+      Jheremy_Projectiles_v1_20: 1901255944890593651
+      Jheremy_Projectiles_v1_21: 3493998228402160479
+      Jheremy_Projectiles_v1_22: -7222544570362867529
+      Jheremy_Projectiles_v1_23: -8081863435921861096
+      Jheremy_Projectiles_v1_24: -2832615817427183075
+      Jheremy_Projectiles_v1_25: -6797243367096447323
+      Jheremy_Projectiles_v1_26: 7996707591881945629
+      Jheremy_Projectiles_v1_27: 885594285143373274
+      Jheremy_Projectiles_v1_28: -3717918654666326369
+      Jheremy_Projectiles_v1_29: -7605538614478793388
+      Jheremy_Projectiles_v1_3: 5878610269479724686
+      Jheremy_Projectiles_v1_30: -7268461339616273304
+      Jheremy_Projectiles_v1_31: 6936287290674394683
+      Jheremy_Projectiles_v1_32: -4834794348832541456
+      Jheremy_Projectiles_v1_33: -800348468806364932
+      Jheremy_Projectiles_v1_34: 1321751513842285443
+      Jheremy_Projectiles_v1_35: -299634482264857089
+      Jheremy_Projectiles_v1_36: 708000273914726236
+      Jheremy_Projectiles_v1_37: 7678043043612838976
+      Jheremy_Projectiles_v1_38: 4187793646448482769
+      Jheremy_Projectiles_v1_39: 2321849646912498690
+      Jheremy_Projectiles_v1_4: -8880856989370609396
+      Jheremy_Projectiles_v1_40: -8911046573718235122
+      Jheremy_Projectiles_v1_41: -2013819849760419790
+      Jheremy_Projectiles_v1_42: 8225741315666285705
+      Jheremy_Projectiles_v1_43: -6864929874144121587
+      Jheremy_Projectiles_v1_44: 4075846965799554081
+      Jheremy_Projectiles_v1_45: -882141154089052223
+      Jheremy_Projectiles_v1_46: 7233636670818372390
+      Jheremy_Projectiles_v1_47: 3315138064636253039
+      Jheremy_Projectiles_v1_48: -2414491701972785146
+      Jheremy_Projectiles_v1_49: 1125525843641634397
+      Jheremy_Projectiles_v1_5: 4480436382202229072
+      Jheremy_Projectiles_v1_50: 4870771869337783159
+      Jheremy_Projectiles_v1_51: -7102422997045245285
+      Jheremy_Projectiles_v1_52: -4840963165176121164
+      Jheremy_Projectiles_v1_53: -5545447408711756553
+      Jheremy_Projectiles_v1_54: 623967738561991094
+      Jheremy_Projectiles_v1_55: 5536815575873931294
+      Jheremy_Projectiles_v1_56: -6680306805757382352
+      Jheremy_Projectiles_v1_57: 5373231013901476542
+      Jheremy_Projectiles_v1_58: 5839466357713145439
+      Jheremy_Projectiles_v1_59: -3253047317841504383
+      Jheremy_Projectiles_v1_6: -7373995686722214036
+      Jheremy_Projectiles_v1_60: -2713046230911934703
+      Jheremy_Projectiles_v1_61: 5960587428538387096
+      Jheremy_Projectiles_v1_62: 6207181081908692667
+      Jheremy_Projectiles_v1_63: 38970301231535143
+      Jheremy_Projectiles_v1_64: -4776328873252765162
+      Jheremy_Projectiles_v1_65: 8746224352732660386
+      Jheremy_Projectiles_v1_66: -1911628734266691750
+      Jheremy_Projectiles_v1_67: 7332574104358927978
+      Jheremy_Projectiles_v1_68: 844029425240477750
+      Jheremy_Projectiles_v1_69: 1343133134067478526
+      Jheremy_Projectiles_v1_7: -6268149174228675182
+      Jheremy_Projectiles_v1_70: 514796106276740514
+      Jheremy_Projectiles_v1_71: 997909367691163566
+      Jheremy_Projectiles_v1_72: -4825299167070749585
+      Jheremy_Projectiles_v1_73: 1494104633342790851
+      Jheremy_Projectiles_v1_74: -1117654042816376006
+      Jheremy_Projectiles_v1_75: -7794258548611558354
+      Jheremy_Projectiles_v1_76: 6473647683381882562
+      Jheremy_Projectiles_v1_77: 8013213212781860647
+      Jheremy_Projectiles_v1_78: 289656481014741217
+      Jheremy_Projectiles_v1_79: 6411983828084800517
+      Jheremy_Projectiles_v1_8: -2355065927053240113
+      Jheremy_Projectiles_v1_80: -6857851008172516326
+      Jheremy_Projectiles_v1_81: -2946930042996372066
+      Jheremy_Projectiles_v1_82: -1263833080700302156
+      Jheremy_Projectiles_v1_83: -7471400006588506324
+      Jheremy_Projectiles_v1_84: -2433026935660496518
+      Jheremy_Projectiles_v1_85: 3994995956625080124
+      Jheremy_Projectiles_v1_86: -9194732371753710873
+      Jheremy_Projectiles_v1_87: -3835312804046171074
+      Jheremy_Projectiles_v1_88: 5619977405213963810
+      Jheremy_Projectiles_v1_89: -7311310649804090686
+      Jheremy_Projectiles_v1_9: 4367711394480354782
+      Jheremy_Projectiles_v1_90: -9004194751740767717
+      Jheremy_Projectiles_v1_91: 6047250592720490591
+      Jheremy_Projectiles_v1_92: 1980727623780707906
+      Jheremy_Projectiles_v1_93: 4084549649241199526
+      Jheremy_Projectiles_v1_94: 7880761722755219094
+      Jheremy_Projectiles_v1_95: -11171071637100626
+      Jheremy_Projectiles_v1_96: 3481434490943890540
+      Jheremy_Projectiles_v1_97: -7594551973730695091
+      Jheremy_Projectiles_v1_98: -6917318207348503637
+      Jheremy_Projectiles_v1_99: -2306519199111689815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

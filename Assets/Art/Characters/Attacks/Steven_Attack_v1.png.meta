@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: adad6bbafbc6ce14faab32f3ed87d831
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3802834005827722931
+    second: Steven_Attack_v1_0
+  - first:
+      213: 1978023986391557805
+    second: Steven_Attack_v1_1
+  - first:
+      213: -6642163789282573186
+    second: Steven_Attack_v1_2
+  - first:
+      213: -7406590787121293629
+    second: Steven_Attack_v1_3
+  - first:
+      213: 3736811707643066507
+    second: Steven_Attack_v1_4
+  - first:
+      213: 1866855589474067836
+    second: Steven_Attack_v1_5
+  - first:
+      213: -7555757288598269122
+    second: Steven_Attack_v1_6
+  - first:
+      213: 5883908264321049290
+    second: Steven_Attack_v1_7
+  - first:
+      213: 7376852593740862298
+    second: Steven_Attack_v1_8
+  - first:
+      213: -2550018318911652746
+    second: Steven_Attack_v1_9
+  - first:
+      213: 8767557327428326451
+    second: Steven_Attack_v1_10
+  - first:
+      213: -5466066657640247559
+    second: Steven_Attack_v1_11
+  - first:
+      213: -535042392082198605
+    second: Steven_Attack_v1_12
+  - first:
+      213: -795720130790765116
+    second: Steven_Attack_v1_13
+  - first:
+      213: -5915155897987739756
+    second: Steven_Attack_v1_14
+  - first:
+      213: -5357780158477814566
+    second: Steven_Attack_v1_15
+  - first:
+      213: -4649782745313155155
+    second: Steven_Attack_v1_16
+  - first:
+      213: -57218601150559494
+    second: Steven_Attack_v1_17
+  - first:
+      213: 3549474922189610071
+    second: Steven_Attack_v1_18
+  - first:
+      213: 538527673598111615
+    second: Steven_Attack_v1_19
+  - first:
+      213: -3040460237516886015
+    second: Steven_Attack_v1_20
+  - first:
+      213: 3335212908888139643
+    second: Steven_Attack_v1_21
+  - first:
+      213: -5302007616709360022
+    second: Steven_Attack_v1_22
+  - first:
+      213: 8440809701055662438
+    second: Steven_Attack_v1_23
+  - first:
+      213: 8512716039798724593
+    second: Steven_Attack_v1_24
+  - first:
+      213: 8287676662724510795
+    second: Steven_Attack_v1_25
+  - first:
+      213: -6030721345886972513
+    second: Steven_Attack_v1_26
+  - first:
+      213: -5432880403016524160
+    second: Steven_Attack_v1_27
+  - first:
+      213: -151212826185786918
+    second: Steven_Attack_v1_28
+  - first:
+      213: -7225530807205878439
+    second: Steven_Attack_v1_29
+  - first:
+      213: 8761650057244657407
+    second: Steven_Attack_v1_30
+  - first:
+      213: 1900942621709487290
+    second: Steven_Attack_v1_31
+  - first:
+      213: 9115880421118500312
+    second: Steven_Attack_v1_32
+  - first:
+      213: -5917016137036165660
+    second: Steven_Attack_v1_33
+  - first:
+      213: -903149288179797339
+    second: Steven_Attack_v1_34
+  - first:
+      213: 932044317328767597
+    second: Steven_Attack_v1_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Steven_Attack_v1_0
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 755
+        width: 199
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41ecd6be9e993bc0800000000000000
+      internalID: -3802834005827722931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 762
+        width: 196
+        height: 262
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6221ae55a537b10800000000000000
+      internalID: 1978023986391557805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 761
+        width: 243
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7489dfa93b42d3a0800000000000000
+      internalID: -6642163789282573186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_3
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 767
+        width: 229
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c654f0cbe0863990800000000000000
+      internalID: -7406590787121293629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_4
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 911
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88f59a1372dbd330800000000000000
+      internalID: 3736811707643066507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_5
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 759
+        width: 183
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75ed81844768e910800000000000000
+      internalID: 1866855589474067836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_6
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 759
+        width: 196
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33180437ce842790800000000000000
+      internalID: -7555757288598269122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_7
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 509
+        width: 231
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac267d16467d7a150800000000000000
+      internalID: 5883908264321049290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_8
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 511
+        width: 207
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53d75a8958df5660800000000000000
+      internalID: 7376852593740862298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_9
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 510
+        width: 259
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c388a79d38c9cd0800000000000000
+      internalID: -2550018318911652746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_10
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 509
+        width: 209
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3341d31dfee9ca970800000000000000
+      internalID: 8767557327428326451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_11
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 512
+        width: 205
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe0fb8d551a424b0800000000000000
+      internalID: -5466066657640247559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_12
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 756
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf4a2877c52398f0800000000000000
+      internalID: -535042392082198605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_13
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 470
+        width: 261
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdc697c1c805f4f0800000000000000
+      internalID: -795720130790765116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_14
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 741
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f4265fc0529eda0800000000000000
+      internalID: -5915155897987739756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_15
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 702
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad43b45255755a5b0800000000000000
+      internalID: -5357780158477814566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_16
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 715
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da76ede8a37a87fb0800000000000000
+      internalID: -4649782745313155155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_17
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 717
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa40e34cf7b43ff0800000000000000
+      internalID: -57218601150559494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_18
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 675
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cd444c2a4424130800000000000000
+      internalID: 3549474922189610071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_19
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 675
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f688ed01c397700800000000000000
+      internalID: 538527673598111615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_20
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 663
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1003b15e58d1ec5d0800000000000000
+      internalID: -3040460237516886015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_21
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 645
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77239c487e094e20800000000000000
+      internalID: 3335212908888139643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_22
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 657
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a668f91f92c7b66b0800000000000000
+      internalID: -5302007616709360022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_23
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 639
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6690818a3b7c32570800000000000000
+      internalID: 8440809701055662438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_24
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 263
+        width: 235
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f719f9c22e332670800000000000000
+      internalID: 8512716039798724593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_25
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 263
+        width: 249
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b444df6c30eb30370800000000000000
+      internalID: 8287676662724510795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_26
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 263
+        width: 223
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f959a0753e29e4ca0800000000000000
+      internalID: -6030721345886972513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_27
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 263
+        width: 197
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ed40fde088a94b0800000000000000
+      internalID: -5432880403016524160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_28
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 261
+        width: 217
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad996b95cb8c6edf0800000000000000
+      internalID: -151212826185786918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_29
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 259
+        width: 173
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9552ada6302c9bb90800000000000000
+      internalID: -7225530807205878439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 277
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6495c4e42a79970800000000000000
+      internalID: 8761650057244657407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_31
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 209
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcc4692e31816a10800000000000000
+      internalID: 1900942621709487290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_32
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 206
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddd4bbe1fc128e70800000000000000
+      internalID: 9115880421118500312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_33
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 0
+        width: 213
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed84bd4c2982eda0800000000000000
+      internalID: -5917016137036165660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_34
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 0
+        width: 249
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a275eae18e5773f0800000000000000
+      internalID: -903149288179797339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Steven_Attack_v1_35
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 0
+        width: 186
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a7d415e594fec00800000000000000
+      internalID: 932044317328767597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Steven_Attack_v1_0: -3802834005827722931
+      Steven_Attack_v1_1: 1978023986391557805
+      Steven_Attack_v1_10: 8767557327428326451
+      Steven_Attack_v1_11: -5466066657640247559
+      Steven_Attack_v1_12: -535042392082198605
+      Steven_Attack_v1_13: -795720130790765116
+      Steven_Attack_v1_14: -5915155897987739756
+      Steven_Attack_v1_15: -5357780158477814566
+      Steven_Attack_v1_16: -4649782745313155155
+      Steven_Attack_v1_17: -57218601150559494
+      Steven_Attack_v1_18: 3549474922189610071
+      Steven_Attack_v1_19: 538527673598111615
+      Steven_Attack_v1_2: -6642163789282573186
+      Steven_Attack_v1_20: -3040460237516886015
+      Steven_Attack_v1_21: 3335212908888139643
+      Steven_Attack_v1_22: -5302007616709360022
+      Steven_Attack_v1_23: 8440809701055662438
+      Steven_Attack_v1_24: 8512716039798724593
+      Steven_Attack_v1_25: 8287676662724510795
+      Steven_Attack_v1_26: -6030721345886972513
+      Steven_Attack_v1_27: -5432880403016524160
+      Steven_Attack_v1_28: -151212826185786918
+      Steven_Attack_v1_29: -7225530807205878439
+      Steven_Attack_v1_3: -7406590787121293629
+      Steven_Attack_v1_30: 8761650057244657407
+      Steven_Attack_v1_31: 1900942621709487290
+      Steven_Attack_v1_32: 9115880421118500312
+      Steven_Attack_v1_33: -5917016137036165660
+      Steven_Attack_v1_34: -903149288179797339
+      Steven_Attack_v1_35: 932044317328767597
+      Steven_Attack_v1_4: 3736811707643066507
+      Steven_Attack_v1_5: 1866855589474067836
+      Steven_Attack_v1_6: -7555757288598269122
+      Steven_Attack_v1_7: 5883908264321049290
+      Steven_Attack_v1_8: 7376852593740862298
+      Steven_Attack_v1_9: -2550018318911652746
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

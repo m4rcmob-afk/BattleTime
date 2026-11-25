@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: c300ee8f1d2a7eb4faa670cfeb0c385d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7466681108373634231
+    second: Jheremy_Attack_v1_0
+  - first:
+      213: 974671557551284755
+    second: Jheremy_Attack_v1_1
+  - first:
+      213: 1436664191010998248
+    second: Jheremy_Attack_v1_2
+  - first:
+      213: 8625901193642994634
+    second: Jheremy_Attack_v1_3
+  - first:
+      213: -2043510726591856476
+    second: Jheremy_Attack_v1_4
+  - first:
+      213: -6291137511212809168
+    second: Jheremy_Attack_v1_5
+  - first:
+      213: -3607030959188668113
+    second: Jheremy_Attack_v1_6
+  - first:
+      213: 4145419609361597613
+    second: Jheremy_Attack_v1_7
+  - first:
+      213: -7616645807213751205
+    second: Jheremy_Attack_v1_8
+  - first:
+      213: 3296518294475025086
+    second: Jheremy_Attack_v1_9
+  - first:
+      213: 7188654853591572669
+    second: Jheremy_Attack_v1_10
+  - first:
+      213: -5456888253828910235
+    second: Jheremy_Attack_v1_11
+  - first:
+      213: -1618739148836812166
+    second: Jheremy_Attack_v1_12
+  - first:
+      213: -2811707282822694566
+    second: Jheremy_Attack_v1_13
+  - first:
+      213: -6916217104823897696
+    second: Jheremy_Attack_v1_14
+  - first:
+      213: 8772044619589678280
+    second: Jheremy_Attack_v1_15
+  - first:
+      213: 310789859809042869
+    second: Jheremy_Attack_v1_16
+  - first:
+      213: -4817190127555878195
+    second: Jheremy_Attack_v1_17
+  - first:
+      213: 5511469019530110869
+    second: Jheremy_Attack_v1_18
+  - first:
+      213: -7865437476406847131
+    second: Jheremy_Attack_v1_19
+  - first:
+      213: 9112865150335055376
+    second: Jheremy_Attack_v1_20
+  - first:
+      213: -7649975360871426277
+    second: Jheremy_Attack_v1_21
+  - first:
+      213: -2593637004589389846
+    second: Jheremy_Attack_v1_22
+  - first:
+      213: 6983307822192216746
+    second: Jheremy_Attack_v1_23
+  - first:
+      213: -3741377509691797363
+    second: Jheremy_Attack_v1_24
+  - first:
+      213: 4699557603742096878
+    second: Jheremy_Attack_v1_25
+  - first:
+      213: 2716016756979587782
+    second: Jheremy_Attack_v1_26
+  - first:
+      213: 3498231803032280660
+    second: Jheremy_Attack_v1_27
+  - first:
+      213: 7573447375192663725
+    second: Jheremy_Attack_v1_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 765
+        width: 168
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94305449715016890800000000000000
+      internalID: -7466681108373634231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_1
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 767
+        width: 203
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31265881e9ab68d00800000000000000
+      internalID: 974671557551284755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_2
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 767
+        width: 228
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e70cbe487e00f310800000000000000
+      internalID: 1436664191010998248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_3
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 767
+        width: 206
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb65b20f6b55b770800000000000000
+      internalID: 8625901193642994634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 771
+        width: 214
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0cac632ddf3a3e0800000000000000
+      internalID: -2043510726591856476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_5
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 769
+        width: 181
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0348603f3c361b8a0800000000000000
+      internalID: -6291137511212809168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_6
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 512
+        width: 229
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2119b7147041fdc0800000000000000
+      internalID: -3607030959188668113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_7
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 511
+        width: 187
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4cfecdb2d778930800000000000000
+      internalID: 4145419609361597613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_8
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 513
+        width: 265
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b545e093efc3c4690800000000000000
+      internalID: -7616645807213751205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_9
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 511
+        width: 187
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebaa2c15ce59fbd20800000000000000
+      internalID: 3296518294475025086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_10
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 513
+        width: 189
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0a631908b33c360800000000000000
+      internalID: 7188654853591572669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_11
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 513
+        width: 220
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563b6838b0d3544b0800000000000000
+      internalID: -5456888253828910235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_12
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 623
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a409112551989e0800000000000000
+      internalID: -1618739148836812166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_13
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 577
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5979f29f1fcaf8d0800000000000000
+      internalID: -2811707282822694566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 225
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1bd75df29a400a0800000000000000
+      internalID: -6916217104823897696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_15
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 261
+        width: 283
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4f480fa109cb970800000000000000
+      internalID: 8772044619589678280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_16
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 257
+        width: 186
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b126b91bb5205400800000000000000
+      internalID: 310789859809042869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_17
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 225
+        width: 269
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2638ff917e52db0800000000000000
+      internalID: -4817190127555878195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_18
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 411
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597a9ab4fdbac7c40800000000000000
+      internalID: 5511469019530110869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_19
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 259
+        width: 500
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56999bfb94a58d290800000000000000
+      internalID: -7865437476406847131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_20
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 359
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016f1cb7296677e70800000000000000
+      internalID: 9112865150335055376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_21
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 247
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1794cac0f3d5d590800000000000000
+      internalID: -7649975360871426277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_22
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 0
+        width: 224
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae72421d2ec810cd0800000000000000
+      internalID: -2593637004589389846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_23
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 0
+        width: 184
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa49f21771b9e060800000000000000
+      internalID: 6983307822192216746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 225
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d805f244af4f31cc0800000000000000
+      internalID: -3741377509691797363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_25
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 197
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed9884cdbe283140800000000000000
+      internalID: 4699557603742096878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_26
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 192
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cad6c3b9da31b520800000000000000
+      internalID: 2716016756979587782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_27
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 215
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e96b95a473c8030800000000000000
+      internalID: 3498231803032280660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Jheremy_Attack_v1_28
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 249
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6297b034a4a1960800000000000000
+      internalID: 7573447375192663725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Jheremy_Attack_v1_0: -7466681108373634231
+      Jheremy_Attack_v1_1: 974671557551284755
+      Jheremy_Attack_v1_10: 7188654853591572669
+      Jheremy_Attack_v1_11: -5456888253828910235
+      Jheremy_Attack_v1_12: -1618739148836812166
+      Jheremy_Attack_v1_13: -2811707282822694566
+      Jheremy_Attack_v1_14: -6916217104823897696
+      Jheremy_Attack_v1_15: 8772044619589678280
+      Jheremy_Attack_v1_16: 310789859809042869
+      Jheremy_Attack_v1_17: -4817190127555878195
+      Jheremy_Attack_v1_18: 5511469019530110869
+      Jheremy_Attack_v1_19: -7865437476406847131
+      Jheremy_Attack_v1_2: 1436664191010998248
+      Jheremy_Attack_v1_20: 9112865150335055376
+      Jheremy_Attack_v1_21: -7649975360871426277
+      Jheremy_Attack_v1_22: -2593637004589389846
+      Jheremy_Attack_v1_23: 6983307822192216746
+      Jheremy_Attack_v1_24: -3741377509691797363
+      Jheremy_Attack_v1_25: 4699557603742096878
+      Jheremy_Attack_v1_26: 2716016756979587782
+      Jheremy_Attack_v1_27: 3498231803032280660
+      Jheremy_Attack_v1_28: 7573447375192663725
+      Jheremy_Attack_v1_3: 8625901193642994634
+      Jheremy_Attack_v1_4: -2043510726591856476
+      Jheremy_Attack_v1_5: -6291137511212809168
+      Jheremy_Attack_v1_6: -3607030959188668113
+      Jheremy_Attack_v1_7: 4145419609361597613
+      Jheremy_Attack_v1_8: -7616645807213751205
+      Jheremy_Attack_v1_9: 3296518294475025086
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

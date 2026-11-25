@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: a2c5fd6cd8fe4dd4890cfd3abcbf951d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2508260652673507629
+    second: Marco_Attack_v1_0
+  - first:
+      213: -4784836120422132114
+    second: Marco_Attack_v1_1
+  - first:
+      213: -2548781049267540848
+    second: Marco_Attack_v1_2
+  - first:
+      213: -7647579337411701253
+    second: Marco_Attack_v1_3
+  - first:
+      213: 7852235736475875164
+    second: Marco_Attack_v1_4
+  - first:
+      213: 8817589026658333999
+    second: Marco_Attack_v1_5
+  - first:
+      213: -150282733156937839
+    second: Marco_Attack_v1_6
+  - first:
+      213: 8687983509431989560
+    second: Marco_Attack_v1_7
+  - first:
+      213: -2046672464904101341
+    second: Marco_Attack_v1_8
+  - first:
+      213: 6493573171891281604
+    second: Marco_Attack_v1_9
+  - first:
+      213: -2248328061355500337
+    second: Marco_Attack_v1_10
+  - first:
+      213: -4255327619075278411
+    second: Marco_Attack_v1_11
+  - first:
+      213: -6392154101685531194
+    second: Marco_Attack_v1_12
+  - first:
+      213: 3315422964034365228
+    second: Marco_Attack_v1_13
+  - first:
+      213: -8928787029162684674
+    second: Marco_Attack_v1_14
+  - first:
+      213: -7522055312987838192
+    second: Marco_Attack_v1_15
+  - first:
+      213: -1484804146121458
+    second: Marco_Attack_v1_16
+  - first:
+      213: -5396663692737049210
+    second: Marco_Attack_v1_17
+  - first:
+      213: 5418476608213456519
+    second: Marco_Attack_v1_18
+  - first:
+      213: -3195079064789022690
+    second: Marco_Attack_v1_19
+  - first:
+      213: -1137086041130286920
+    second: Marco_Attack_v1_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Marco_Attack_v1_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 767
+        width: 194
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de5e49c93ed03dd0800000000000000
+      internalID: -2508260652673507629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_1
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 767
+        width: 168
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66d7cd46e8d89db0800000000000000
+      internalID: -4784836120422132114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_2
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 511
+        width: 236
+        height: 495
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c2924c329e0acd0800000000000000
+      internalID: -2548781049267540848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_3
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 491
+        width: 242
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf555f97c175ed590800000000000000
+      internalID: -7647579337411701253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_4
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 759
+        width: 222
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57b545acceb8fc60800000000000000
+      internalID: 7852235736475875164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_5
+      rect:
+        serializedVersion: 2
+        x: 1272
+        y: 743
+        width: 248
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f253a5d808e5e5a70800000000000000
+      internalID: 8817589026658333999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 505
+        width: 259
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f4e4286a61aedf0800000000000000
+      internalID: -150282733156937839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_7
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 501
+        width: 255
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835352e88fae19870800000000000000
+      internalID: 8687983509431989560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_8
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 509
+        width: 247
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32261d5ac32c893e0800000000000000
+      internalID: -2046672464904101341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_9
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 487
+        width: 247
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce1699356ecd1a50800000000000000
+      internalID: 6493573171891281604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 221
+        width: 1011
+        height: 255
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccdc545a855cc0e0800000000000000
+      internalID: -2248328061355500337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_11
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 251
+        width: 227
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9fb1e731a02f4c0800000000000000
+      internalID: -4255327619075278411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_12
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 255
+        width: 211
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cd4a7b26b18a47a0800000000000000
+      internalID: -6392154101685531194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 209
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27e073be9fb20e20800000000000000
+      internalID: 3315422964034365228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 0
+        width: 239
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe84a3f083961480800000000000000
+      internalID: -8928787029162684674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_15
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 217
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0192580eb8a4c9790800000000000000
+      internalID: -7522055312987838192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_16
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 201
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e053f481499bafff0800000000000000
+      internalID: -1484804146121458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_17
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 0
+        width: 179
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d0926d6f23b15b0800000000000000
+      internalID: -5396663692737049210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_18
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 0
+        width: 211
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786935054cb423b40800000000000000
+      internalID: 5418476608213456519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_19
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 0
+        width: 185
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1886f1d48cc8a3d0800000000000000
+      internalID: -3195079064789022690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Attack_v1_20
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 175
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0cf5725424830f0800000000000000
+      internalID: -1137086041130286920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Marco_Attack_v1_0: -2508260652673507629
+      Marco_Attack_v1_1: -4784836120422132114
+      Marco_Attack_v1_10: -2248328061355500337
+      Marco_Attack_v1_11: -4255327619075278411
+      Marco_Attack_v1_12: -6392154101685531194
+      Marco_Attack_v1_13: 3315422964034365228
+      Marco_Attack_v1_14: -8928787029162684674
+      Marco_Attack_v1_15: -7522055312987838192
+      Marco_Attack_v1_16: -1484804146121458
+      Marco_Attack_v1_17: -5396663692737049210
+      Marco_Attack_v1_18: 5418476608213456519
+      Marco_Attack_v1_19: -3195079064789022690
+      Marco_Attack_v1_2: -2548781049267540848
+      Marco_Attack_v1_20: -1137086041130286920
+      Marco_Attack_v1_3: -7647579337411701253
+      Marco_Attack_v1_4: 7852235736475875164
+      Marco_Attack_v1_5: 8817589026658333999
+      Marco_Attack_v1_6: -150282733156937839
+      Marco_Attack_v1_7: 8687983509431989560
+      Marco_Attack_v1_8: -2046672464904101341
+      Marco_Attack_v1_9: 6493573171891281604
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

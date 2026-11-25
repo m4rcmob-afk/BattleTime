@@ -1,0 +1,44 @@
+# Unity generates these folders locally.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Generated IDE files and local editor state.
+/.vs/
+/.idea/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.booproj
+*.opendb
+*.VC.db
+*.pdb
+*.mdb
+*.csproj.meta
+*.sln.meta
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Temporary Office locks and operating-system files.
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local exports and builds are reproducible; authored assets and Docs stay tracked.
+*.apk
+*.aab
+*.unitypackage

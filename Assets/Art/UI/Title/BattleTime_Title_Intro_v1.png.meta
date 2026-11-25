@@ -1,0 +1,2108 @@
+fileFormatVersion: 2
+guid: 15f8833011586194991d20978954a939
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5521612300211944397
+    second: BattleTime_Title_Intro_v1_0
+  - first:
+      213: 5651097533366806989
+    second: BattleTime_Title_Intro_v1_1
+  - first:
+      213: 7812904923449103805
+    second: BattleTime_Title_Intro_v1_2
+  - first:
+      213: 7043380865774759940
+    second: BattleTime_Title_Intro_v1_3
+  - first:
+      213: -4512601091469919366
+    second: BattleTime_Title_Intro_v1_4
+  - first:
+      213: -5328413338169831304
+    second: BattleTime_Title_Intro_v1_5
+  - first:
+      213: 474050097431661851
+    second: BattleTime_Title_Intro_v1_6
+  - first:
+      213: -359459967481567460
+    second: BattleTime_Title_Intro_v1_7
+  - first:
+      213: -7954039755285848611
+    second: BattleTime_Title_Intro_v1_8
+  - first:
+      213: -5334511843909954948
+    second: BattleTime_Title_Intro_v1_9
+  - first:
+      213: -59476345684448961
+    second: BattleTime_Title_Intro_v1_10
+  - first:
+      213: -1478698941004707235
+    second: BattleTime_Title_Intro_v1_11
+  - first:
+      213: -7978436182938224659
+    second: BattleTime_Title_Intro_v1_12
+  - first:
+      213: -8999397535062398668
+    second: BattleTime_Title_Intro_v1_13
+  - first:
+      213: -3729440695135347528
+    second: BattleTime_Title_Intro_v1_14
+  - first:
+      213: 41283339761375546
+    second: BattleTime_Title_Intro_v1_15
+  - first:
+      213: -8304565417629334545
+    second: BattleTime_Title_Intro_v1_16
+  - first:
+      213: 3343789597983104219
+    second: BattleTime_Title_Intro_v1_17
+  - first:
+      213: -5259757063288892956
+    second: BattleTime_Title_Intro_v1_18
+  - first:
+      213: 1597015741488398272
+    second: BattleTime_Title_Intro_v1_19
+  - first:
+      213: 1460541382497840225
+    second: BattleTime_Title_Intro_v1_20
+  - first:
+      213: -2616774945806158158
+    second: BattleTime_Title_Intro_v1_21
+  - first:
+      213: 7498760907465884429
+    second: BattleTime_Title_Intro_v1_22
+  - first:
+      213: 1766059947505150144
+    second: BattleTime_Title_Intro_v1_23
+  - first:
+      213: -8856952523522326653
+    second: BattleTime_Title_Intro_v1_24
+  - first:
+      213: -165041211869915388
+    second: BattleTime_Title_Intro_v1_25
+  - first:
+      213: -2332963554441516106
+    second: BattleTime_Title_Intro_v1_26
+  - first:
+      213: 7348375408893564565
+    second: BattleTime_Title_Intro_v1_27
+  - first:
+      213: 4704487443846677711
+    second: BattleTime_Title_Intro_v1_28
+  - first:
+      213: -8001618101912585573
+    second: BattleTime_Title_Intro_v1_29
+  - first:
+      213: 2667658928421160328
+    second: BattleTime_Title_Intro_v1_30
+  - first:
+      213: -262587609555721469
+    second: BattleTime_Title_Intro_v1_31
+  - first:
+      213: -7844509082612981249
+    second: BattleTime_Title_Intro_v1_32
+  - first:
+      213: -807116004383957480
+    second: BattleTime_Title_Intro_v1_33
+  - first:
+      213: 8368388546933156101
+    second: BattleTime_Title_Intro_v1_34
+  - first:
+      213: -8835963786499295478
+    second: BattleTime_Title_Intro_v1_35
+  - first:
+      213: 767778049857954305
+    second: BattleTime_Title_Intro_v1_36
+  - first:
+      213: -2556188367026916622
+    second: BattleTime_Title_Intro_v1_37
+  - first:
+      213: 1119383217179571291
+    second: BattleTime_Title_Intro_v1_38
+  - first:
+      213: -7475531103770877924
+    second: BattleTime_Title_Intro_v1_39
+  - first:
+      213: 9029535169700042149
+    second: BattleTime_Title_Intro_v1_40
+  - first:
+      213: -8653337823548047069
+    second: BattleTime_Title_Intro_v1_41
+  - first:
+      213: -4845572516650272676
+    second: BattleTime_Title_Intro_v1_42
+  - first:
+      213: -4845713816629488305
+    second: BattleTime_Title_Intro_v1_43
+  - first:
+      213: -6311704902803085007
+    second: BattleTime_Title_Intro_v1_44
+  - first:
+      213: 66161251454503210
+    second: BattleTime_Title_Intro_v1_45
+  - first:
+      213: 1829736522016922067
+    second: BattleTime_Title_Intro_v1_46
+  - first:
+      213: 2677060742475471783
+    second: BattleTime_Title_Intro_v1_47
+  - first:
+      213: -439330361329966997
+    second: BattleTime_Title_Intro_v1_48
+  - first:
+      213: 2675877239939418766
+    second: BattleTime_Title_Intro_v1_49
+  - first:
+      213: 3167611424265521562
+    second: BattleTime_Title_Intro_v1_50
+  - first:
+      213: 1673770213181470
+    second: BattleTime_Title_Intro_v1_51
+  - first:
+      213: 583086388483755777
+    second: BattleTime_Title_Intro_v1_52
+  - first:
+      213: 1212929119122341548
+    second: BattleTime_Title_Intro_v1_53
+  - first:
+      213: -4982192137710122895
+    second: BattleTime_Title_Intro_v1_54
+  - first:
+      213: -1204371418450495132
+    second: BattleTime_Title_Intro_v1_55
+  - first:
+      213: -3465698852336639337
+    second: BattleTime_Title_Intro_v1_56
+  - first:
+      213: -1330627176364437859
+    second: BattleTime_Title_Intro_v1_57
+  - first:
+      213: -3541573100528369169
+    second: BattleTime_Title_Intro_v1_58
+  - first:
+      213: -7099875903958777134
+    second: BattleTime_Title_Intro_v1_59
+  - first:
+      213: -754119078211080568
+    second: BattleTime_Title_Intro_v1_60
+  - first:
+      213: 93406221608991535
+    second: BattleTime_Title_Intro_v1_61
+  - first:
+      213: -1862524682768592368
+    second: BattleTime_Title_Intro_v1_62
+  - first:
+      213: 3314313740398404710
+    second: BattleTime_Title_Intro_v1_63
+  - first:
+      213: 7441718971698923312
+    second: BattleTime_Title_Intro_v1_64
+  - first:
+      213: -1129897359607236251
+    second: BattleTime_Title_Intro_v1_65
+  - first:
+      213: -7764471583665578230
+    second: BattleTime_Title_Intro_v1_66
+  - first:
+      213: 7350154301817634401
+    second: BattleTime_Title_Intro_v1_67
+  - first:
+      213: 5692575367596722522
+    second: BattleTime_Title_Intro_v1_68
+  - first:
+      213: 6223823742962685777
+    second: BattleTime_Title_Intro_v1_69
+  - first:
+      213: -2636972786151263816
+    second: BattleTime_Title_Intro_v1_70
+  - first:
+      213: 5390032571137764388
+    second: BattleTime_Title_Intro_v1_71
+  - first:
+      213: -4145606762627805468
+    second: BattleTime_Title_Intro_v1_72
+  - first:
+      213: -5081775858730265269
+    second: BattleTime_Title_Intro_v1_73
+  - first:
+      213: -3441080124464303307
+    second: BattleTime_Title_Intro_v1_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 842
+        width: 653
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb7f8dd125b0ac40800000000000000
+      internalID: 5521612300211944397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1057
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc92a6b044bbc6e40800000000000000
+      internalID: 5651097533366806989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_2
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 848
+        width: 679
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5951222a30d6c60800000000000000
+      internalID: 7812904923449103805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1036
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400b94a749d1fb160800000000000000
+      internalID: 7043380865774759940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_4
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 1022
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b35e157350061c0800000000000000
+      internalID: -4512601091469919366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_5
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1034
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8701fe1dc4cad06b0800000000000000
+      internalID: -5328413338169831304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1022
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d472f4d0a249600800000000000000
+      internalID: 474050097431661851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_7
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1004
+        width: 24
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17a9476011f20bf0800000000000000
+      internalID: -359459967481567460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_8
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 1020
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd1ad02cf29d9190800000000000000
+      internalID: -7954039755285848611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_9
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 1028
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7212adcdb108f5b0800000000000000
+      internalID: -5334511843909954948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1022
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39a0f62492bc2ff0800000000000000
+      internalID: -59476345684448961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_11
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 1020
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a0babc52b9a7be0800000000000000
+      internalID: -1478698941004707235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_12
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1022
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7f7dc2096e64190800000000000000
+      internalID: -7978436182938224659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_13
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1016
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439641a6f97bb1380800000000000000
+      internalID: -8999397535062398668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_14
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 1014
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc529b727d5e3cc0800000000000000
+      internalID: -3729440695135347528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_15
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 1012
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a395e919afaa29000800000000000000
+      internalID: 41283339761375546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_16
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 1001
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3c53c80c140cc80800000000000000
+      internalID: -8304565417629334545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_17
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 955
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcdd675ce6876e20800000000000000
+      internalID: 3343789597983104219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_18
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 888
+        width: 60
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e150dd71d69107b0800000000000000
+      internalID: -5259757063288892956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_19
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 876
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf7f140b5db92610800000000000000
+      internalID: 1597015741488398272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_20
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 871
+        width: 71
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16caa8b26a2e44410800000000000000
+      internalID: 1460541382497840225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_21
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 872
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6f4121d095fabd0800000000000000
+      internalID: -2616774945806158158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 868
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d030711b053f01860800000000000000
+      internalID: 7498760907465884429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_23
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 834
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8e61f4a2e428810800000000000000
+      internalID: 1766059947505150144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_24
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 833
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fb3f22b98c51580800000000000000
+      internalID: -8856952523522326653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_25
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 858
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407913964e7a5bdf0800000000000000
+      internalID: -165041211869915388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_26
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 850
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bba49ff106af9fd0800000000000000
+      internalID: -2332963554441516106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_27
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 692
+        width: 667
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5961153408caaf560800000000000000
+      internalID: 7348375408893564565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_28
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 722
+        width: 642
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc444cc9762b94140800000000000000
+      internalID: 4704487443846677711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_29
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 698
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a3a2f0bba84f090800000000000000
+      internalID: -8001618101912585573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_30
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 682
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885417a59ad650520800000000000000
+      internalID: 2667658928421160328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_31
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 477
+        width: 734
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303230ad5f91b5cf0800000000000000
+      internalID: -262587609555721469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_32
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 687
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff127852d84b22390800000000000000
+      internalID: -7844509082612981249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 520
+        width: 677
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e5922354c8cc4f0800000000000000
+      internalID: -807116004383957480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_34
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 682
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509e56abb0d722470800000000000000
+      internalID: 8368388546933156101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_35
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 682
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a077e7940c9506580800000000000000
+      internalID: -8835963786499295478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_36
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 688
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10220288112b7aa00800000000000000
+      internalID: 767778049857954305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_37
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 687
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2ff543938968cd0800000000000000
+      internalID: -2556188367026916622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_38
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 572
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54b583fa19d88f00800000000000000
+      internalID: 1119383217179571291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_39
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 544
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c106a547114914890800000000000000
+      internalID: -7475531103770877924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_40
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 544
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a51ed4756a5f4d70800000000000000
+      internalID: 9029535169700042149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_41
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 546
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32187f9c81b29e780800000000000000
+      internalID: -8653337823548047069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_42
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 537
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c583aa3187111ccb0800000000000000
+      internalID: -4845572516650272676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 305
+        width: 751
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45d89c15f090ccb0800000000000000
+      internalID: -4845713816629488305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_44
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 530
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139a45de4d15868a0800000000000000
+      internalID: -6311704902803085007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_45
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 523
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2947d2ce4d0be000800000000000000
+      internalID: 66161251454503210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_46
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 520
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d990632ca7846910800000000000000
+      internalID: 1829736522016922067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_47
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 519
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abd465cf84d62520800000000000000
+      internalID: 2677060742475471783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_48
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 104
+        width: 671
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6022e13d5f27e9f0800000000000000
+      internalID: -439330361329966997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_49
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 364
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a442d1c20a22520800000000000000
+      internalID: 2675877239939418766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_50
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 202
+        width: 654
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99c0d1cecd95fb20800000000000000
+      internalID: 3167611424265521562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_51
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 352
+        width: 629
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e180efef842f50000800000000000000
+      internalID: 1673770213181470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_52
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 358
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f80f22bf9871800800000000000000
+      internalID: 583086388483755777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_53
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 347
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeb3038b9035d010800000000000000
+      internalID: 1212929119122341548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_54
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 359
+        width: 44
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1784b05c5a2bbdab0800000000000000
+      internalID: -4982192137710122895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_55
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 355
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469ff917396394fe0800000000000000
+      internalID: -1204371418450495132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_56
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 362
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792eeff714d57efc0800000000000000
+      internalID: -3465698852336639337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_57
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 374
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e015012a9a88de0800000000000000
+      internalID: -1330627176364437859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_58
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 374
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe18de4770ec9dec0800000000000000
+      internalID: -3541573100528369169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_59
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 299
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d28e2b6b7c287d90800000000000000
+      internalID: -7099875903958777134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_60
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 240
+        width: 19
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e22e0a1b4d885f0800000000000000
+      internalID: -754119078211080568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_61
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 217
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bb0d2b678db4100800000000000000
+      internalID: 93406221608991535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_62
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 197
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0125e2a4babf626e0800000000000000
+      internalID: -1862524682768592368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_63
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 200
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664a4a279cecefd20800000000000000
+      internalID: 3314313740398404710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 687
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03746621afb464760800000000000000
+      internalID: 7441718971698923312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_65
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 202
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56975ff765cc150f0800000000000000
+      internalID: -1129897359607236251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_66
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 192
+        width: 60
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f9ffa8b3e0f3490800000000000000
+      internalID: -7764471583665578230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_67
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 0
+        width: 665
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e362c056ef00660800000000000000
+      internalID: 7350154301817634401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_68
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 193
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59cdb2e227100f40800000000000000
+      internalID: 5692575367596722522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_69
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 191
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157deef08b67f5650800000000000000
+      internalID: 6223823742962685777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_70
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 202
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1f417e837976bd0800000000000000
+      internalID: -2636972786151263816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_71
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 29
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ca37ad01e3dca40800000000000000
+      internalID: 5390032571137764388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_72
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 31
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eecc1f1d98d776c0800000000000000
+      internalID: -4145606762627805468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_73
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 33
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b451a38e7c7e979b0800000000000000
+      internalID: -5081775858730265269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BattleTime_Title_Intro_v1_74
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 33
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533f5a1cbd3de30d0800000000000000
+      internalID: -3441080124464303307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BattleTime_Title_Intro_v1_0: 5521612300211944397
+      BattleTime_Title_Intro_v1_1: 5651097533366806989
+      BattleTime_Title_Intro_v1_10: -59476345684448961
+      BattleTime_Title_Intro_v1_11: -1478698941004707235
+      BattleTime_Title_Intro_v1_12: -7978436182938224659
+      BattleTime_Title_Intro_v1_13: -8999397535062398668
+      BattleTime_Title_Intro_v1_14: -3729440695135347528
+      BattleTime_Title_Intro_v1_15: 41283339761375546
+      BattleTime_Title_Intro_v1_16: -8304565417629334545
+      BattleTime_Title_Intro_v1_17: 3343789597983104219
+      BattleTime_Title_Intro_v1_18: -5259757063288892956
+      BattleTime_Title_Intro_v1_19: 1597015741488398272
+      BattleTime_Title_Intro_v1_2: 7812904923449103805
+      BattleTime_Title_Intro_v1_20: 1460541382497840225
+      BattleTime_Title_Intro_v1_21: -2616774945806158158
+      BattleTime_Title_Intro_v1_22: 7498760907465884429
+      BattleTime_Title_Intro_v1_23: 1766059947505150144
+      BattleTime_Title_Intro_v1_24: -8856952523522326653
+      BattleTime_Title_Intro_v1_25: -165041211869915388
+      BattleTime_Title_Intro_v1_26: -2332963554441516106
+      BattleTime_Title_Intro_v1_27: 7348375408893564565
+      BattleTime_Title_Intro_v1_28: 4704487443846677711
+      BattleTime_Title_Intro_v1_29: -8001618101912585573
+      BattleTime_Title_Intro_v1_3: 7043380865774759940
+      BattleTime_Title_Intro_v1_30: 2667658928421160328
+      BattleTime_Title_Intro_v1_31: -262587609555721469
+      BattleTime_Title_Intro_v1_32: -7844509082612981249
+      BattleTime_Title_Intro_v1_33: -807116004383957480
+      BattleTime_Title_Intro_v1_34: 8368388546933156101
+      BattleTime_Title_Intro_v1_35: -8835963786499295478
+      BattleTime_Title_Intro_v1_36: 767778049857954305
+      BattleTime_Title_Intro_v1_37: -2556188367026916622
+      BattleTime_Title_Intro_v1_38: 1119383217179571291
+      BattleTime_Title_Intro_v1_39: -7475531103770877924
+      BattleTime_Title_Intro_v1_4: -4512601091469919366
+      BattleTime_Title_Intro_v1_40: 9029535169700042149
+      BattleTime_Title_Intro_v1_41: -8653337823548047069
+      BattleTime_Title_Intro_v1_42: -4845572516650272676
+      BattleTime_Title_Intro_v1_43: -4845713816629488305
+      BattleTime_Title_Intro_v1_44: -6311704902803085007
+      BattleTime_Title_Intro_v1_45: 66161251454503210
+      BattleTime_Title_Intro_v1_46: 1829736522016922067
+      BattleTime_Title_Intro_v1_47: 2677060742475471783
+      BattleTime_Title_Intro_v1_48: -439330361329966997
+      BattleTime_Title_Intro_v1_49: 2675877239939418766
+      BattleTime_Title_Intro_v1_5: -5328413338169831304
+      BattleTime_Title_Intro_v1_50: 3167611424265521562
+      BattleTime_Title_Intro_v1_51: 1673770213181470
+      BattleTime_Title_Intro_v1_52: 583086388483755777
+      BattleTime_Title_Intro_v1_53: 1212929119122341548
+      BattleTime_Title_Intro_v1_54: -4982192137710122895
+      BattleTime_Title_Intro_v1_55: -1204371418450495132
+      BattleTime_Title_Intro_v1_56: -3465698852336639337
+      BattleTime_Title_Intro_v1_57: -1330627176364437859
+      BattleTime_Title_Intro_v1_58: -3541573100528369169
+      BattleTime_Title_Intro_v1_59: -7099875903958777134
+      BattleTime_Title_Intro_v1_6: 474050097431661851
+      BattleTime_Title_Intro_v1_60: -754119078211080568
+      BattleTime_Title_Intro_v1_61: 93406221608991535
+      BattleTime_Title_Intro_v1_62: -1862524682768592368
+      BattleTime_Title_Intro_v1_63: 3314313740398404710
+      BattleTime_Title_Intro_v1_64: 7441718971698923312
+      BattleTime_Title_Intro_v1_65: -1129897359607236251
+      BattleTime_Title_Intro_v1_66: -7764471583665578230
+      BattleTime_Title_Intro_v1_67: 7350154301817634401
+      BattleTime_Title_Intro_v1_68: 5692575367596722522
+      BattleTime_Title_Intro_v1_69: 6223823742962685777
+      BattleTime_Title_Intro_v1_7: -359459967481567460
+      BattleTime_Title_Intro_v1_70: -2636972786151263816
+      BattleTime_Title_Intro_v1_71: 5390032571137764388
+      BattleTime_Title_Intro_v1_72: -4145606762627805468
+      BattleTime_Title_Intro_v1_73: -5081775858730265269
+      BattleTime_Title_Intro_v1_74: -3441080124464303307
+      BattleTime_Title_Intro_v1_8: -7954039755285848611
+      BattleTime_Title_Intro_v1_9: -5334511843909954948
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

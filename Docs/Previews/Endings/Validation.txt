@@ -1,0 +1,2 @@
+BATTLETIME_ENDING_OPENING_REPLAY_PASS
+BATTLETIME_ENDING_FLOW_PASS defeat choices, full retry reset without cinematic, opening replay, victory lift, both animated credits and music validated.

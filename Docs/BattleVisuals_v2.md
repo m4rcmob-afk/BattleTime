@@ -1,0 +1,31 @@
+# Battle visuals v2
+
+Resources: Assets/Resources/Battle. Runtime consumer: BattleStageVisuals.
+
+- RuinedThrone_v1.png: ruined royal room, Delta Rune, empty throne, flowers and columns.
+- Jheremy_Idle_v1.png, Marco_Idle_v1.png, Steven_Idle_v1.png: independent 4 x 2 transparent sheets, eight authored keyframes each.
+- Animation periods: 2.4, 3.0 and 2.7 seconds, with different start phases.
+- Continuous premultiplied-alpha interpolation at every rendered frame, including last-to-first. Target frame rate 60. This is not 60 separately drawn poses per second; actual FPS requires profiling on the target device.
+- Battle background fades in over the last second of the existing intro; cinematic duration remains 13 seconds.
+- Boss labels under the battle portraits are removed. Cinematic presentation names are retained.
+- Original cinematic character PNGs remain unchanged.
+
+Validation: runtime and editor C# compile with Unity project references. Source PNG alpha is verified (0..255), every cell contains a complete silhouette, and no weapon or body touches cell borders. GPU/composition validation is available from BattleTime > Validate ruined throne visuals; full audio/intro regression is available from Validate button audio flow. Unity exited before executing the current GPU validation attempt, so runtime FPS and final in-engine visual inspection remain unverified.
+
+Generation: built-in image_gen tool, four separate calls. Prompt set:
+
+Background: Create a wide 16:9 background for BattleTime boss fight, ruined Asgore throne room from Undertale: recognizable winged Delta Rune carved high above an empty damaged royal throne in the rear centre, tall cracked gothic windows, broken stone pillars framing both sides, bed of golden flowers, scattered rubble, subtle vines, moonlit blue-violet shadows and muted warm gold light. Beautiful detailed 2D game illustration with crisp pixel-like edges matching illustrated pixel-art RPG characters, atmospheric rather than pure black. Front-facing theatre-like battle composition, throne small in distance, unobstructed middle horizontal stage for THREE bosses, low detail dark foreground for battle UI in lower half. No characters, no writing, no UI, no hearts. Single background, no collage, no grid.
+
+Jheremy: Edit target is Jheremy reference. Produce production transparent sprite sheet EXACT uniform 4 columns by 2 rows, EIGHT sequential full-body idle animation keyframes in reading order. Preserve same exact man, glasses, short side-parted hair, dark armor with winged crest, fur collar, dark blue tunic, boots, two daggers red on viewer left and cyan on right. Same scale, centred in every equal cell, soles aligned same baseline, generous padding. Restrained Undertale-like boss idle loop: body breathing gently, forearms moving subtly independently, tunic flutter and red/cyan dagger flame flicker. Frames 0..7 sample one complete periodic cycle excluding duplicate endpoint, next after last is first. Feet planted. No walking, no attack, no major pose change, no identity drift. Transparent alpha throughout outside figures, no black or white backdrop, no grid lines, no numbers, no text. Keep every dagger tip and feet inside each cell.
+
+Marco: Edit target Marco reference. Make exact uniform 4 columns x 2 rows transparent sprite sheet, eight sequential idle loop frames. Keep exact character identity glasses centre-parted black hair purple gold cape fur collar dark armour winged crest and red cyan long polearm. Full body same scale centred each equal cell feet planted aligned baseline, generous padding all weapon tips contained. Subtle Undertale boss idle breathing loop, cape sways a little, polearm grip rises slightly, weapon energy changes delicately. Eight equally spaced phases around closed cycle no duplicate final frame, seamless wrap last to first. No walk, no attack, no character redesign. Genuine transparent alpha outside figures, no scene, no text, no labels, no grid lines. Entire cape boots hair polearm inside each cell.
+
+Steven: Edit target Steven reference. Generate exact uniform 4-column 2-row transparent PNG sprite sheet eight consecutive idle animation poses of SAME full-body character. Preserve face glasses wavy black short hair fur collar dark bronze armour winged emblem dark blue tunic boots crossbow with cyan red energy arrow. Fixed scale, character centred identically in each equal cell with feet planted baseline stable; generous transparent padding including crossbow tips. Restrained Undertale-like boss breathing, slight independent shoulder crossbow movement, tunic flutter, subtle energy flicker. Eight equally spaced phases of seamless periodic loop, last naturally flows to first no duplicated endpoint. No walk or attack no perspective changes no redesign. True transparent alpha no background no white floor no grid lines no text no frame numbers. All figures complete.
+
+## Continuous idle revision
+BossIdleGraphic now uses the first stable pose of each supplied idle sheet and a 24 x 40 subdivided mesh. No temporal crossfade between differently drawn faces/limbs is used. Respiration, rigid head follow, delayed cloth motion and hand settling are evaluated every rendered frame using analytic periodic functions. Feet stay anchored. Character cycles are 2.4 / 3.2 / 2.8 seconds. Target remains 60 fps; actual device throughput has not been measured.
+
+Runtime/editor compile checks pass. BattleTime > Validate continuous boss motion checks loop closure, foot drift and maximum per-frame motion at 60 Hz; this new Unity check has not yet been executed. No new image generation or source-pixel edits were required for this revision.
+
+## Stronger motion and weapon energy
+Respiration, arm settling and cloth motion amplitudes increased roughly 3–4x; cycles now 2.0 / 2.6 / 2.2 seconds. Soles remain anchored. WeaponEnergyGraphic adds independent red/cyan diamond sparks with luminous cores, gradual rise and fade. Emission anchors use the same mesh displacement as the weapons. Jheremy: 28 sparks per dagger; Marco: 60 sparks over polearm; Steven: 48 sparks around crossbow bolt. Each owner uses one batched UI mesh; there is no per-frame object spawning. Motion and particle phases update every rendered frame. Runtime and editor scripts compile; current in-engine visual/performance inspection remains pending.

@@ -1,0 +1,4 @@
+* text=auto
+
+# Keep the cinematic export available without exceeding GitHub's Git file limit.
+*.avi filter=lfs diff=lfs merge=lfs -text

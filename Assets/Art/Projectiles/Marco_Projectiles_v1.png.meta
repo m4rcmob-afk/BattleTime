@@ -1,0 +1,4656 @@
+fileFormatVersion: 2
+guid: 04fdc08a1bf1a2747abf410dd4d1fc34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1475738550785310660
+    second: Marco_Projectiles_v1_0
+  - first:
+      213: 4792489545069937882
+    second: Marco_Projectiles_v1_1
+  - first:
+      213: -44495304685529596
+    second: Marco_Projectiles_v1_2
+  - first:
+      213: -809440283110495035
+    second: Marco_Projectiles_v1_3
+  - first:
+      213: -4501256413128672780
+    second: Marco_Projectiles_v1_4
+  - first:
+      213: -5651637074066830285
+    second: Marco_Projectiles_v1_5
+  - first:
+      213: 9163652675008940024
+    second: Marco_Projectiles_v1_6
+  - first:
+      213: -3178056285365981999
+    second: Marco_Projectiles_v1_7
+  - first:
+      213: 4849658457575287988
+    second: Marco_Projectiles_v1_8
+  - first:
+      213: -4075497048601475359
+    second: Marco_Projectiles_v1_9
+  - first:
+      213: -8222325139661165903
+    second: Marco_Projectiles_v1_10
+  - first:
+      213: 7368949270572604619
+    second: Marco_Projectiles_v1_11
+  - first:
+      213: 766924265307362921
+    second: Marco_Projectiles_v1_12
+  - first:
+      213: -3426241757498341681
+    second: Marco_Projectiles_v1_13
+  - first:
+      213: -578947743110399695
+    second: Marco_Projectiles_v1_14
+  - first:
+      213: -6123180641204810349
+    second: Marco_Projectiles_v1_15
+  - first:
+      213: 1088691745102584768
+    second: Marco_Projectiles_v1_16
+  - first:
+      213: -8083265623801385369
+    second: Marco_Projectiles_v1_17
+  - first:
+      213: 2187145245788784545
+    second: Marco_Projectiles_v1_18
+  - first:
+      213: 5758848917497730030
+    second: Marco_Projectiles_v1_19
+  - first:
+      213: -1910784700465829887
+    second: Marco_Projectiles_v1_20
+  - first:
+      213: 2387427231584921418
+    second: Marco_Projectiles_v1_21
+  - first:
+      213: 6147164625924231614
+    second: Marco_Projectiles_v1_22
+  - first:
+      213: 2901647352045760565
+    second: Marco_Projectiles_v1_23
+  - first:
+      213: -6916913879304840683
+    second: Marco_Projectiles_v1_24
+  - first:
+      213: 4617279869017837659
+    second: Marco_Projectiles_v1_25
+  - first:
+      213: -3053444477268873386
+    second: Marco_Projectiles_v1_26
+  - first:
+      213: 6731278827231493678
+    second: Marco_Projectiles_v1_27
+  - first:
+      213: 3418731140432867819
+    second: Marco_Projectiles_v1_28
+  - first:
+      213: 4369248789701780446
+    second: Marco_Projectiles_v1_29
+  - first:
+      213: -2103467667593087337
+    second: Marco_Projectiles_v1_30
+  - first:
+      213: -1824702363824516432
+    second: Marco_Projectiles_v1_31
+  - first:
+      213: -7822571899878357689
+    second: Marco_Projectiles_v1_32
+  - first:
+      213: 471886790244010206
+    second: Marco_Projectiles_v1_33
+  - first:
+      213: 978034219152011923
+    second: Marco_Projectiles_v1_34
+  - first:
+      213: -5265524883601079594
+    second: Marco_Projectiles_v1_35
+  - first:
+      213: 89447849541771647
+    second: Marco_Projectiles_v1_36
+  - first:
+      213: -376541838222344039
+    second: Marco_Projectiles_v1_37
+  - first:
+      213: 699640619206257226
+    second: Marco_Projectiles_v1_38
+  - first:
+      213: -1304971579634741552
+    second: Marco_Projectiles_v1_39
+  - first:
+      213: -1215703445901605748
+    second: Marco_Projectiles_v1_40
+  - first:
+      213: 2940890602780089858
+    second: Marco_Projectiles_v1_41
+  - first:
+      213: 7617796182069895812
+    second: Marco_Projectiles_v1_42
+  - first:
+      213: 8802197854248558134
+    second: Marco_Projectiles_v1_43
+  - first:
+      213: 8910488106413020892
+    second: Marco_Projectiles_v1_44
+  - first:
+      213: -588289725378267411
+    second: Marco_Projectiles_v1_45
+  - first:
+      213: 6390089242330941105
+    second: Marco_Projectiles_v1_46
+  - first:
+      213: 2905633551659972132
+    second: Marco_Projectiles_v1_47
+  - first:
+      213: -7113557806568773970
+    second: Marco_Projectiles_v1_48
+  - first:
+      213: 3106129643761181344
+    second: Marco_Projectiles_v1_49
+  - first:
+      213: -700057881233273343
+    second: Marco_Projectiles_v1_50
+  - first:
+      213: 1257022661597464798
+    second: Marco_Projectiles_v1_51
+  - first:
+      213: -1832614359084414431
+    second: Marco_Projectiles_v1_52
+  - first:
+      213: -8470262095099991881
+    second: Marco_Projectiles_v1_53
+  - first:
+      213: -1637680005791600369
+    second: Marco_Projectiles_v1_54
+  - first:
+      213: -1832149567947456032
+    second: Marco_Projectiles_v1_55
+  - first:
+      213: -965780374717831605
+    second: Marco_Projectiles_v1_56
+  - first:
+      213: 7260575556612281037
+    second: Marco_Projectiles_v1_57
+  - first:
+      213: -3787727593140509119
+    second: Marco_Projectiles_v1_58
+  - first:
+      213: -7932872721571260179
+    second: Marco_Projectiles_v1_59
+  - first:
+      213: -6336456969512549757
+    second: Marco_Projectiles_v1_60
+  - first:
+      213: 4313773598350237418
+    second: Marco_Projectiles_v1_61
+  - first:
+      213: 9116962875032379955
+    second: Marco_Projectiles_v1_62
+  - first:
+      213: -2130917264810755420
+    second: Marco_Projectiles_v1_63
+  - first:
+      213: -7858776879740962776
+    second: Marco_Projectiles_v1_64
+  - first:
+      213: -4058538014953641294
+    second: Marco_Projectiles_v1_65
+  - first:
+      213: 7383314380327555716
+    second: Marco_Projectiles_v1_66
+  - first:
+      213: 6004405139461798848
+    second: Marco_Projectiles_v1_67
+  - first:
+      213: -4997304611864103198
+    second: Marco_Projectiles_v1_68
+  - first:
+      213: -8239445094740248355
+    second: Marco_Projectiles_v1_69
+  - first:
+      213: 1145467193755449288
+    second: Marco_Projectiles_v1_70
+  - first:
+      213: -932164280128517269
+    second: Marco_Projectiles_v1_71
+  - first:
+      213: -6838979128533795653
+    second: Marco_Projectiles_v1_72
+  - first:
+      213: -3167884604005362072
+    second: Marco_Projectiles_v1_73
+  - first:
+      213: 2458465201324777606
+    second: Marco_Projectiles_v1_74
+  - first:
+      213: -3409576357145850247
+    second: Marco_Projectiles_v1_75
+  - first:
+      213: 5445707563794524289
+    second: Marco_Projectiles_v1_76
+  - first:
+      213: -1699615797097092407
+    second: Marco_Projectiles_v1_77
+  - first:
+      213: 1846602122939486305
+    second: Marco_Projectiles_v1_78
+  - first:
+      213: -3974908889533161068
+    second: Marco_Projectiles_v1_79
+  - first:
+      213: 7769842245903930695
+    second: Marco_Projectiles_v1_80
+  - first:
+      213: 2785788091393113544
+    second: Marco_Projectiles_v1_81
+  - first:
+      213: -8977444917725156632
+    second: Marco_Projectiles_v1_82
+  - first:
+      213: 3236576831312863588
+    second: Marco_Projectiles_v1_83
+  - first:
+      213: -6432151813842856509
+    second: Marco_Projectiles_v1_84
+  - first:
+      213: 6435951980910533306
+    second: Marco_Projectiles_v1_85
+  - first:
+      213: -498168052601352940
+    second: Marco_Projectiles_v1_86
+  - first:
+      213: 695203939737227577
+    second: Marco_Projectiles_v1_87
+  - first:
+      213: 7605871462027253053
+    second: Marco_Projectiles_v1_88
+  - first:
+      213: -5890711097305503236
+    second: Marco_Projectiles_v1_89
+  - first:
+      213: -2171045677356941922
+    second: Marco_Projectiles_v1_90
+  - first:
+      213: -2257217854075207159
+    second: Marco_Projectiles_v1_91
+  - first:
+      213: 2823693001403113171
+    second: Marco_Projectiles_v1_92
+  - first:
+      213: -6519579200984637775
+    second: Marco_Projectiles_v1_93
+  - first:
+      213: -386603206335897710
+    second: Marco_Projectiles_v1_94
+  - first:
+      213: -8615698838526004893
+    second: Marco_Projectiles_v1_95
+  - first:
+      213: 1607210203840471102
+    second: Marco_Projectiles_v1_96
+  - first:
+      213: -415782076837242035
+    second: Marco_Projectiles_v1_97
+  - first:
+      213: 2432383330903015613
+    second: Marco_Projectiles_v1_98
+  - first:
+      213: -8647146128118464832
+    second: Marco_Projectiles_v1_99
+  - first:
+      213: -3616151887437348871
+    second: Marco_Projectiles_v1_100
+  - first:
+      213: 3015046869971938909
+    second: Marco_Projectiles_v1_101
+  - first:
+      213: 3990596556859947362
+    second: Marco_Projectiles_v1_102
+  - first:
+      213: 7904886767934875321
+    second: Marco_Projectiles_v1_103
+  - first:
+      213: 2841964943623998373
+    second: Marco_Projectiles_v1_104
+  - first:
+      213: 3988967097591084241
+    second: Marco_Projectiles_v1_105
+  - first:
+      213: 1344281040182912137
+    second: Marco_Projectiles_v1_106
+  - first:
+      213: 6403654002555233033
+    second: Marco_Projectiles_v1_107
+  - first:
+      213: 7159063601124432239
+    second: Marco_Projectiles_v1_108
+  - first:
+      213: 4755168899717614236
+    second: Marco_Projectiles_v1_109
+  - first:
+      213: -1194029339177224861
+    second: Marco_Projectiles_v1_110
+  - first:
+      213: -534137401758728355
+    second: Marco_Projectiles_v1_111
+  - first:
+      213: 9193823145065165231
+    second: Marco_Projectiles_v1_112
+  - first:
+      213: -8225297482117898351
+    second: Marco_Projectiles_v1_113
+  - first:
+      213: -5266785931819307595
+    second: Marco_Projectiles_v1_114
+  - first:
+      213: 1032447197561215352
+    second: Marco_Projectiles_v1_115
+  - first:
+      213: -5358899355163226053
+    second: Marco_Projectiles_v1_116
+  - first:
+      213: 9214427122796430215
+    second: Marco_Projectiles_v1_117
+  - first:
+      213: 7462056333803349953
+    second: Marco_Projectiles_v1_118
+  - first:
+      213: -6092873207689025915
+    second: Marco_Projectiles_v1_119
+  - first:
+      213: -8496332233525538241
+    second: Marco_Projectiles_v1_120
+  - first:
+      213: -7297353425631640958
+    second: Marco_Projectiles_v1_121
+  - first:
+      213: -8738985824443051223
+    second: Marco_Projectiles_v1_122
+  - first:
+      213: 5837060542122623557
+    second: Marco_Projectiles_v1_123
+  - first:
+      213: -2024223538214784232
+    second: Marco_Projectiles_v1_124
+  - first:
+      213: 902835908175520418
+    second: Marco_Projectiles_v1_125
+  - first:
+      213: 5988547240345862832
+    second: Marco_Projectiles_v1_126
+  - first:
+      213: 6672017066990793313
+    second: Marco_Projectiles_v1_127
+  - first:
+      213: 8278085886907181442
+    second: Marco_Projectiles_v1_128
+  - first:
+      213: -4269997939503372207
+    second: Marco_Projectiles_v1_129
+  - first:
+      213: 3639345728171050958
+    second: Marco_Projectiles_v1_130
+  - first:
+      213: -7873125323914653478
+    second: Marco_Projectiles_v1_131
+  - first:
+      213: 8443675811916930019
+    second: Marco_Projectiles_v1_132
+  - first:
+      213: -4254334134769541069
+    second: Marco_Projectiles_v1_133
+  - first:
+      213: -6227545716255945668
+    second: Marco_Projectiles_v1_134
+  - first:
+      213: -1629765103793416421
+    second: Marco_Projectiles_v1_135
+  - first:
+      213: -7266053814764643798
+    second: Marco_Projectiles_v1_136
+  - first:
+      213: -6883917570829491741
+    second: Marco_Projectiles_v1_137
+  - first:
+      213: -4048068368280028053
+    second: Marco_Projectiles_v1_138
+  - first:
+      213: 8281936270440131035
+    second: Marco_Projectiles_v1_139
+  - first:
+      213: -737798923224508354
+    second: Marco_Projectiles_v1_140
+  - first:
+      213: 3292201322891960343
+    second: Marco_Projectiles_v1_141
+  - first:
+      213: 4139998249960761473
+    second: Marco_Projectiles_v1_142
+  - first:
+      213: 4307765171047784000
+    second: Marco_Projectiles_v1_143
+  - first:
+      213: 3465919213887580672
+    second: Marco_Projectiles_v1_144
+  - first:
+      213: 2140736023144657226
+    second: Marco_Projectiles_v1_145
+  - first:
+      213: 17479974886431238
+    second: Marco_Projectiles_v1_146
+  - first:
+      213: -2789521517350248301
+    second: Marco_Projectiles_v1_147
+  - first:
+      213: -3620580602467233701
+    second: Marco_Projectiles_v1_148
+  - first:
+      213: 8698874546467427280
+    second: Marco_Projectiles_v1_149
+  - first:
+      213: -3275285452202552390
+    second: Marco_Projectiles_v1_150
+  - first:
+      213: -5741519553778523102
+    second: Marco_Projectiles_v1_151
+  - first:
+      213: 5000097679685441457
+    second: Marco_Projectiles_v1_152
+  - first:
+      213: 1862523573589890733
+    second: Marco_Projectiles_v1_153
+  - first:
+      213: -2163131914057702323
+    second: Marco_Projectiles_v1_154
+  - first:
+      213: -9061729111312116088
+    second: Marco_Projectiles_v1_155
+  - first:
+      213: -3116854538116949347
+    second: Marco_Projectiles_v1_156
+  - first:
+      213: -8061255270039945129
+    second: Marco_Projectiles_v1_157
+  - first:
+      213: 561192061165510448
+    second: Marco_Projectiles_v1_158
+  - first:
+      213: -3821234497584242806
+    second: Marco_Projectiles_v1_159
+  - first:
+      213: 1162217873286594331
+    second: Marco_Projectiles_v1_160
+  - first:
+      213: 2833062006749188149
+    second: Marco_Projectiles_v1_161
+  - first:
+      213: 6510567725840142553
+    second: Marco_Projectiles_v1_162
+  - first:
+      213: 8411424535564171568
+    second: Marco_Projectiles_v1_163
+  - first:
+      213: -1581371628918140831
+    second: Marco_Projectiles_v1_164
+  - first:
+      213: -8183638890521253560
+    second: Marco_Projectiles_v1_165
+  - first:
+      213: 8316067572234500527
+    second: Marco_Projectiles_v1_166
+  - first:
+      213: 120022387332657613
+    second: Marco_Projectiles_v1_167
+  - first:
+      213: 2132141962868926230
+    second: Marco_Projectiles_v1_168
+  - first:
+      213: 2057097415396634812
+    second: Marco_Projectiles_v1_169
+  - first:
+      213: 2694515493816379779
+    second: Marco_Projectiles_v1_170
+  - first:
+      213: -7562292107507785160
+    second: Marco_Projectiles_v1_171
+  - first:
+      213: 7640679128904815681
+    second: Marco_Projectiles_v1_172
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1104
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf78e4a460ea7410800000000000000
+      internalID: 1475738550785310660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 940
+        width: 278
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4caab79d7528240800000000000000
+      internalID: 4792489545069937882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_2
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 687
+        width: 339
+        height: 532
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406db0291cbe16ff0800000000000000
+      internalID: -44495304685529596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_3
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1155
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccae42e95a44c4f0800000000000000
+      internalID: -809440283110495035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_4
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 882
+        width: 259
+        height: 335
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9348414235881c0800000000000000
+      internalID: -4501256413128672780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_5
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 803
+        width: 327
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c81d8560a5191b0800000000000000
+      internalID: -5651637074066830285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_6
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1092
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f747fa8e85db2f70800000000000000
+      internalID: 9163652675008940024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1042
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc209285a645e3d0800000000000000
+      internalID: -3178056285365981999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_8
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1114
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc6ebd2ca27d4340800000000000000
+      internalID: 4849658457575287988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_9
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 1114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6c4f6f60de077c0800000000000000
+      internalID: -4075497048601475359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_10
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1048
+        width: 60
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba6bb669de64ed80800000000000000
+      internalID: -8222325139661165903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_11
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1080
+        width: 12
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc9a58b154c34660800000000000000
+      internalID: 7368949270572604619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_12
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1118
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966d5435e89a4aa00800000000000000
+      internalID: 766924265307362921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_13
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 1085
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc683b9464b8370d0800000000000000
+      internalID: -3426241757498341681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_14
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1092
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139f364581a27f7f0800000000000000
+      internalID: -578947743110399695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_15
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1064
+        width: 70
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d407916a7160ba0800000000000000
+      internalID: -6123180641204810349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_16
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1067
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb5db0cf5fcb1f00800000000000000
+      internalID: 1088691745102584768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_17
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1057
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e213cfdb872df80800000000000000
+      internalID: -8083265623801385369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_18
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 1060
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7cc67530d4a5e10800000000000000
+      internalID: 2187145245788784545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_19
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1054
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3589a249a8bef40800000000000000
+      internalID: 5758848917497730030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_20
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1031
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108ab7e40778b75e0800000000000000
+      internalID: -1910784700465829887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_21
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 1011
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47a6b10b68d12120800000000000000
+      internalID: 2387427231584921418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1030
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb19f0088ad1f4550800000000000000
+      internalID: 6147164625924231614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_23
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1043
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530f322a4e8b44820800000000000000
+      internalID: 2901647352045760565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_24
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1043
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ad012697f2200a0800000000000000
+      internalID: -6916913879304840683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1017
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50de55d39fd31040800000000000000
+      internalID: 4617279869017837659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_26
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1029
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fa20ffc6cff95d0800000000000000
+      internalID: -3053444477268873386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_27
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 995
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ebd35fd6e4a6d50800000000000000
+      internalID: 6731278827231493678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_28
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1021
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be13118ebd5c17f20800000000000000
+      internalID: 3418731140432867819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_29
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1003
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3ea7dff90b2ac30800000000000000
+      internalID: 4369248789701780446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_30
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 973
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 796389c0d4bfec2e0800000000000000
+      internalID: -2103467667593087337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_31
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 978
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b29c672eda5da6e0800000000000000
+      internalID: -1824702363824516432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_32
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 983
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7454cc58d44a07390800000000000000
+      internalID: -7822571899878357689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_33
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 985
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed881ba198a7c8600800000000000000
+      internalID: 471886790244010206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_34
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 972
+        width: 12
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3927bb2c0fca29d00800000000000000
+      internalID: 978034219152011923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_35
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 979
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d24afc24091de6b0800000000000000
+      internalID: -5265524883601079594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_36
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 952
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f712cd16858cd3100800000000000000
+      internalID: 89447849541771647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_37
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 948
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9904fa1713146caf0800000000000000
+      internalID: -376541838222344039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_38
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 936
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a2932bf6f95b900800000000000000
+      internalID: 699640619206257226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_39
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 944
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de04e9234fc3ede0800000000000000
+      internalID: -1304971579634741552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_40
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 914
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8401d23824f02fe0800000000000000
+      internalID: -1215703445901605748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_41
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 924
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20eddf5fb6420d820800000000000000
+      internalID: 2940890602780089858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 314
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4826a9b4449d7b960800000000000000
+      internalID: 7617796182069895812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_43
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 606
+        width: 257
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ed039ff40b72a70800000000000000
+      internalID: 8802197854248558134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_44
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 843
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6571619b968ab70800000000000000
+      internalID: 8910488106413020892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_45
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 649
+        width: 197
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6f0d59c99f5d7f0800000000000000
+      internalID: -588289725378267411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_46
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 622
+        width: 232
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b64e2c4f482ea850800000000000000
+      internalID: 6390089242330941105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_47
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 814
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426362e0252e25820800000000000000
+      internalID: 2905633551659972132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_48
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 758
+        width: 74
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6e24a3dd0974d90800000000000000
+      internalID: -7113557806568773970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_49
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 701
+        width: 85
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a222ba34703b1b20800000000000000
+      internalID: 3106129643761181344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_50
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 732
+        width: 80
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ec0eae015e846f0800000000000000
+      internalID: -700057881233273343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_51
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 755
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed802236377d17110800000000000000
+      internalID: 1257022661597464798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_52
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 782
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a4e7433fe3196e0800000000000000
+      internalID: -1832614359084414431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_53
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 799
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8eb1b7085937a80800000000000000
+      internalID: -8470262095099991881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_54
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 782
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01380726bac549e0800000000000000
+      internalID: -1637680005791600369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_55
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 784
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e14b13dca5e296e0800000000000000
+      internalID: -1832149567947456032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_56
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 770
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4666e9bddbd892f0800000000000000
+      internalID: -965780374717831605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_57
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 758
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc252c4200fb2c460800000000000000
+      internalID: 7260575556612281037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_58
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 728
+        width: 29
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1462ae082d94f6bc0800000000000000
+      internalID: -3787727593140509119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_59
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 752
+        width: 53
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8db563a46c8e190800000000000000
+      internalID: -7932872721571260179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_60
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 728
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38208ad45f16018a0800000000000000
+      internalID: -6336456969512549757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_61
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 720
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeedf1b7b3a9ddb30800000000000000
+      internalID: 4313773598350237418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_62
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 695
+        width: 9
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332aabc5e65f58e70800000000000000
+      internalID: 9116962875032379955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_63
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 639
+        width: 35
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aa3539a9067d62e0800000000000000
+      internalID: -2130917264810755420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_64
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 622
+        width: 66
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828bcf1c01400f290800000000000000
+      internalID: -7858776879740962776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_65
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 697
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bae44fad2d2da7c0800000000000000
+      internalID: -4058538014953641294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_66
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 703
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48215787f4dc67660800000000000000
+      internalID: 7383314380327555716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_67
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 665
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb762169aee35350800000000000000
+      internalID: 6004405139461798848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_68
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 0
+        width: 371
+        height: 608
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e63b6faee106aab0800000000000000
+      internalID: -4997304611864103198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_69
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 604
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd83cad375c97ad80800000000000000
+      internalID: -8239445094740248355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_70
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 604
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c738a1085485ef00800000000000000
+      internalID: 1145467193755449288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_71
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 290
+        width: 260
+        height: 336
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bc1aaa6894013f0800000000000000
+      internalID: -932164280128517269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_72
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 274
+        width: 282
+        height: 329
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcbe6197b01711a0800000000000000
+      internalID: -6838979128533795653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_73
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 513
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d4d0acb96904d0800000000000000
+      internalID: -3167884604005362072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_74
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 550
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6806f9933193e1220800000000000000
+      internalID: 2458465201324777606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_75
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 573
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e40cd2e50cea0d0800000000000000
+      internalID: -3409576357145850247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_76
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 571
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18861aa3d2a039b40800000000000000
+      internalID: 5445707563794524289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_77
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 200
+        width: 319
+        height: 401
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caa26fff60c968e0800000000000000
+      internalID: -1699615797097092407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 463
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605a4bd8d270a910800000000000000
+      internalID: 1846602122939486305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_79
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 490
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49165d8cc6946d8c0800000000000000
+      internalID: -3974908889533161068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_80
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 481
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7455de33b5604db60800000000000000
+      internalID: 7769842245903930695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_81
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 499
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdfff6628b19a620800000000000000
+      internalID: 2785788091393113544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_82
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 503
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2b507965b96380800000000000000
+      internalID: -8977444917725156632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_83
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 432
+        width: 39
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461a9aeda71aaec20800000000000000
+      internalID: 3236576831312863588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_84
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 497
+        width: 69
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5138a11086cb6a0800000000000000
+      internalID: -6432151813842856509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_85
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 446
+        width: 78
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abad4ad3a38115950800000000000000
+      internalID: 6435951980910533306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_86
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 460
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d8f3aabc62619f0800000000000000
+      internalID: -498168052601352940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_87
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 459
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9315d72cc4cd5a900800000000000000
+      internalID: 695203939737227577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_88
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 422
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d355a6d0ccb7d8960800000000000000
+      internalID: 7605871462027253053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_89
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 448
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf967a2a77dff3ea0800000000000000
+      internalID: -5890711097305503236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_90
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 371
+        width: 70
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dfdf98575eed1e0800000000000000
+      internalID: -2171045677356941922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_91
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 400
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9028d2b2250cca0e0800000000000000
+      internalID: -2257217854075207159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_92
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 418
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de936ff2d5cf2720800000000000000
+      internalID: 2823693001403113171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_93
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 414
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be1948424dc585a0800000000000000
+      internalID: -6519579200984637775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_94
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 379
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f5251ae6282aaf0800000000000000
+      internalID: -386603206335897710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_95
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 427
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36179e5ed83ee6880800000000000000
+      internalID: -8615698838526004893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_96
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 409
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e306b4f3a25fd4610800000000000000
+      internalID: 1607210203840471102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_97
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 388
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b542e6768da3af0800000000000000
+      internalID: -415782076837242035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_98
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 362
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db04e0c80cf81c120800000000000000
+      internalID: 2432383330903015613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_99
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 394
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ceba98396a2ff780800000000000000
+      internalID: -8647146128118464832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_100
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 379
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff307f7409d0ddc0800000000000000
+      internalID: -3616151887437348871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_101
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 325
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ea4d1672997d920800000000000000
+      internalID: 3015046869971938909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_102
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 329
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269b885ec62716730800000000000000
+      internalID: 3990596556859947362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_103
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 323
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6a17032acc3bd60800000000000000
+      internalID: 7904886767934875321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_104
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 312
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab42d01f00b07720800000000000000
+      internalID: 2841964943623998373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_105
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 313
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d433a8d078ab5730800000000000000
+      internalID: 3988967097591084241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_106
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 313
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9842566db78d7a210800000000000000
+      internalID: 1344281040182912137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_107
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 295
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90320d623695ed850800000000000000
+      internalID: 6403654002555233033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_108
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 299
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6953753a6a1a5360800000000000000
+      internalID: 7159063601124432239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_109
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a47aa9be0cdf140800000000000000
+      internalID: 4755168899717614236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 304
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36572fa64a4fd6fe0800000000000000
+      internalID: -1194029339177224861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_111
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 110
+        width: 207
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fbbe2fcdc5698f0800000000000000
+      internalID: -534137401758728355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_112
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 280
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1bf518075079f70800000000000000
+      internalID: 9193823145065165231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_113
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 0
+        width: 221
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f927ef48fd9dd80800000000000000
+      internalID: -8225297482117898351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_114
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 280
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bda2e1891e98e6b0800000000000000
+      internalID: -5266785931819307595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_115
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 262
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879dbfb814df35e00800000000000000
+      internalID: 1032447197561215352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_116
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 249
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b301d6cdd6d51a5b0800000000000000
+      internalID: -5358899355163226053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_117
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 262
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7838107e5a830ef70800000000000000
+      internalID: 9214427122796430215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_118
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 236
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c76d4e23bc8e8760800000000000000
+      internalID: 7462056333803349953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_119
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 264
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586633a5914c17ba0800000000000000
+      internalID: -6092873207689025915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_120
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 215
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32520f59d6f61a80800000000000000
+      internalID: -8496332233525538241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_121
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 226
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2820fb0f8b79aba90800000000000000
+      internalID: -7297353425631640958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_122
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 234
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923d5ec91b2e8b680800000000000000
+      internalID: -8738985824443051223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_123
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 240
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5420ba113a7610150800000000000000
+      internalID: 5837060542122623557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_124
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 222
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81339b2ba6388e3e0800000000000000
+      internalID: -2024223538214784232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_125
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 216
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2e44d9974878c00800000000000000
+      internalID: 902835908175520418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_126
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 218
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b206758cf79b1350800000000000000
+      internalID: 5988547240345862832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_127
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 209
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162745d2c24c79c50800000000000000
+      internalID: 6672017066990793313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_128
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 199
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289e645414ba1e270800000000000000
+      internalID: 8278085886907181442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_129
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 196
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15860485f7bedb4c0800000000000000
+      internalID: -4269997939503372207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_130
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 182
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7887e58ad818230800000000000000
+      internalID: 3639345728171050958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_131
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 184
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad05fe34b3a0db290800000000000000
+      internalID: -7873125323914653478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_132
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 149
+        width: 86
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebddd71a66fd2570800000000000000
+      internalID: 8443675811916930019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_133
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 183
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3302e3515a195f4c0800000000000000
+      internalID: -4254334134769541069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_134
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 175
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c0f008a205399a0800000000000000
+      internalID: -6227545716255945668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_135
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 175
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17d011e549e169e0800000000000000
+      internalID: -1629765103793416421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_136
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 166
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ad41c7d8ac92b90800000000000000
+      internalID: -7266053814764643798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_137
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 163
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e163af11796770a0800000000000000
+      internalID: -6883917570829491741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_138
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 60
+        width: 163
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c7c22444f52d7c0800000000000000
+      internalID: -4048068368280028053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_139
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 0
+        width: 135
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9e10c88295fe270800000000000000
+      internalID: 8281936270440131035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_140
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 147
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e389981d9cfc2c5f0800000000000000
+      internalID: -737798923224508354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_141
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 159
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710eb0c09af30bd20800000000000000
+      internalID: 3292201322891960343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_142
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 147
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18866a3497a347930800000000000000
+      internalID: 4139998249960761473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_143
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 153
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e5a1c799148cb30800000000000000
+      internalID: 4307765171047784000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_144
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 169
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a68fb692b691030800000000000000
+      internalID: 3465919213887580672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_145
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 108
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a417b69221c65bd10800000000000000
+      internalID: 2140736023144657226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_146
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 112
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ad9cdc1f91e3000800000000000000
+      internalID: 17479974886431238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_147
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 119
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390a701a5f0a949d0800000000000000
+      internalID: -2789521517350248301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_148
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 0
+        width: 222
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50554def1d11cdc0800000000000000
+      internalID: -3620580602467233701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_149
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 133
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3d0e7bf4c98b870800000000000000
+      internalID: 8698874546467427280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_150
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 56
+        width: 78
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab356730c39db82d0800000000000000
+      internalID: -3275285452202552390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_151
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 110
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224621eb2660250b0800000000000000
+      internalID: -5741519553778523102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_152
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 84
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7d7e7195ae36540800000000000000
+      internalID: 5000097679685441457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_153
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 94
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6dd95725309d910800000000000000
+      internalID: 1862523573589890733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_154
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 118
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44a7442cf20bf1e0800000000000000
+      internalID: -2163131914057702323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_155
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 29
+        width: 25
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886dc6562654e3280800000000000000
+      internalID: -9061729111312116088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_156
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 92
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a99f6bf45beb4d0800000000000000
+      internalID: -3116854538116949347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_157
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 88
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7500681da0ba02090800000000000000
+      internalID: -8061255270039945129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_158
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 102
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f1a80d431c9c700800000000000000
+      internalID: 561192061165510448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_159
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 98
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fd500687f38fac0800000000000000
+      internalID: -3821234497584242806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_160
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 83
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f7bd08ff6012010800000000000000
+      internalID: 1162217873286594331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_161
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 80
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530d0fa82ee015720800000000000000
+      internalID: 2833062006749188149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_162
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 71
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d013d82ade2a5a50800000000000000
+      internalID: 6510567725840142553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_163
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 66
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 039be49ac026bb470800000000000000
+      internalID: 8411424535564171568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_164
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 38
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1601478c1e6dd0ae0800000000000000
+      internalID: -1581371628918140831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_165
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 54
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849a860b9cfdd6e80800000000000000
+      internalID: -8183638890521253560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_166
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 47
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9be23856b986370800000000000000
+      internalID: 8316067572234500527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_167
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 50
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1be02b9b76aa100800000000000000
+      internalID: 120022387332657613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_168
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 47
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617a18391d3e69d10800000000000000
+      internalID: 2132141962868926230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_169
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 23
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0371943374c8c10800000000000000
+      internalID: 2057097415396634812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_170
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 25
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38926b2c097d46520800000000000000
+      internalID: 2694515493816379779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_171
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832224c15675d0790800000000000000
+      internalID: -7562292107507785160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Marco_Projectiles_v1_172
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 0
+        width: 92
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144dc198f25290a60800000000000000
+      internalID: 7640679128904815681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Marco_Projectiles_v1_0: 1475738550785310660
+      Marco_Projectiles_v1_1: 4792489545069937882
+      Marco_Projectiles_v1_10: -8222325139661165903
+      Marco_Projectiles_v1_100: -3616151887437348871
+      Marco_Projectiles_v1_101: 3015046869971938909
+      Marco_Projectiles_v1_102: 3990596556859947362
+      Marco_Projectiles_v1_103: 7904886767934875321
+      Marco_Projectiles_v1_104: 2841964943623998373
+      Marco_Projectiles_v1_105: 3988967097591084241
+      Marco_Projectiles_v1_106: 1344281040182912137
+      Marco_Projectiles_v1_107: 6403654002555233033
+      Marco_Projectiles_v1_108: 7159063601124432239
+      Marco_Projectiles_v1_109: 4755168899717614236
+      Marco_Projectiles_v1_11: 7368949270572604619
+      Marco_Projectiles_v1_110: -1194029339177224861
+      Marco_Projectiles_v1_111: -534137401758728355
+      Marco_Projectiles_v1_112: 9193823145065165231
+      Marco_Projectiles_v1_113: -8225297482117898351
+      Marco_Projectiles_v1_114: -5266785931819307595
+      Marco_Projectiles_v1_115: 1032447197561215352
+      Marco_Projectiles_v1_116: -5358899355163226053
+      Marco_Projectiles_v1_117: 9214427122796430215
+      Marco_Projectiles_v1_118: 7462056333803349953
+      Marco_Projectiles_v1_119: -6092873207689025915
+      Marco_Projectiles_v1_12: 766924265307362921
+      Marco_Projectiles_v1_120: -8496332233525538241
+      Marco_Projectiles_v1_121: -7297353425631640958
+      Marco_Projectiles_v1_122: -8738985824443051223
+      Marco_Projectiles_v1_123: 5837060542122623557
+      Marco_Projectiles_v1_124: -2024223538214784232
+      Marco_Projectiles_v1_125: 902835908175520418
+      Marco_Projectiles_v1_126: 5988547240345862832
+      Marco_Projectiles_v1_127: 6672017066990793313
+      Marco_Projectiles_v1_128: 8278085886907181442
+      Marco_Projectiles_v1_129: -4269997939503372207
+      Marco_Projectiles_v1_13: -3426241757498341681
+      Marco_Projectiles_v1_130: 3639345728171050958
+      Marco_Projectiles_v1_131: -7873125323914653478
+      Marco_Projectiles_v1_132: 8443675811916930019
+      Marco_Projectiles_v1_133: -4254334134769541069
+      Marco_Projectiles_v1_134: -6227545716255945668
+      Marco_Projectiles_v1_135: -1629765103793416421
+      Marco_Projectiles_v1_136: -7266053814764643798
+      Marco_Projectiles_v1_137: -6883917570829491741
+      Marco_Projectiles_v1_138: -4048068368280028053
+      Marco_Projectiles_v1_139: 8281936270440131035
+      Marco_Projectiles_v1_14: -578947743110399695
+      Marco_Projectiles_v1_140: -737798923224508354
+      Marco_Projectiles_v1_141: 3292201322891960343
+      Marco_Projectiles_v1_142: 4139998249960761473
+      Marco_Projectiles_v1_143: 4307765171047784000
+      Marco_Projectiles_v1_144: 3465919213887580672
+      Marco_Projectiles_v1_145: 2140736023144657226
+      Marco_Projectiles_v1_146: 17479974886431238
+      Marco_Projectiles_v1_147: -2789521517350248301
+      Marco_Projectiles_v1_148: -3620580602467233701
+      Marco_Projectiles_v1_149: 8698874546467427280
+      Marco_Projectiles_v1_15: -6123180641204810349
+      Marco_Projectiles_v1_150: -3275285452202552390
+      Marco_Projectiles_v1_151: -5741519553778523102
+      Marco_Projectiles_v1_152: 5000097679685441457
+      Marco_Projectiles_v1_153: 1862523573589890733
+      Marco_Projectiles_v1_154: -2163131914057702323
+      Marco_Projectiles_v1_155: -9061729111312116088
+      Marco_Projectiles_v1_156: -3116854538116949347
+      Marco_Projectiles_v1_157: -8061255270039945129
+      Marco_Projectiles_v1_158: 561192061165510448
+      Marco_Projectiles_v1_159: -3821234497584242806
+      Marco_Projectiles_v1_16: 1088691745102584768
+      Marco_Projectiles_v1_160: 1162217873286594331
+      Marco_Projectiles_v1_161: 2833062006749188149
+      Marco_Projectiles_v1_162: 6510567725840142553
+      Marco_Projectiles_v1_163: 8411424535564171568
+      Marco_Projectiles_v1_164: -1581371628918140831
+      Marco_Projectiles_v1_165: -8183638890521253560
+      Marco_Projectiles_v1_166: 8316067572234500527
+      Marco_Projectiles_v1_167: 120022387332657613
+      Marco_Projectiles_v1_168: 2132141962868926230
+      Marco_Projectiles_v1_169: 2057097415396634812
+      Marco_Projectiles_v1_17: -8083265623801385369
+      Marco_Projectiles_v1_170: 2694515493816379779
+      Marco_Projectiles_v1_171: -7562292107507785160
+      Marco_Projectiles_v1_172: 7640679128904815681
+      Marco_Projectiles_v1_18: 2187145245788784545
+      Marco_Projectiles_v1_19: 5758848917497730030
+      Marco_Projectiles_v1_2: -44495304685529596
+      Marco_Projectiles_v1_20: -1910784700465829887
+      Marco_Projectiles_v1_21: 2387427231584921418
+      Marco_Projectiles_v1_22: 6147164625924231614
+      Marco_Projectiles_v1_23: 2901647352045760565
+      Marco_Projectiles_v1_24: -6916913879304840683
+      Marco_Projectiles_v1_25: 4617279869017837659
+      Marco_Projectiles_v1_26: -3053444477268873386
+      Marco_Projectiles_v1_27: 6731278827231493678
+      Marco_Projectiles_v1_28: 3418731140432867819
+      Marco_Projectiles_v1_29: 4369248789701780446
+      Marco_Projectiles_v1_3: -809440283110495035
+      Marco_Projectiles_v1_30: -2103467667593087337
+      Marco_Projectiles_v1_31: -1824702363824516432
+      Marco_Projectiles_v1_32: -7822571899878357689
+      Marco_Projectiles_v1_33: 471886790244010206
+      Marco_Projectiles_v1_34: 978034219152011923
+      Marco_Projectiles_v1_35: -5265524883601079594
+      Marco_Projectiles_v1_36: 89447849541771647
+      Marco_Projectiles_v1_37: -376541838222344039
+      Marco_Projectiles_v1_38: 699640619206257226
+      Marco_Projectiles_v1_39: -1304971579634741552
+      Marco_Projectiles_v1_4: -4501256413128672780
+      Marco_Projectiles_v1_40: -1215703445901605748
+      Marco_Projectiles_v1_41: 2940890602780089858
+      Marco_Projectiles_v1_42: 7617796182069895812
+      Marco_Projectiles_v1_43: 8802197854248558134
+      Marco_Projectiles_v1_44: 8910488106413020892
+      Marco_Projectiles_v1_45: -588289725378267411
+      Marco_Projectiles_v1_46: 6390089242330941105
+      Marco_Projectiles_v1_47: 2905633551659972132
+      Marco_Projectiles_v1_48: -7113557806568773970
+      Marco_Projectiles_v1_49: 3106129643761181344
+      Marco_Projectiles_v1_5: -5651637074066830285
+      Marco_Projectiles_v1_50: -700057881233273343
+      Marco_Projectiles_v1_51: 1257022661597464798
+      Marco_Projectiles_v1_52: -1832614359084414431
+      Marco_Projectiles_v1_53: -8470262095099991881
+      Marco_Projectiles_v1_54: -1637680005791600369
+      Marco_Projectiles_v1_55: -1832149567947456032
+      Marco_Projectiles_v1_56: -965780374717831605
+      Marco_Projectiles_v1_57: 7260575556612281037
+      Marco_Projectiles_v1_58: -3787727593140509119
+      Marco_Projectiles_v1_59: -7932872721571260179
+      Marco_Projectiles_v1_6: 9163652675008940024
+      Marco_Projectiles_v1_60: -6336456969512549757
+      Marco_Projectiles_v1_61: 4313773598350237418
+      Marco_Projectiles_v1_62: 9116962875032379955
+      Marco_Projectiles_v1_63: -2130917264810755420
+      Marco_Projectiles_v1_64: -7858776879740962776
+      Marco_Projectiles_v1_65: -4058538014953641294
+      Marco_Projectiles_v1_66: 7383314380327555716
+      Marco_Projectiles_v1_67: 6004405139461798848
+      Marco_Projectiles_v1_68: -4997304611864103198
+      Marco_Projectiles_v1_69: -8239445094740248355
+      Marco_Projectiles_v1_7: -3178056285365981999
+      Marco_Projectiles_v1_70: 1145467193755449288
+      Marco_Projectiles_v1_71: -932164280128517269
+      Marco_Projectiles_v1_72: -6838979128533795653
+      Marco_Projectiles_v1_73: -3167884604005362072
+      Marco_Projectiles_v1_74: 2458465201324777606
+      Marco_Projectiles_v1_75: -3409576357145850247
+      Marco_Projectiles_v1_76: 5445707563794524289
+      Marco_Projectiles_v1_77: -1699615797097092407
+      Marco_Projectiles_v1_78: 1846602122939486305
+      Marco_Projectiles_v1_79: -3974908889533161068
+      Marco_Projectiles_v1_8: 4849658457575287988
+      Marco_Projectiles_v1_80: 7769842245903930695
+      Marco_Projectiles_v1_81: 2785788091393113544
+      Marco_Projectiles_v1_82: -8977444917725156632
+      Marco_Projectiles_v1_83: 3236576831312863588
+      Marco_Projectiles_v1_84: -6432151813842856509
+      Marco_Projectiles_v1_85: 6435951980910533306
+      Marco_Projectiles_v1_86: -498168052601352940
+      Marco_Projectiles_v1_87: 695203939737227577
+      Marco_Projectiles_v1_88: 7605871462027253053
+      Marco_Projectiles_v1_89: -5890711097305503236
+      Marco_Projectiles_v1_9: -4075497048601475359
+      Marco_Projectiles_v1_90: -2171045677356941922
+      Marco_Projectiles_v1_91: -2257217854075207159
+      Marco_Projectiles_v1_92: 2823693001403113171
+      Marco_Projectiles_v1_93: -6519579200984637775
+      Marco_Projectiles_v1_94: -386603206335897710
+      Marco_Projectiles_v1_95: -8615698838526004893
+      Marco_Projectiles_v1_96: 1607210203840471102
+      Marco_Projectiles_v1_97: -415782076837242035
+      Marco_Projectiles_v1_98: 2432383330903015613
+      Marco_Projectiles_v1_99: -8647146128118464832
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
