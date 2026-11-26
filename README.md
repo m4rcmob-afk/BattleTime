@@ -2,6 +2,14 @@
 
 Videojuego 2D de combate por turnos y evasión desarrollado con Unity por Los brawhallas.
 
+## Jugar en el navegador
+
+[Abrir BattleTime](https://m4rcmob-afk.github.io/BattleTime/). Pulsa **Cargar BattleTime** y después haz clic dentro del juego para activar el audio. Puedes usar pantalla completa o abrir el reproductor aparte.
+
+La carpeta `Web` contiene la portada y la compilación WebGL. GitHub Actions publica esta carpeta en Pages al subir cambios a `main`. La primera descarga del juego es mayor que las siguientes; se recomienda jugar con teclado en un navegador con WebGL 2.
+
+Para actualizar la versión web, exportar desde Unity 6000.6.0f1 con el método de editor `WebReleaseBuilder.Build` (destino `Web/game`) y ejecutar `python Tools/prepare_web_release.py` antes de guardar los nuevos archivos en Git. El cargador utiliza descompresión de Unity para funcionar en alojamiento estático.
+
 ## Abrir el proyecto
 
 1. Instalar Git LFS y ejecutar `git lfs install` antes de clonar.
