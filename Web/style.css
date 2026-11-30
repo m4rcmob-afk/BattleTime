@@ -14,3 +14,15 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 .exit-fullscreen{display:none;position:absolute;top:12px;left:12px;z-index:5;background:#08070de6;border:1px solid #6c5730;color:#ffcf4a;font:13px system-ui;padding:10px 14px}.player:fullscreen .exit-fullscreen{display:block}
 .trailer-section{border-bottom:1px solid var(--line)}.trailer-frame video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;border:1px solid #6c5730;box-shadow:0 0 0 7px #14101e;accent-color:var(--gold)}.trailer-frame figcaption{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:22px}.trailer-frame figcaption>span{color:var(--gold);font:10px/1.8 var(--pixel)}.trailer-frame .text-link{font-size:14px}
+
+/* ===== Hero: título a la izquierda, imagen de guardianes + historia a la derecha ===== */
+.hero-content{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero .hero-content .hero-main h1{font-size:clamp(28px,4.2vw,60px);letter-spacing:-2px}
+.hero-story img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid #6c5730;box-shadow:0 0 0 6px #14101e,0 20px 60px #000a}
+.story-text{margin-top:22px;padding-left:16px;border-left:2px solid var(--gold)}
+.story-label{display:block;font:9px/1.8 var(--pixel);color:var(--gold);margin-bottom:10px}
+.story-text p{font-size:14px;line-height:1.7;color:#c2bbd2}
+.story-text p+p{margin-top:10px}
+.story-text strong{color:#fff;font-weight:600}
+@media(max-width:1000px){.hero-content{grid-template-columns:1fr;gap:36px}.hero .hero-content .hero-main h1{font-size:7vw}}
+@media(max-width:720px){.hero .hero-content .hero-main h1{font-size:8vw;letter-spacing:-1px}.story-text p{font-size:13px}}
