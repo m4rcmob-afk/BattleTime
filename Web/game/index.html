@@ -16,13 +16,33 @@ progress{width:min(300px,80vw);height:8px;accent-color:#ffcf4a}p{margin:0;color:
 'use strict';
 const canvas=document.getElementById('unity-canvas');
 const overlay=document.getElementById('loading');
+let dataBlobUrl=null;
+function releaseData(){if(dataBlobUrl){URL.revokeObjectURL(dataBlobUrl);dataBlobUrl=null;}}
 function report(state,extra={}){if(window.parent!==window)window.parent.postMessage({type:'battletime-loader',state,...extra},location.origin);}
-function fail(message){console.error('BattleTime:',message);document.getElementById('label').textContent='La carga se ha interrumpido';document.getElementById('progress').hidden=true;document.getElementById('error').style.display='block';overlay.style.display='flex';report('error');}
+function fail(message){releaseData();console.error('BattleTime:',message);document.getElementById('label').textContent='La carga se ha interrumpido';document.getElementById('progress').hidden=true;document.getElementById('error').style.display='block';overlay.style.display='flex';report('error');}
 canvas.addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();});
-const config={"dataUrl": "Build/game.data.unityweb", "frameworkUrl": "Build/game.framework.js.unityweb", "codeUrl": "Build/game.wasm.unityweb", "streamingAssetsUrl": "StreamingAssets", "companyName": "Los brawhallas", "productName": "BattleTime", "productVersion": "1.0", "devicePixelRatio": 1};
+const config={"dataUrl": "Build/game.data.unityweb", "frameworkUrl": "Build/game.framework.js.unityweb?v=d4e389f152b3fc41", "codeUrl": "Build/game.wasm.unityweb?v=d036a7e42faaaaaf", "streamingAssetsUrl": "StreamingAssets", "companyName": "Los brawhallas", "productName": "BattleTime", "productVersion": "1.0-9b37ca2cc2606c89", "devicePixelRatio": 1, "dataParts": [{"url": "Build/game.data.unityweb.part01?v=4c923a004f1bd391", "sha256": "4c923a004f1bd3910756ceb699c5cbebacd8eaa963e048f6c5073983d439452c", "bytes": 50331648}, {"url": "Build/game.data.unityweb.part02?v=d2e167b6db1d4252", "sha256": "d2e167b6db1d42524eb6502746f40031aa20d11375b6046a742fe2790fb5004e", "bytes": 50331648}, {"url": "Build/game.data.unityweb.part03?v=53e7aa43e49bd65d", "sha256": "53e7aa43e49bd65d305e142eea137060eb879c44fcc09dcefa100eb6e9e7f1d9", "bytes": 5494379}], "dataBytes": 106157675};
+const splitData=!!config.dataParts?.length;
+function progress(value){document.getElementById('progress').value=value;document.getElementById('label').textContent='Cargando '+Math.round(value*100)+' %';report('progress',{progress:value});}
+async function prepareData(){
+  if(!splitData)return;
+  const buffers=[];let loaded=0;
+  for(const part of config.dataParts){
+    const response=await fetch(part.url,{cache:'force-cache'});
+    if(!response.ok)throw new Error('No se pudo descargar una parte del juego.');
+    const buffer=await response.arrayBuffer();
+    if(buffer.byteLength!==part.bytes)throw new Error('Descarga incompleta. Vuelve a intentarlo.');
+    const checksum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',buffer))).map(value=>value.toString(16).padStart(2,'0')).join('');
+    if(checksum!==part.sha256)throw new Error('No se pudo verificar la descarga. Vuelve a intentarlo.');
+    buffers.push(buffer);loaded+=buffer.byteLength;progress(.65*loaded/config.dataBytes);
+  }
+  dataBlobUrl=URL.createObjectURL(new Blob(buffers,{type:'application/octet-stream'}));
+  config.dataUrl=dataBlobUrl;config.cacheControl=url=>url===dataBlobUrl?'no-store':'must-revalidate';
+  delete config.dataParts;delete config.dataBytes;
+}
 config.showBanner=(message,type)=>{if(type==='error')fail(message);else console.warn(message);};
-const script=document.createElement('script');script.src="Build/game.loader.js";
+const script=document.createElement('script');script.src="Build/game.loader.js?v=03ab6b98f0b62933";
 script.onerror=()=>fail('No se pudo descargar el cargador.');
-script.onload=()=>createUnityInstance(canvas,config,value=>{document.getElementById('progress').value=value;document.getElementById('label').textContent='Cargando '+Math.round(value*100)+' %';report('progress',{progress:value});}).then(instance=>{window.unityInstance=instance;overlay.style.display='none';canvas.focus();report('ready');}).catch(fail);
+script.onload=()=>prepareData().then(()=>createUnityInstance(canvas,config,value=>progress(splitData ? .65+.35*value : value))).then(instance=>{releaseData();window.unityInstance=instance;overlay.style.display='none';canvas.focus();report('ready');}).catch(fail);
 document.body.appendChild(script);
 </script></body></html>

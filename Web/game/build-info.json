@@ -1,0 +1,42 @@
+{
+  "buildId": "9b37ca2cc2606c89",
+  "sourceCommit": "2ccaca59f50814d75a6447a5fd98775514e8e074",
+  "builtAtUtc": "2026-12-01T08:46:57.815033+00:00",
+  "unityVersion": "6000.6.0f1",
+  "assets": {
+    "game.data.unityweb.part01": {
+      "sha256": "4c923a004f1bd3910756ceb699c5cbebacd8eaa963e048f6c5073983d439452c",
+      "bytes": 50331648
+    },
+    "game.data.unityweb.part02": {
+      "sha256": "d2e167b6db1d42524eb6502746f40031aa20d11375b6046a742fe2790fb5004e",
+      "bytes": 50331648
+    },
+    "game.data.unityweb.part03": {
+      "sha256": "53e7aa43e49bd65d305e142eea137060eb879c44fcc09dcefa100eb6e9e7f1d9",
+      "bytes": 5494379
+    },
+    "game.framework.js.unityweb": {
+      "sha256": "d4e389f152b3fc4183a7bae8d3d26dedb8c2e6fd0a7e29dedff825118136c595",
+      "bytes": 83884
+    },
+    "game.wasm.unityweb": {
+      "sha256": "d036a7e42faaaaafae43570bb8eab4c57b360f837e99f189d49b664334dadf80",
+      "bytes": 10199292
+    },
+    "game.loader.js": {
+      "sha256": "03ab6b98f0b6293332654e317e3559cd1d8eb8180ad22a9e4db29f6e20e26e68",
+      "bytes": 48540
+    }
+  },
+  "data": {
+    "name": "game.data.unityweb",
+    "sha256": "4546e3a6e92ec4ddc4bcf63f0ee7c614d1688fd179a5959f4fa904e1359822ef",
+    "bytes": 106157675,
+    "parts": [
+      "game.data.unityweb.part01",
+      "game.data.unityweb.part02",
+      "game.data.unityweb.part03"
+    ]
+  }
+}

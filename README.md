@@ -10,6 +10,10 @@ La carpeta `Web` contiene la portada y la compilación WebGL. GitHub Actions pub
 
 Para actualizar la versión web, exportar desde Unity 6000.6.0f1 con el método de editor `WebReleaseBuilder.Build` (destino `Web/game`) y ejecutar `python Tools/prepare_web_release.py` antes de guardar los nuevos archivos en Git. El cargador utiliza descompresión de Unity para funcionar en alojamiento estático.
 
+`Web/game/build-info.json` identifica la compilación publicada con su commit de origen, fecha UTC y hashes de los archivos. El portal utiliza esa identificación para cargar la nueva versión sin reutilizar archivos antiguos de la caché.
+
+Si los datos del juego superan el límite de GitHub, el preparador los divide en partes de 48 MiB. El cargador comprueba su integridad y las reúne automáticamente antes de iniciar Unity.
+
 ## Abrir el proyecto
 
 1. Instalar Git LFS y ejecutar `git lfs install` antes de clonar.

@@ -8,15 +8,22 @@
   const percent=document.getElementById('load-percent');
   const full=document.getElementById('fullscreen');
   const error=document.getElementById('load-error');
-  let frame=null,watchdog=null;
+  let frame=null,watchdog=null,loadAttempt=0;
   function fail(message){
     clearTimeout(watchdog);loading.hidden=true;error.hidden=false;
     status.textContent=message||'No se pudo cargar BattleTime.';
   }
-  function load(){
+  async function load(){
+    const attempt=++loadAttempt;
     if(frame)frame.remove();error.hidden=true;cover.hidden=true;loading.hidden=false;
     progress.value=0;percent.textContent='0 %';
-    frame=document.createElement('iframe');frame.title='BattleTime — juego completo';frame.src='game/';
+    let playerUrl='game/';
+    try{
+      const response=await fetch('game/build-info.json',{cache:'no-store'});
+      if(response.ok){const release=await response.json();if(/^[a-f0-9]{16}$/.test(release.buildId))playerUrl+='?v='+release.buildId;}
+    }catch{}
+    if(attempt!==loadAttempt)return;
+    frame=document.createElement('iframe');frame.title='BattleTime — juego completo';frame.src=playerUrl;
     frame.allow='autoplay; fullscreen; gamepad';frame.allowFullscreen=true;
     frame.addEventListener('error',()=>fail('No se pudo abrir el juego.'));
     player.append(frame);full.disabled=false;status.textContent='Cargando el juego. La primera vez puede tardar más.';
