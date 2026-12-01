@@ -9,6 +9,7 @@ namespace BattleTime.UI
     {
         public RawImage[] Bosses { get; private set; }
         public bool HasAllAtlases { get; private set; }
+        public float FuryIntensity {get;set;}
         private CanvasGroup group;
         private RawImage background;
         private double started;
@@ -67,6 +68,7 @@ namespace BattleTime.UI
             // Very small ambient light variation, no camera shake behind the UI.
             float light = 0.68f + 0.012f * Mathf.Sin((float)time * 0.7f);
             background.color = new Color(light * 0.94f, light * 0.94f, light * 1.05f, 1);
+            background.color=Color.Lerp(background.color,new Color(.76f,.33f,.26f,1),Mathf.Clamp01(FuryIntensity)*.75f);
         }
 
         public static Rect Cell(int index)

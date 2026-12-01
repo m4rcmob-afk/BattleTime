@@ -5,7 +5,7 @@ namespace BattleTime.UI
 {
     public sealed partial class FirstBattleTurn
     {
-        public enum AttackPattern { Rain, Pinwheel, Scissors, ReturnDaggers, CrescentLanes, Orbit, SweepBars, ColorGates, AimedFan, Spiral, FragmentBolts, SwordTunnel }
+        public enum AttackPattern { Rain, Pinwheel, Scissors, ReturnDaggers, CrescentLanes, Orbit, SweepBars, ColorGates, AimedFan, Spiral, FragmentBolts, SwordTunnel, DaggerWeave, FallingBlades, RoyalStars, StarCorridor, ChargedVolley, Crossfire, RoyalPincer, ThroneCrush }
         private struct Cue { public float at;public int boss,serial;public AttackPattern pattern; }
         private readonly List<Cue> schedule=new List<Cue>();
         private readonly HashSet<AttackPattern> visited=new HashSet<AttackPattern>();
@@ -13,8 +13,12 @@ namespace BattleTime.UI
         public int PatternVariety => visited.Count;
         private Vector2 previousSoul;
         private bool playerMoving;
-        private static readonly string[] PatternNames={"DAGAS · LLUVIA MÓVIL","DAGAS · MOLINETE","DAGAS · PINZA CRUZADA","DAGAS · RETORNO","ONDAS · CARRILES","ONDAS · ÓRBITA ABIERTA","ENERGÍA · BARRIDO","BARRERAS · AZUL QUIETO / NARANJA MOVER","VIROTES · ABANICO","VIROTES · ESPIRAL","VIROTES · FRAGMENTACIÓN","VIROTES · TÚNEL"};
-        private float Pressure=>1+Mathf.Min(round-1,4)*.07f;
+        private static readonly string[] PatternNames={"DAGAS  |  LLUVIA MÓVIL","DAGAS  |  MOLINETE","DAGAS  |  PINZA CRUZADA","DAGAS  |  RETORNO","ONDAS  |  CARRILES","ONDAS  |  ÓRBITA ABIERTA","ENERGÍA  |  BARRIDO","BARRERAS  |  AZUL QUIETO / NARANJA MOVER","VIROTES  |  ABANICO","VIROTES  |  ESPIRAL","VIROTES  |  FRAGMENTACIÓN","VIROTES  |  TÚNEL"};
+        public int AliveBossCount {get{int n=0;foreach(int hp in BossHealth)if(hp>0)n++;return n;}}
+        public int EnrageLevel=>Mathf.Clamp(3-AliveBossCount,0,2);
+        private float Pressure=>Mathf.Min(1.5f,1.06f+Mathf.Min(round-1,5)*.045f+EnrageLevel*.11f);
+        private static AttackPattern BossPattern(int boss,int variant)
+        {int count=boss==1?8:6;variant=(variant%count+count)%count;if(boss==1&&variant>=6)return variant==6?AttackPattern.RoyalPincer:AttackPattern.ThroneCrush;return (AttackPattern)(variant<4?boss*4+variant:12+boss*2+variant-4);}
 
         private void BuildSchedule()
         {
@@ -24,25 +28,53 @@ namespace BattleTime.UI
                     for(int burst=0;burst<2;burst++)
                     {
                         int offset=boss==1?1:0;
-                        int variant=((round-1)+part*2+offset)%4;
-                        schedule.Add(new Cue{at=.7f+boss*5.4f+part*2.5f+burst*1.12f,boss=boss,serial=part*2+burst,pattern=(AttackPattern)(boss*4+variant)});
+                        int variant=((round-1)+part*3+offset)%(boss==1?8:6);
+                        schedule.Add(new Cue{at=.8f+part*6f+boss*.8f+burst*2f,boss=boss,serial=part*2+burst,pattern=BossPattern(boss,variant)});
                     }
-            schedule.Add(new Cue{at=17.1f,boss=0,serial=4,pattern=AttackPattern.Pinwheel});
-            schedule.Add(new Cue{at=18.3f,boss=1,serial=5,pattern=AttackPattern.ColorGates});
-            schedule.Add(new Cue{at=19.6f,boss=2,serial=6,pattern=AttackPattern.Spiral});
+            schedule.Add(new Cue{at=4.6f,boss=0,serial=4,pattern=round%2==0?AttackPattern.ReturnDaggers:AttackPattern.DaggerWeave});
+            schedule.Add(new Cue{at=10.6f,boss=0,serial=5,pattern=round%2==0?AttackPattern.FallingBlades:AttackPattern.Scissors});
+            if(AliveBossCount<3)
+            {
+                schedule.Clear();int slot=0;
+                for(int boss=0;boss<3;boss++)if(BossHealth[boss]>0)
+                {
+                    int beats=AliveBossCount==1?7:5;
+                    for(int beat=0;beat<beats;beat++)schedule.Add(new Cue{at=.8f+beat*(AliveBossCount==1?1.65f:2.4f)+slot*.9f,boss=boss,serial=beat,pattern=BossPattern(boss,round+beat)});
+                    slot++;
+                }
+            }
+            // A shared lane gap and staggered releases coordinate the finale.
+            // No blue/orange movement gates are layered over aimed fire.
             schedule.Sort((a,b)=>a.at.CompareTo(b.at));
         }
 
-        private void Queue(Cue cue)
+        private void QueueCore(Cue cue)
         {
             int boss=cue.boss;
             if(BossHealth[boss]<=0)
             {
-                boss=FirstAlive();cue.pattern=(AttackPattern)(boss*4+(cue.serial+round)%4);
+                return; // Defeated bosses never lend their attacks to a survivor.
             }
             CurrentPattern=cue.pattern;visited.Add(cue.pattern);attackTime[boss]=clock;
             float lead=cue.pattern==AttackPattern.SweepBars || cue.pattern==AttackPattern.ColorGates?.7f:boss==0?.48f:.58f;
             Vector2 aim=soul.rectTransform.anchoredPosition-arena.anchoredPosition;
+            if((int)cue.pattern>=12)
+            {
+                lead=.7f;
+                Color advancedTint=new Color(1,.7f,.25f,.35f);
+                if(cue.pattern==AttackPattern.DaggerWeave||cue.pattern==AttackPattern.StarCorridor||cue.pattern==AttackPattern.Crossfire||cue.pattern==AttackPattern.RoyalPincer)
+                {Warn(new Vector2(-374,0),new Vector2(8,330),0,lead,advancedTint);Warn(new Vector2(374,0),new Vector2(8,330),0,lead,advancedTint);}
+                else if(cue.pattern==AttackPattern.ChargedVolley)
+                {Vector2 source=Origin(cue.serial+round),d=aim-source;Warn((source+aim)*.5f,new Vector2(d.magnitude,4),Mathf.Atan2(d.y,d.x)*Mathf.Rad2Deg,lead,advancedTint);}
+                else if(cue.pattern!=AttackPattern.ThroneCrush)Warn(new Vector2(0,158),new Vector2(740,5),0,lead,advancedTint);
+            }
+            if(cue.pattern==AttackPattern.ThroneCrush)
+            {
+                lead=.9f;
+                Warn(new Vector2(-365,0),new Vector2(16,330),0,lead,new Color(1,.55f,.2f,.5f));
+                Warn(new Vector2(365,0),new Vector2(16,330),0,lead,new Color(1,.55f,.2f,.5f));
+                intro.SetCombatHud(Health,false,"CERCO REAL: las paredes avanzan. Busca el corredor central.");
+            }
             jobs.Add(new Job{boss=boss,index=cue.serial,at=clock+lead,aim=aim,pattern=cue.pattern});
             Color tint=new Color(1,.65f,.15f,.35f);
             if(cue.pattern==AttackPattern.SweepBars)
@@ -72,7 +104,7 @@ namespace BattleTime.UI
                 Vector2 origin=Origin(cue.serial);Vector2 d=(aim-origin).normalized;
                 Warn((origin+aim)*.5f,new Vector2(Vector2.Distance(origin,aim),4),Mathf.Atan2(d.y,d.x)*Mathf.Rad2Deg,lead,tint);
             }
-            else
+            else if((int)cue.pattern<12)
             {
                 bool horizontal=cue.pattern==AttackPattern.Scissors || cue.pattern==AttackPattern.SwordTunnel || cue.pattern==AttackPattern.CrescentLanes || cue.pattern==AttackPattern.ReturnDaggers;
                 if(horizontal){Warn(new Vector2(-374,0),new Vector2(9,300),0,lead,tint);Warn(new Vector2(374,0),new Vector2(9,300),0,lead,tint);}
@@ -81,9 +113,11 @@ namespace BattleTime.UI
             Debug.Log("BATTLETIME_PATTERN "+cue.pattern+" round="+round);
         }
 
-        private void Release(Job job)
+        private void ReleaseCore(Job job)
         {
+            if(BossHealth[job.boss]<=0)return;
             effects.PlayOneShot(shotSound);int n=job.index;float speed=Pressure;
+            if((int)job.pattern>=12){ReleaseAdvanced(job);return;}
             switch(job.pattern)
             {
                 case AttackPattern.Rain:
@@ -171,17 +205,25 @@ namespace BattleTime.UI
         }
         private void Beam(Vector2 p,Vector2 size,float life,int rule,Vector2 velocity)
         {
+            if(rotatePattern)size=TurnAttackSize(size);
             var b=Launch(1,0,p,velocity);b.motion=rule==0?3:4;b.rule=rule;b.life=life;
             b.image.texture=Texture2D.whiteTexture;b.image.rectTransform.sizeDelta=size;b.image.rectTransform.localRotation=Quaternion.identity;
             b.image.color=rule==1?new Color(.1f,.75f,1):rule==2?new Color(1,.53f,.06f):new Color(.85f,.95f,1);
         }
         private void MovePatternBullet(Bullet b,float dt)
         {
+            if(b.motion==15){MoveFuryGuardProjectile(b);return;}
+            if(b.motion==13){MoveFuryMine(b,dt);return;}
+            if(b.motion==14){if(b.age>.65f)b.velocity=Vector2.ClampMagnitude(b.velocity*Mathf.Exp(dt*.8f),480);b.position+=b.velocity*dt;return;}
+            if(b.motion==12){MoveImpactMeteor(b,dt);return;}
+            if(b.motion==10){MoveUltimateBullet(b,dt);return;}
+            if(b.motion==9){MoveGuardSpear(b);return;}
             Vector2 old=b.position;
             if(b.motion==1)
             {
                 float t=b.age;
-                b.position=b.origin+b.velocity*(t-t*t/3.2f)+new Vector2(0,Mathf.Sin(t*Mathf.PI/3.2f)*55);
+                Vector2 normal=new Vector2(-b.velocity.normalized.y,Mathf.Abs(b.velocity.normalized.x));
+                b.position=b.origin+b.velocity*(t-t*t/3.2f)+normal*(Mathf.Sin(t*Mathf.PI/3.2f)*55);
                 // Keep launch speed immutable for the return trajectory.
             }
             else if(b.motion==2)
@@ -191,7 +233,9 @@ namespace BattleTime.UI
                 b.velocity=(b.position-old)/Mathf.Max(.001f,dt);
             }
             else if(b.motion==5)
-            {b.position+=b.velocity*dt;b.position.y=b.origin.y+Mathf.Sin(b.age*3+b.spin)*16;}
+            {Vector2 normal=new Vector2(-b.velocity.normalized.y,Mathf.Abs(b.velocity.normalized.x));b.position=b.origin+b.velocity*b.age+normal*Mathf.Sin(b.age*3+b.spin)*16;}
+            else if(b.motion==7)
+            {Vector2 normal=new Vector2(-b.velocity.normalized.y,Mathf.Abs(b.velocity.normalized.x));b.position=b.origin+b.velocity*b.age+normal*Mathf.Sin(b.age*5+b.spin)*18;}
             else b.position+=b.velocity*dt;
             if(b.motion==6)
             {
@@ -212,6 +256,10 @@ namespace BattleTime.UI
         }
         private bool BulletHit(Bullet b,Vector2 offset)
         {
+            if(b.motion==11)return b.radius>0?Mathf.Abs(offset.x)<145/(350f/780f)&&Mathf.Abs(offset.y)<14*(350f/780f):Mathf.Abs(offset.x)<14&&Mathf.Abs(offset.y)<145;
+            if(b.visualFamily==3&&b.variant==1)return CoreHit(1,offset*1.5f,b.velocity);
+            if(b.visualFamily==3&&b.variant==0)return CoreHit(2,offset,b.velocity);
+            if(b.visualFamily>0)return offset.sqrMagnitude<81;
             if(b.motion>=3 && b.motion<=4)
             {
                 Vector2 half=b.image.rectTransform.sizeDelta*.5f;
@@ -221,9 +269,11 @@ namespace BattleTime.UI
         }
         public static bool RuleHurts(int rule,bool moving)=>rule==0 || (rule==1?moving:!moving);
         private static bool OrbitGap(int k,int serial)=>((k-serial*2+24)%12)<3;
-        private static Vector2 Origin(int serial)=>new Vector2(serial%2==0?-420:420,Mathf.Sin(serial*1.7f)*120);
+        private Vector2 Origin(int serial)
+        {Vector2 p=new Vector2(serial%2==0?-420:420,Mathf.Sin(serial*1.7f)*120);return (round+serial)%2==0?TurnAttackAxis(p):p;}
         public static string PatternTitle(AttackPattern p)
         {
+            if((int)p>=12)return new[]{"DAGAS ENTRELAZADAS","LLUVIA DE FILOS","ESTRELLAS REALES","CORREDOR ESTELAR","SALVA CARGADA","FUEGO CRUZADO","TENAZA REAL","CERCO DEL TRONO"}[(int)p-12];
             return PatternNames[(int)p];
         }
     }

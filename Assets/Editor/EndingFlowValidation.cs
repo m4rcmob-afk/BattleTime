@@ -37,6 +37,7 @@ public static class EndingFlowValidation
             else if(step==3 && view!=null && view.ChoicesReady)
             {
                 Check(turn.Phase==FirstBattleTurn.TurnPhase.Defeat,"Defeat was not entered.");
+                Check(menu.MusicSource.clip==Resources.Load<AudioClip>("Audio/GameOver")&&menu.MusicSource.isPlaying&&menu.MusicSource.loop,"Game Over music did not continue through defeat choices.");
                 var heading=(PixelWordGraphic)typeof(BattlePresentation).GetField("headline",Private).GetValue(view);
                 Check(heading.GetComponent<CanvasRenderer>()!=null,"Pixel title renderer is missing.");
                 var mesh=heading.canvasRenderer.GetMesh();Check(mesh!=null && mesh.vertexCount>0,"Pixel title mesh is empty.");

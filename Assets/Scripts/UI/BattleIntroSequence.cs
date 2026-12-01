@@ -103,7 +103,7 @@ namespace BattleTime.UI
             CompletionOvershoot = AudioSettings.dspTime - CompletedAt;
             IsBattleReady = true;
             hudGroup.interactable = true;
-            hint.text = "Flechas / WASD para mover el alma · Arrastra en pantalla táctil";
+            hint.text = "Flechas / WASD para mover el alma  |  Arrastra en pantalla táctil";
             EventSystem.current?.SetSelectedGameObject(null);
             turn.Begin();
             Debug.Log($"BATTLETIME_CINEMATIC_COMPLETE timeline={Duration:F3}s renderOvershoot={CompletionOvershoot:F4}s order=Jheremy,Marco,Steven");
@@ -164,7 +164,7 @@ namespace BattleTime.UI
 
         private void Update()
         {
-            if (!IsBattleReady || turn==null || !turn.CanMove) return;
+            if (!IsBattleReady || turn==null || !turn.CanMove){dragging=false;return;}
             Vector2 move = Vector2.zero;
             var keys = Keyboard.current;
             if (keys != null)
@@ -175,7 +175,8 @@ namespace BattleTime.UI
                 if (keys.downArrowKey.isPressed || keys.sKey.isPressed) move.y--;
             }
             float speed=keys!=null && (keys.leftShiftKey.isPressed || keys.rightShiftKey.isPressed)?150:300;
-            Vector2 position = soul.rectTransform.anchoredPosition + Vector2.ClampMagnitude(move, 1) * (speed * Time.unscaledDeltaTime);
+            MoveSoul(move,Time.unscaledDeltaTime,speed<300);
+            Vector2 position = soul.rectTransform.anchoredPosition;
             bool touch=Touchscreen.current != null && Touchscreen.current.primaryTouch.press.isPressed;
             if (touch || (Mouse.current!=null && Mouse.current.leftButton.isPressed))
             {
@@ -185,9 +186,22 @@ namespace BattleTime.UI
                 if (dragging) position = Vector2.MoveTowards(position,point + arena.anchoredPosition,speed*Time.unscaledDeltaTime);
             }
             else dragging = false;
-            position.x = Mathf.Clamp(position.x, -365, 365);
-            position.y = Mathf.Clamp(position.y, -305, -15);
-            soul.rectTransform.anchoredPosition = position;
+            SetSoulPosition(position);
+        }
+        public void ResetMovementInput(){dragging=false;}
+        public bool MoveSoul(Vector2 direction,float dt,bool precise=false)
+        {
+            if(!IsBattleReady||turn==null||!turn.CanMove)return false;
+            Vector2 before=soul.rectTransform.anchoredPosition;
+            SetSoulPosition(before+Vector2.ClampMagnitude(direction,1)*(Mathf.Max(0,dt)*(precise?150:300)));
+            return Vector2.Distance(before,soul.rectTransform.anchoredPosition)>.001f;
+        }
+        private void SetSoulPosition(Vector2 position)
+        {
+            Vector2 local=position-arena.anchoredPosition;
+            local.x=Mathf.Clamp(local.x,arena.rect.xMin+25,arena.rect.xMax-25);
+            local.y=Mathf.Clamp(local.y,arena.rect.yMin+30,arena.rect.yMax-30);
+            soul.rectTransform.anchoredPosition=arena.anchoredPosition+local;
         }
 
         private void Build()

@@ -13,7 +13,7 @@ public sealed class BattleVisualAssetImport : AssetPostprocessor
         importer.npotScale = TextureImporterNPOTScale.None;
         importer.maxTextureSize = 2048;
         importer.textureCompression = TextureImporterCompression.Uncompressed;
-        importer.filterMode = FilterMode.Bilinear;
+        importer.filterMode = assetPath.EndsWith("SpecialMechanics_v1.png") || assetPath.EndsWith("_Ultimate_v1.png") || assetPath.Contains("Marco_Fury") || assetPath.Contains("RoyalBlaster") ? FilterMode.Point : FilterMode.Bilinear;
         importer.wrapMode = TextureWrapMode.Clamp;
     }
 }

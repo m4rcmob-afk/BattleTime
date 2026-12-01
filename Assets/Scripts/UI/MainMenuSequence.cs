@@ -27,6 +27,8 @@ namespace BattleTime.UI
         public UnityEvent onFight = new UnityEvent();
         public string Phase { get; private set; } = "Black";
         public AudioSource MusicSource { get; private set; }
+        public double DefeatMusicStartDsp {get;private set;}
+        private AudioClip defeatMusic;
         private RectTransform titleRect;
         private RawImage titleImage;
         private Image black;
@@ -57,6 +59,8 @@ namespace BattleTime.UI
             MusicSource.loop = true;
             MusicSource.clip = menuMusic;
             MusicSource.volume = 0;
+            defeatMusic=Resources.Load<AudioClip>("Audio/GameOver");
+            if(defeatMusic!=null&&defeatMusic.loadState==AudioDataLoadState.Unloaded)defeatMusic.LoadAudioData();
         }
 
         private IEnumerator Start() { yield return OpeningRoutine(true); }
@@ -161,7 +165,7 @@ namespace BattleTime.UI
             scaler.referenceResolution = new Vector2(1920, 1080);
             scaler.matchWidthOrHeight = 0.5f;
             ui = canvas.transform;
-            menuFooter=BattleUI.Label("Menu Footer","LOS BRAWHALLAS   /   FLECHAS PARA ELEGIR · ENTER PARA CONFIRMAR",ui,new Vector2(0,-510),new Vector2(1550,30),20,BattleUI.Muted);
+            menuFooter=BattleUI.Label("Menu Footer","LOS BRAWHALLAS   /   FLECHAS PARA ELEGIR  |  ENTER PARA CONFIRMAR",ui,new Vector2(0,-510),new Vector2(1550,30),20,BattleUI.Muted);
             menuFooter.gameObject.SetActive(false);
             black = FullImage("Black Screen", Color.black);
             flash = FullImage("Soft White Flash", new Color(1, 1, 1, 0));
@@ -289,14 +293,42 @@ namespace BattleTime.UI
         public void ShowBattleOutcome(bool won)
         {
             if(Phase!="Battle")return;
+            if(won){Phase="VictoryTransition";SetMenuInput(false);StartCoroutine(VictoryOutcomeRoutine());return;}
             Phase="Outcome";SetMenuInput(false);EnsurePresentation().ShowOutcome(won);
-            StartCoroutine(FadeOutcomeMusic());
+            DefeatMusicStartDsp=AudioSettings.dspTime+BattlePresentation.SoulFractureDelay;
+            StartCoroutine(PlayDefeatMusic());
         }
-        private IEnumerator FadeOutcomeMusic()
+        private AudioSource victoryTransitionAudio;
+        private IEnumerator VictoryOutcomeRoutine()
+        {
+            var clip=Resources.Load<AudioClip>("Audio/VictoryRiser");
+            if(clip!=null)
+            {
+                if(clip.loadState==AudioDataLoadState.Unloaded)clip.LoadAudioData();
+                while(clip.loadState==AudioDataLoadState.Loading)yield return null;
+            }
+            float duration=clip!=null?clip.length:1.2f;
+            if(victoryTransitionAudio==null)
+            {victoryTransitionAudio=gameObject.AddComponent<AudioSource>();victoryTransitionAudio.playOnAwake=false;victoryTransitionAudio.loop=false;victoryTransitionAudio.spatialBlend=0;victoryTransitionAudio.volume=.9f;}
+            victoryTransitionAudio.clip=clip;if(clip!=null)victoryTransitionAudio.Play();
+            EnsurePresentation().ShowVictoryTransition(duration);
+            float initial=MusicSource.volume;
+            yield return Tween(duration,t=>MusicSource.volume=initial*(1-Mathf.Clamp01(t*duration/.4f)));
+            MusicSource.Stop();effectSource.Stop();
+            Phase="Outcome";EnsurePresentation().ShowOutcome(true);
+        }
+        private IEnumerator PlayDefeatMusic()
         {
             float initial=MusicSource.volume;
             yield return Tween(.22f,t=>MusicSource.volume=initial*(1-t));
             MusicSource.Stop();effectSource.Stop();
+            if(defeatMusic==null)yield break;
+            if(defeatMusic.loadState==AudioDataLoadState.Unloaded)defeatMusic.LoadAudioData();
+            while(defeatMusic.loadState==AudioDataLoadState.Loading)yield return null;
+            if(defeatMusic.loadState!=AudioDataLoadState.Loaded)yield break;
+            MusicSource.clip=defeatMusic;MusicSource.loop=true;MusicSource.volume=musicVolume;
+            DefeatMusicStartDsp=System.Math.Max(DefeatMusicStartDsp,AudioSettings.dspTime+.01);
+            MusicSource.PlayScheduled(DefeatMusicStartDsp);
         }
         public void CreditsAfterVictory()
         {
@@ -320,7 +352,9 @@ namespace BattleTime.UI
         }
         private IEnumerator RestartFightRoutine()
         {
-            yield return Tween(.3f,t=>EnsurePresentation().SetFade(t));
+            float initial=MusicSource.volume;
+            yield return Tween(.3f,t=>{EnsurePresentation().SetFade(t);MusicSource.volume=initial*(1-t);});
+            MusicSource.Stop();
             var battle=GetComponent<BattleIntroSequence>();battle.Prepare(this);
             yield return battle.WaitForBlack();EnsurePresentation().Hide();
             var clip=sectionMusic!=null && sectionMusic.Length>0?sectionMusic[0]:null;
@@ -340,7 +374,9 @@ namespace BattleTime.UI
         }
         private IEnumerator ReplayOpeningRoutine()
         {
-            yield return Tween(.35f,t=>EnsurePresentation().SetFade(t));
+            float initial=MusicSource.volume;
+            yield return Tween(.35f,t=>{EnsurePresentation().SetFade(t);MusicSource.volume=initial*(1-t);});
+            MusicSource.Stop();
             GetComponent<BattleIntroSequence>().Hide();EnsurePresentation().Hide();
             if(modal!=null)Destroy(modal);modal=null;effectSource.Stop();
             yield return OpeningRoutine(false);
